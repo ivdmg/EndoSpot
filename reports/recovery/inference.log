@@ -1,0 +1,10 @@
+v2_yolo 48 sampled images (16/source); max score delta 0.0 unchanged BN buffers 117
+v2_resnet 48 sampled images (16/source); max score delta 0.0 unchanged BN buffers 60
+v3 48 sampled images (16/source); max score delta 0.0 unchanged BN buffers 117
+yolo gradient norms {'Galar': 4.847469806671143, 'Kvasir': 0.48540425300598145} train/eval mean logit delta 0.5650098919868469
+resnet gradient norms {'Galar': 3.3303701877593994, 'Kvasir': 0.31327536702156067} train/eval mean logit delta 0.4086934030056
+memorization control 11 0.009964444674551487 0
+pilot-yolo-0-224 checkpoint replay AP 0.04381841945971405
+pilot-yolo-1-224 checkpoint replay AP 0.04721247646968033
+pilot-resnet-1-224 checkpoint replay AP 0.023775305666765903
+pilot-yolo-1-320 checkpoint replay AP 0.03816617651220118

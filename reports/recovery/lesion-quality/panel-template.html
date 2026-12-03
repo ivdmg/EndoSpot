@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dresden · экспертная проверка</title>
+<style>
+:root{color-scheme:dark;font:16px system-ui;background:#101719;color:#eef4f4}
+body{max-width:1050px;margin:2rem auto;padding:0 1rem}
+section,header,nav,fieldset{margin:0 0 1rem} button,select,input,textarea{font:inherit}
+button,select{padding:.45rem;margin:.15rem} .layout{display:flex;align-items:flex-start;flex-wrap:wrap;gap:1.5rem}
+#viewer{position:relative;max-width:100%;line-height:0}
+#frame{display:block;width:min(512px,85vw);height:auto}
+#overlay{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
+#neighbors{display:flex;flex-wrap:wrap;gap:.3rem}
+#neighbors button{width:96px;min-height:76px}
+#neighbors img{width:65px;display:block;margin:auto}
+[aria-pressed=true]{outline:2px solid #93e1c6}
+fieldset{border:1px solid #667777} label{display:block;margin:.55rem 0}
+textarea{max-width:100%} #notice{min-height:1.4rem;color:#a7e1cc}
+</style>
+<header>
+<h1>Экспертная проверка Dresden</h1>
+<p>Оцените центральный кадр. Соседние кадры доступны для уточнения.</p>
+</header>
+<nav>
+<button id="prev">← Назад</button><select id="cases" aria-label="Случай"></select><button id="next">Вперёд →</button>
+<strong id="progress"></strong>
+</nav>
+<main class="layout">
+<section>
+<h2 id="target"></h2>
+<div id="viewer"><img id="frame" alt="Кадр эндоскопии"><canvas id="overlay" aria-label="Область локализации"></canvas></div>
+<p id="position"></p><div id="neighbors"></div>
+</section>
+<section>
+<form id="review">
+<fieldset><legend>Что видно на центральном кадре?</legend>
+<label><input type="radio" name="answer" value="present"> Есть очаг</label>
+<label><input type="radio" name="answer" value="absent"> Нет очага</label>
+<label><input type="radio" name="answer" value="uncertain"> Не уверен</label>
+</fieldset>
+<label>Метка на центральном кадре
+<select id="mode"><option value="point">Точка</option><option value="box">Рамка</option></select>
+</label>
+<button type="button" id="clear">Удалить метку</button>
+<label>Комментарий <textarea id="comment" rows="3" cols="30"></textarea></label>
+<button type="submit">Сохранить случай</button>
+</form>
+<hr>
+<button id="export">Выгрузить ответы JSON</button>
+<label>Загрузить ранее выгруженные ответы <input id="import" type="file" accept=".json,application/json"></label>
+<p id="notice" role="status"></p>
+</section>
+</main>
+<script>
+const cases = __CASES__;
+const storageKey = 'endospot-dresden-review-v1';
+const $ = id => document.getElementById(id);
+const frame = $('frame'), canvas = $('overlay'), ctx = canvas.getContext('2d');
+let index = 0, slot = 2, mark = null, start = null, dirty = false, answers = {};
+let local = true;
+try { answers = JSON.parse(localStorage.getItem(storageKey) || '{}'); }
+catch { local = false; }
+const current = () => cases[index];
+const notice = message => $('notice').textContent = message;
+function persist() {
+  try { localStorage.setItem(storageKey, JSON.stringify(answers)); }
+  catch { local = false; }
+}
+function progress() {
+  $('progress').textContent = `Сохранено ${cases.filter(c => answers[c.case_id]).length} из ${cases.length}`;
+}
+function draw(shape = mark) {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  if (slot !== 2 || !shape) return;
+  ctx.strokeStyle = '#68ffe1';
+  ctx.lineWidth = 2;
+  ctx.beginPath();
+  if (shape.type === 'point') ctx.arc(shape.x, shape.y, 5, 0, Math.PI * 2);
+  else ctx.rect(shape.x, shape.y, shape.width, shape.height);
+  ctx.stroke();
+}
+frame.onload = () => {
+  canvas.width = frame.naturalWidth;
+  canvas.height = frame.naturalHeight;
+  draw();
+};
+frame.onerror = () => notice('Файл кадра недоступен. Проверьте, что архив полностью распакован.');
+function view(number) {
+  slot = number;
+  draw();
+  frame.src = current().frames[slot];
+  $('position').textContent = slot === 2 ? 'Центральный кадр' : `Соседний кадр (${slot - 2})`;
+  for (const [i, button] of [...$('neighbors').children].entries()) button.setAttribute('aria-pressed', i === slot);
+}
+function show() {
+  const c = current(), saved = answers[c.case_id];
+  $('cases').value = index;
+  $('target').textContent = c.target === 'ulcer' ? 'Язва' : 'Ангиоэктазия';
+  $('review').reset();
+  if (saved) $('review').elements.answer.value = saved.answer;
+  $('comment').value = saved?.comment ?? '';
+  mark = saved?.geometry ?? null;
+  if (mark) $('mode').value = mark.type;
+  dirty = false;
+  $('neighbors').replaceChildren();
+  c.frames.forEach((path, i) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.disabled = !path;
+    button.textContent = i === 2 ? 'Центр' : path ? String(i - 2) : `${i - 2} · нет PNG`;
+    if (path) {
+      const img = new Image();
+      img.src = path;
+      img.alt = '';
+      button.prepend(img);
+      button.onclick = () => view(i);
+    }
+    $('neighbors').append(button);
+  });
+  view(2);
+  progress();
+}
+function go(number) {
+  if (number < 0 || number >= cases.length) return;
+  if (dirty && !confirm('Перейти без сохранения текущих изменений?')) {
+    $('cases').value = index;
+    return;
+  }
+  index = number;
+  notice('');
+  show();
+}
+cases.forEach((c, i) => $('cases').add(new Option(c.case_id, i)));
+$('cases').onchange = event => go(Number(event.target.value));
+$('prev').onclick = () => go(index - 1);
+$('next').onclick = () => go(index + 1);
+$('review').oninput = () => { dirty = true; };
+function xy(event) {
+  const r = canvas.getBoundingClientRect();
+  const coord = (value, first, extent, limit) => Math.max(0, Math.min(limit - 1, Math.round((value - first) * limit / extent)));
+  return {x: coord(event.clientX, r.left, r.width, canvas.width),
+          y: coord(event.clientY, r.top, r.height, canvas.height)};
+}
+function box(a, b) {
+  return {type:'box', x:Math.min(a.x,b.x), y:Math.min(a.y,b.y),
+          width:Math.abs(a.x-b.x), height:Math.abs(a.y-b.y)};
+}
+canvas.onpointerdown = event => {
+  if (slot !== 2 || !frame.complete || !frame.naturalWidth) return;
+  start = xy(event);
+  canvas.setPointerCapture(event.pointerId);
+};
+canvas.onpointermove = event => {
+  if (start && $('mode').value === 'box') draw(box(start, xy(event)));
+};
+canvas.onpointerup = event => {
+  if (!start) return;
+  const shape = $('mode').value === 'box' ? box(start, xy(event)) : {type:'point', ...xy(event)};
+  start = null;
+  if (shape.type === 'point' || (shape.width > 0 && shape.height > 0)) {
+    mark = shape;
+    dirty = true;
+  }
+  draw();
+};
+canvas.onpointercancel = () => { start = null; draw(); };
+$('clear').onclick = () => { mark = null; dirty = true; draw(); };
+$('review').onsubmit = event => {
+  event.preventDefault();
+  const answer = $('review').elements.answer.value;
+  if (!answer) return notice('Выберите один из трёх ответов.');
+  if (answer === 'present' && !mark) return notice('Отметьте видимый очаг точкой или рамкой.');
+  if (answer === 'absent' && mark) return notice('Удалите метку, чтобы сохранить ответ «Нет очага».');
+  answers[current().case_id] = {case_id:current().case_id, answer, geometry:mark, comment:$('comment').value};
+  persist();
+  dirty = false;
+  progress();
+  notice(local ? 'Ответ сохранён. В конце выгрузите JSON.' : 'Ответ сохранён в этой вкладке. Выгрузите JSON перед закрытием.');
+};
+$('export').onclick = () => {
+  if (dirty) return notice('Сначала сохраните текущий случай.');
+  const blob = new Blob([JSON.stringify({panel:'Dresden-lesion-v1', responses:Object.values(answers)}, null, 2)], {type:'application/json'});
+  const url = URL.createObjectURL(blob);
+  const anchor = document.createElement('a');
+  anchor.href = url;
+  anchor.download = 'Dresden-answers.json';
+  anchor.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+};
+$('import').onchange = async event => {
+  const file = event.target.files[0];
+  if (!file) return;
+  try {
+    const data = JSON.parse(await file.text());
+    if (data.panel !== 'Dresden-lesion-v1' || !Array.isArray(data.responses)) throw new Error();
+    const restored = {};
+    for (const r of data.responses) {
+      const g = r.geometry;
+      const validGeometry = g === null || (['point','box'].includes(g?.type) &&
+        [g.x,g.y].every(n => Number.isInteger(n) && n >= 0 && n < 512) &&
+        (g.type === 'point' || [g.width,g.height].every(n => Number.isInteger(n) && n > 0 && n < 512)));
+      if (!cases.some(c => c.case_id === r.case_id) ||
+          !['present','absent','uncertain'].includes(r.answer) || !validGeometry ||
+          (r.answer === 'present' && !g) || (r.answer === 'absent' && g) ||
+          typeof r.comment !== 'string') throw new Error();
+      restored[r.case_id] = r;
+    }
+    if ((dirty || Object.keys(answers).length) && !confirm('Заменить текущие ответы содержимым файла?')) return;
+    answers = restored;
+    persist();
+    show();
+    notice('Ответы загружены.');
+  } catch { notice('Файл не соответствует формату ответов этой панели.'); }
+  finally { event.target.value = ''; }
+};
+window.addEventListener('beforeunload', event => {
+  if (dirty || (!local && Object.keys(answers).length)) { event.preventDefault(); event.returnValue = ''; }
+});
+show();
+</script>
+</html>

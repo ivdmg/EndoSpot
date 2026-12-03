@@ -1,0 +1,16 @@
+device=mps arch=resnet50 size=224 batch=32 epochs=12 lr=0.0001 (natural sampling)
+amp=True
+train=23138 val=1151 steps/epoch=724 total=8688
+epoch 01 loss=1.0076 val_acc=0.9618 val_macroF1=0.6931 lr=9.99e-05 380s
+epoch 02 loss=0.6872 val_acc=0.9765 val_macroF1=0.7429 lr=9.80e-05 773s
+epoch 03 loss=0.6489 val_acc=0.9922 val_macroF1=0.9798 lr=9.21e-05 1191s
+epoch 04 loss=0.6209 val_acc=0.9913 val_macroF1=0.9822 lr=8.28e-05 1588s
+epoch 05 loss=0.6014 val_acc=0.9948 val_macroF1=0.9781 lr=7.08e-05 2050s
+epoch 06 loss=0.5863 val_acc=0.9991 val_macroF1=0.9980 lr=5.71e-05 2483s
+epoch 07 loss=0.5749 val_acc=0.9974 val_macroF1=0.9963 lr=4.29e-05 2855s
+epoch 08 loss=0.5690 val_acc=1.0000 val_macroF1=1.0000 lr=2.92e-05 3219s
+epoch 09 loss=0.5646 val_acc=1.0000 val_macroF1=1.0000 lr=1.73e-05 3594s
+epoch 10 loss=0.5590 val_acc=1.0000 val_macroF1=1.0000 lr=7.95e-06 4004s
+epoch 11 loss=0.5571 val_acc=1.0000 val_macroF1=1.0000 lr=2.03e-06 4384s
+epoch 12 loss=0.5566 val_acc=1.0000 val_macroF1=1.0000 lr=3.89e-12 4760s
+DONE best_val_acc=1.0000 (final model = last epoch)

@@ -1,0 +1,20 @@
+names:
+- ampulla_of_vater
+- angiectasia
+- blood_fresh
+- blood_hematin
+- erosion
+- erythema
+- foreign_body
+- ileocecal_valve
+- lymphangiectasia
+- normal_clean_mucosa
+- polyp
+- pylorus
+- reduced_mucosal_view
+- ulcer
+- worms
+path: "/Users/ivan/\u0423\u043B\u0413\u0422\u0423/EndoSpot/models/main/localization"
+train:
+- images/dev0
+val: images/dev1

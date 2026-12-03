@@ -1,0 +1,871 @@
+[
+  {
+    "case_id": "D001",
+    "target": "ulcer",
+    "frames": [
+      null,
+      "frames/D001_1.png",
+      "frames/D001_2.png",
+      null,
+      null
+    ]
+  },
+  {
+    "case_id": "D002",
+    "target": "angiectasia",
+    "frames": [
+      "frames/D002_0.png",
+      "frames/D002_1.png",
+      "frames/D002_2.png",
+      "frames/D002_3.png",
+      "frames/D002_4.png"
+    ]
+  },
+  {
+    "case_id": "D003",
+    "target": "ulcer",
+    "frames": [
+      null,
+      null,
+      "frames/D003_2.png",
+      "frames/D003_3.png",
+      null
+    ]
+  },
+  {
+    "case_id": "D004",
+    "target": "angiectasia",
+    "frames": [
+      "frames/D004_0.png",
+      "frames/D004_1.png",
+      "frames/D004_2.png",
+      "frames/D004_3.png",
+      "frames/D004_4.png"
+    ]
+  },
+  {
+    "case_id": "D005",
+    "target": "ulcer",
+    "frames": [
+      "frames/D005_0.png",
+      "frames/D005_1.png",
+      "frames/D005_2.png",
+      null,
+      "frames/D005_4.png"
+    ]
+  },
+  {
+    "case_id": "D006",
+    "target": "ulcer",
+    "frames": [
+      "frames/D006_0.png",
+      "frames/D006_1.png",
+      "frames/D006_2.png",
+      null,
+      null
+    ]
+  },
+  {
+    "case_id": "D007",
+    "target": "angiectasia",
+    "frames": [
+      null,
+      "frames/D007_1.png",
+      "frames/D007_2.png",
+      "frames/D007_3.png",
+      "frames/D007_4.png"
+    ]
+  },
+  {
+    "case_id": "D008",
+    "target": "angiectasia",
+    "frames": [
+      null,
+      "frames/D008_1.png",
+      "frames/D008_2.png",
+      null,
+      null
+    ]
+  },
+  {
+    "case_id": "D009",
+    "target": "ulcer",
+    "frames": [
+      "frames/D009_0.png",
+      "frames/D009_1.png",
+      "frames/D009_2.png",
+      "frames/D009_3.png",
+      null
+    ]
+  },
+  {
+    "case_id": "D010",
+    "target": "angiectasia",
+    "frames": [
+      "frames/D010_0.png",
+      null,
+      "frames/D010_2.png",
+      "frames/D010_3.png",
+      null
+    ]
+  },
+  {
+    "case_id": "D011",
+    "target": "angiectasia",
+    "frames": [
+      null,
+      "frames/D011_1.png",
+      "frames/D011_2.png",
+      null,
+      null
+    ]
+  },
+  {
+    "case_id": "D012",
+    "target": "ulcer",
+    "frames": [
+      null,
+      null,
+      "frames/D012_2.png",
+      "frames/D012_3.png",
+      null
+    ]
+  },
+  {
+    "case_id": "D013",
+    "target": "angiectasia",
+    "frames": [
+      null,
+      null,
+      "frames/D013_2.png",
+      "frames/D013_3.png",
+      null
+    ]
+  },
+  {
+    "case_id": "D014",
+    "target": "ulcer",
+    "frames": [
+      "frames/D014_0.png",
+      "frames/D014_1.png",
+      "frames/D014_2.png",
+      "frames/D014_3.png",
+      "frames/D014_4.png"
+    ]
+  },
+  {
+    "case_id": "D015",
+    "target": "ulcer",
+    "frames": [
+      null,
+      null,
+      "frames/D015_2.png",
+      "frames/D015_3.png",
+      "frames/D015_4.png"
+    ]
+  },
+  {
+    "case_id": "D016",
+    "target": "angiectasia",
+    "frames": [
+      null,
+      "frames/D016_1.png",
+      "frames/D016_2.png",
+      null,
+      null
+    ]
+  },
+  {
+    "case_id": "D017",
+    "target": "ulcer",
+    "frames": [
+      "frames/D017_0.png",
+      "frames/D017_1.png",
+      "frames/D017_2.png",
+      null,
+      null
+    ]
+  },
+  {
+    "case_id": "D018",
+    "target": "angiectasia",
+    "frames": [
+      null,
+      null,
+      "frames/D018_2.png",
+      "frames/D018_3.png",
+      null
+    ]
+  },
+  {
+    "case_id": "D019",
+    "target": "angiectasia",
+    "frames": [
+      null,
+      "frames/D019_1.png",
+      "frames/D019_2.png",
+      null,
+      null
+    ]
+  },
+  {
+    "case_id": "D020",
+    "target": "angiectasia",
+    "frames": [
+      "frames/D020_0.png",
+      "frames/D020_1.png",
+      "frames/D020_2.png",
+      "frames/D020_3.png",
+      "frames/D020_4.png"
+    ]
+  },
+  {
+    "case_id": "D021",
+    "target": "angiectasia",
+    "frames": [
+      null,
+      null,
+      "frames/D021_2.png",
+      "frames/D021_3.png",
+      null
+    ]
+  },
+  {
+    "case_id": "D022",
+    "target": "ulcer",
+    "frames": [
+      null,
+      null,
+      "frames/D022_2.png",
+      "frames/D022_3.png",
+      null
+    ]
+  },
+  {
+    "case_id": "D023",
+    "target": "ulcer",
+    "frames": [
+      "frames/D023_0.png",
+      "frames/D023_1.png",
+      "frames/D023_2.png",
+      "frames/D023_3.png",
+      "frames/D023_4.png"
+    ]
+  },
+  {
+    "case_id": "D024",
+    "target": "angiectasia",
+    "frames": [
+      "frames/D024_0.png",
+      "frames/D024_1.png",
+      "frames/D024_2.png",
+      "frames/D024_3.png",
+      "frames/D024_4.png"
+    ]
+  },
+  {
+    "case_id": "D025",
+    "target": "angiectasia",
+    "frames": [
+      null,
+      "frames/D025_1.png",
+      "frames/D025_2.png",
+      null,
+      null
+    ]
+  },
+  {
+    "case_id": "D026",
+    "target": "ulcer",
+    "frames": [
+      null,
+      null,
+      "frames/D026_2.png",
+      "frames/D026_3.png",
+      "frames/D026_4.png"
+    ]
+  },
+  {
+    "case_id": "D027",
+    "target": "angiectasia",
+    "frames": [
+      "frames/D027_0.png",
+      "frames/D027_1.png",
+      "frames/D027_2.png",
+      "frames/D027_3.png",
+      "frames/D027_4.png"
+    ]
+  },
+  {
+    "case_id": "D028",
+    "target": "ulcer",
+    "frames": [
+      null,
+      null,
+      "frames/D028_2.png",
+      "frames/D028_3.png",
+      "frames/D028_4.png"
+    ]
+  },
+  {
+    "case_id": "D029",
+    "target": "ulcer",
+    "frames": [
+      null,
+      "frames/D029_1.png",
+      "frames/D029_2.png",
+      null,
+      null
+    ]
+  },
+  {
+    "case_id": "D030",
+    "target": "ulcer",
+    "frames": [
+      "frames/D030_0.png",
+      "frames/D030_1.png",
+      "frames/D030_2.png",
+      "frames/D030_3.png",
+      "frames/D030_4.png"
+    ]
+  },
+  {
+    "case_id": "D031",
+    "target": "ulcer",
+    "frames": [
+      null,
+      "frames/D031_1.png",
+      "frames/D031_2.png",
+      "frames/D031_3.png",
+      "frames/D031_4.png"
+    ]
+  },
+  {
+    "case_id": "D032",
+    "target": "angiectasia",
+    "frames": [
+      null,
+      "frames/D032_1.png",
+      "frames/D032_2.png",
+      null,
+      null
+    ]
+  },
+  {
+    "case_id": "D033",
+    "target": "ulcer",
+    "frames": [
+      null,
+      "frames/D033_1.png",
+      "frames/D033_2.png",
+      null,
+      null
+    ]
+  },
+  {
+    "case_id": "D034",
+    "target": "ulcer",
+    "frames": [
+      null,
+      "frames/D034_1.png",
+      "frames/D034_2.png",
+      null,
+      null
+    ]
+  },
+  {
+    "case_id": "D035",
+    "target": "angiectasia",
+    "frames": [
+      null,
+      null,
+      "frames/D035_2.png",
+      "frames/D035_3.png",
+      "frames/D035_4.png"
+    ]
+  },
+  {
+    "case_id": "D036",
+    "target": "ulcer",
+    "frames": [
+      null,
+      "frames/D036_1.png",
+      "frames/D036_2.png",
+      "frames/D036_3.png",
+      "frames/D036_4.png"
+    ]
+  },
+  {
+    "case_id": "D037",
+    "target": "angiectasia",
+    "frames": [
+      null,
+      "frames/D037_1.png",
+      "frames/D037_2.png",
+      null,
+      null
+    ]
+  },
+  {
+    "case_id": "D038",
+    "target": "ulcer",
+    "frames": [
+      null,
+      null,
+      "frames/D038_2.png",
+      "frames/D038_3.png",
+      null
+    ]
+  },
+  {
+    "case_id": "D039",
+    "target": "angiectasia",
+    "frames": [
+      "frames/D039_0.png",
+      "frames/D039_1.png",
+      "frames/D039_2.png",
+      "frames/D039_3.png",
+      "frames/D039_4.png"
+    ]
+  },
+  {
+    "case_id": "D040",
+    "target": "ulcer",
+    "frames": [
+      null,
+      "frames/D040_1.png",
+      "frames/D040_2.png",
+      "frames/D040_3.png",
+      "frames/D040_4.png"
+    ]
+  },
+  {
+    "case_id": "D041",
+    "target": "ulcer",
+    "frames": [
+      "frames/D041_0.png",
+      null,
+      "frames/D041_2.png",
+      "frames/D041_3.png",
+      null
+    ]
+  },
+  {
+    "case_id": "D042",
+    "target": "ulcer",
+    "frames": [
+      null,
+      "frames/D042_1.png",
+      "frames/D042_2.png",
+      null,
+      "frames/D042_4.png"
+    ]
+  },
+  {
+    "case_id": "D043",
+    "target": "ulcer",
+    "frames": [
+      "frames/D043_0.png",
+      "frames/D043_1.png",
+      "frames/D043_2.png",
+      null,
+      null
+    ]
+  },
+  {
+    "case_id": "D044",
+    "target": "ulcer",
+    "frames": [
+      "frames/D044_0.png",
+      "frames/D044_1.png",
+      "frames/D044_2.png",
+      null,
+      null
+    ]
+  },
+  {
+    "case_id": "D045",
+    "target": "angiectasia",
+    "frames": [
+      "frames/D045_0.png",
+      "frames/D045_1.png",
+      "frames/D045_2.png",
+      "frames/D045_3.png",
+      "frames/D045_4.png"
+    ]
+  },
+  {
+    "case_id": "D046",
+    "target": "ulcer",
+    "frames": [
+      null,
+      "frames/D046_1.png",
+      "frames/D046_2.png",
+      null,
+      null
+    ]
+  },
+  {
+    "case_id": "D047",
+    "target": "ulcer",
+    "frames": [
+      null,
+      "frames/D047_1.png",
+      "frames/D047_2.png",
+      null,
+      null
+    ]
+  },
+  {
+    "case_id": "D048",
+    "target": "angiectasia",
+    "frames": [
+      "frames/D048_0.png",
+      null,
+      "frames/D048_2.png",
+      "frames/D048_3.png",
+      null
+    ]
+  },
+  {
+    "case_id": "D049",
+    "target": "angiectasia",
+    "frames": [
+      null,
+      "frames/D049_1.png",
+      "frames/D049_2.png",
+      null,
+      null
+    ]
+  },
+  {
+    "case_id": "D050",
+    "target": "ulcer",
+    "frames": [
+      null,
+      null,
+      "frames/D050_2.png",
+      "frames/D050_3.png",
+      null
+    ]
+  },
+  {
+    "case_id": "D051",
+    "target": "angiectasia",
+    "frames": [
+      null,
+      null,
+      "frames/D051_2.png",
+      "frames/D051_3.png",
+      null
+    ]
+  },
+  {
+    "case_id": "D052",
+    "target": "ulcer",
+    "frames": [
+      null,
+      null,
+      "frames/D052_2.png",
+      "frames/D052_3.png",
+      null
+    ]
+  },
+  {
+    "case_id": "D053",
+    "target": "angiectasia",
+    "frames": [
+      null,
+      "frames/D053_1.png",
+      "frames/D053_2.png",
+      null,
+      null
+    ]
+  },
+  {
+    "case_id": "D054",
+    "target": "ulcer",
+    "frames": [
+      "frames/D054_0.png",
+      "frames/D054_1.png",
+      "frames/D054_2.png",
+      "frames/D054_3.png",
+      null
+    ]
+  },
+  {
+    "case_id": "D055",
+    "target": "angiectasia",
+    "frames": [
+      null,
+      null,
+      "frames/D055_2.png",
+      "frames/D055_3.png",
+      null
+    ]
+  },
+  {
+    "case_id": "D056",
+    "target": "ulcer",
+    "frames": [
+      null,
+      null,
+      "frames/D056_2.png",
+      "frames/D056_3.png",
+      "frames/D056_4.png"
+    ]
+  },
+  {
+    "case_id": "D057",
+    "target": "ulcer",
+    "frames": [
+      null,
+      "frames/D057_1.png",
+      "frames/D057_2.png",
+      null,
+      null
+    ]
+  },
+  {
+    "case_id": "D058",
+    "target": "ulcer",
+    "frames": [
+      null,
+      "frames/D058_1.png",
+      "frames/D058_2.png",
+      null,
+      null
+    ]
+  },
+  {
+    "case_id": "D059",
+    "target": "angiectasia",
+    "frames": [
+      null,
+      "frames/D059_1.png",
+      "frames/D059_2.png",
+      null,
+      null
+    ]
+  },
+  {
+    "case_id": "D060",
+    "target": "angiectasia",
+    "frames": [
+      "frames/D060_0.png",
+      null,
+      "frames/D060_2.png",
+      "frames/D060_3.png",
+      null
+    ]
+  },
+  {
+    "case_id": "D061",
+    "target": "angiectasia",
+    "frames": [
+      "frames/D061_0.png",
+      "frames/D061_1.png",
+      "frames/D061_2.png",
+      "frames/D061_3.png",
+      "frames/D061_4.png"
+    ]
+  },
+  {
+    "case_id": "D062",
+    "target": "angiectasia",
+    "frames": [
+      null,
+      "frames/D062_1.png",
+      "frames/D062_2.png",
+      null,
+      null
+    ]
+  },
+  {
+    "case_id": "D063",
+    "target": "ulcer",
+    "frames": [
+      null,
+      null,
+      "frames/D063_2.png",
+      "frames/D063_3.png",
+      "frames/D063_4.png"
+    ]
+  },
+  {
+    "case_id": "D064",
+    "target": "ulcer",
+    "frames": [
+      null,
+      null,
+      "frames/D064_2.png",
+      "frames/D064_3.png",
+      "frames/D064_4.png"
+    ]
+  },
+  {
+    "case_id": "D065",
+    "target": "angiectasia",
+    "frames": [
+      "frames/D065_0.png",
+      "frames/D065_1.png",
+      "frames/D065_2.png",
+      "frames/D065_3.png",
+      "frames/D065_4.png"
+    ]
+  },
+  {
+    "case_id": "D066",
+    "target": "ulcer",
+    "frames": [
+      null,
+      null,
+      "frames/D066_2.png",
+      "frames/D066_3.png",
+      null
+    ]
+  },
+  {
+    "case_id": "D067",
+    "target": "angiectasia",
+    "frames": [
+      null,
+      null,
+      "frames/D067_2.png",
+      "frames/D067_3.png",
+      null
+    ]
+  },
+  {
+    "case_id": "D068",
+    "target": "angiectasia",
+    "frames": [
+      null,
+      "frames/D068_1.png",
+      "frames/D068_2.png",
+      null,
+      null
+    ]
+  },
+  {
+    "case_id": "D069",
+    "target": "ulcer",
+    "frames": [
+      null,
+      null,
+      "frames/D069_2.png",
+      "frames/D069_3.png",
+      null
+    ]
+  },
+  {
+    "case_id": "D070",
+    "target": "ulcer",
+    "frames": [
+      "frames/D070_0.png",
+      "frames/D070_1.png",
+      "frames/D070_2.png",
+      "frames/D070_3.png",
+      "frames/D070_4.png"
+    ]
+  },
+  {
+    "case_id": "D071",
+    "target": "angiectasia",
+    "frames": [
+      null,
+      null,
+      "frames/D071_2.png",
+      "frames/D071_3.png",
+      null
+    ]
+  },
+  {
+    "case_id": "D072",
+    "target": "angiectasia",
+    "frames": [
+      null,
+      null,
+      "frames/D072_2.png",
+      "frames/D072_3.png",
+      null
+    ]
+  },
+  {
+    "case_id": "D073",
+    "target": "angiectasia",
+    "frames": [
+      "frames/D073_0.png",
+      "frames/D073_1.png",
+      "frames/D073_2.png",
+      "frames/D073_3.png",
+      "frames/D073_4.png"
+    ]
+  },
+  {
+    "case_id": "D074",
+    "target": "ulcer",
+    "frames": [
+      "frames/D074_0.png",
+      "frames/D074_1.png",
+      "frames/D074_2.png",
+      "frames/D074_3.png",
+      "frames/D074_4.png"
+    ]
+  },
+  {
+    "case_id": "D075",
+    "target": "angiectasia",
+    "frames": [
+      null,
+      "frames/D075_1.png",
+      "frames/D075_2.png",
+      "frames/D075_3.png",
+      "frames/D075_4.png"
+    ]
+  },
+  {
+    "case_id": "D076",
+    "target": "ulcer",
+    "frames": [
+      null,
+      "frames/D076_1.png",
+      "frames/D076_2.png",
+      "frames/D076_3.png",
+      null
+    ]
+  },
+  {
+    "case_id": "D077",
+    "target": "angiectasia",
+    "frames": [
+      null,
+      "frames/D077_1.png",
+      "frames/D077_2.png",
+      null,
+      null
+    ]
+  },
+  {
+    "case_id": "D078",
+    "target": "angiectasia",
+    "frames": [
+      "frames/D078_0.png",
+      "frames/D078_1.png",
+      "frames/D078_2.png",
+      "frames/D078_3.png",
+      "frames/D078_4.png"
+    ]
+  },
+  {
+    "case_id": "D079",
+    "target": "angiectasia",
+    "frames": [
+      null,
+      "frames/D079_1.png",
+      "frames/D079_2.png",
+      null,
+      null
+    ]
+  }
+]

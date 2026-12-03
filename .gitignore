@@ -1,0 +1,15 @@
+/datasets/
+/models/main/dev-images/
+/models/main/localization/images/
+/models/main/localization/labels/
+/reports/recovery/galar-sheets/
+/reports/recovery/lesion-quality/Dresden-expert.zip
+/reports/recovery/lesion-quality/expert/frames/
+*-private.csv
+
+/.venv/
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+/web/server.log

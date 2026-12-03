@@ -1,0 +1,19 @@
+feature_seconds 75.47265529100059 MPS_driver_bytes 86736896
+       86.89 real        48.50 user         4.95 sys
+          1205583872  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              140923  page reclaims
+                  60  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   9  messages sent
+                  11  messages received
+                   0  signals received
+               38703  voluntary context switches
+              282392  involuntary context switches
+        901568684303  instructions retired
+        213656150441  cycles elapsed
+          1187301200  peak memory footprint

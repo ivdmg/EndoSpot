@@ -1,0 +1,34 @@
+class_id,positive_studies,negative_studies,status,precision_replicates,precision_lo,precision_hi,recall_replicates,recall_lo,recall_hi
+ampulla_of_vater,0,12,insufficient support or threshold,,,,,,
+angiectasia,7,12,ok,1774.0,0.0,1.0,2000.0,0.0,0.05461622223699957
+blood_fresh,0,0,insufficient support or threshold,,,,,,
+blood_hematin,2,12,insufficient support or threshold,,,,,,
+erosion,7,12,ok,2000.0,0.0008563808015551284,0.2607713256027987,2000.0,0.001088425922769023,0.296705331431051
+erythema,3,12,insufficient support or threshold,,,,,,
+foreign_body,1,12,insufficient support or threshold,,,,,,
+ileocecal_valve,6,12,ok,2000.0,0.0,0.012018076852792055,2000.0,0.0,0.9561708860759494
+lymphangiectasia,9,12,ok,2000.0,0.0016693235949656654,0.04186051695803739,2000.0,0.09338800230706316,0.4560903349359608
+normal_clean_mucosa,0,0,insufficient support or threshold,,,,,,
+polyp,3,12,insufficient support or threshold,,,,,,
+pylorus,4,12,insufficient support or threshold,,,,,,
+reduced_mucosal_view,0,0,insufficient support or threshold,,,,,,
+ulcer,3,12,insufficient support or threshold,,,,,,
+worms,0,0,insufficient support or threshold,,,,,,
+galar_active_bleeding,5,12,ok,2000.0,6.024330308872506e-05,0.003577728756789791,1998.0,0.4790600298870553,1.0
+galar_blood,10,12,ok,2000.0,0.08282240689840129,0.7091406694239661,2000.0,0.06840932183388705,0.6952685424641452
+ibd,0,12,insufficient support or threshold,,,,,,
+esophagitis,0,12,insufficient support or threshold,,,,,,
+varices,0,12,insufficient support or threshold,,,,,,
+celiac,0,12,insufficient support or threshold,,,,,,
+cancer,0,12,insufficient support or threshold,,,,,,
+good_view,1,1,insufficient support or threshold,,,,,,
+galar_reduced_view,1,1,insufficient support or threshold,,,,,,
+no_view,1,1,insufficient support or threshold,,,,,,
+bubbles,1,1,insufficient support or threshold,,,,,,
+dirt,1,1,insufficient support or threshold,,,,,,
+z_line,1,12,insufficient support or threshold,,,,,,
+mouth,5,12,ok,2000.0,0.0,0.9710504338731722,1997.0,0.0,0.7076567891349804
+esophagus,3,12,insufficient support or threshold,,,,,,
+stomach,12,12,ok,2000.0,0.5527075525196878,0.8979256559361422,2000.0,0.6145995052608574,0.8594233775727601
+small_intestine,12,12,ok,2000.0,0.8188585432379292,0.9489366652873237,2000.0,0.8189403326455543,0.9417057143340688
+colon,11,12,ok,2000.0,0.7373501323120791,0.9715598203158501,2000.0,0.8247318192129043,0.9626702231749799

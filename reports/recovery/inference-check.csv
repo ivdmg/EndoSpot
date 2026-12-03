@@ -1,0 +1,4 @@
+model,frames,max_score_delta,unchanged_BN_buffers
+v2_yolo,48,0.0,117
+v2_resnet,48,0.0,60
+v3,48,0.0,117

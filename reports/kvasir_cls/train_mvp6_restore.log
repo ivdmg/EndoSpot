@@ -1,0 +1,27 @@
+device=mps arch=resnet50 size=224 batch=32 epochs=8 class_weight=sqrt
+amp=True
+train=25887 val=1359 steps/epoch=809 total=6472
+epoch 01 loss=1.4792 val_acc=0.8572 val_macroF1=0.7138 lr=9.99e-05 651s
+epoch 02 loss=1.2653 val_acc=0.8793 val_macroF1=0.7756 lr=9.51e-05 1299s
+epoch 03 loss=1.1835 val_acc=0.9014 val_macroF1=0.8012 lr=8.12e-05 1952s
+epoch 04 loss=1.1268 val_acc=0.9242 val_macroF1=0.8375 lr=6.12e-05 2610s
+epoch 05 loss=1.0801 val_acc=0.9367 val_macroF1=0.8652 lr=3.89e-05 3277s
+epoch 06 loss=1.0337 val_acc=0.9382 val_macroF1=0.8645 lr=1.88e-05 3938s
+epoch 07 loss=1.0003 val_acc=0.9411 val_macroF1=0.8690 lr=4.96e-06 4480s
+epoch 08 loss=0.9869 val_acc=0.9433 val_macroF1=0.8748 lr=7.69e-12 4944s
+DONE best_val_acc=0.9433
+test_top1_acc   = 0.9356
+test_macro_f1   = 0.5032  (over 6 classes with test data)
+test_macro_prec = 0.6213
+test_macro_rec  = 0.5306
+test_samples    = 19781
+
+class                   supp   prec    rec     f1
+normal_clean_mucosa    18485  0.987  0.968  0.977
+bleeding                 424  0.858  0.814  0.835
+polyp                     34  0.714  0.147  0.244
+ulcer                    582  0.457  0.220  0.297
+erosion                  161  0.114  0.646  0.194
+angiectasia               95  0.597  0.389  0.471
+
+wrote reports/kvasir_cls/test_results.json, reports/kvasir_cls/per_class.csv, reports/kvasir_cls/confusion.png

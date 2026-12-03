@@ -1,0 +1,32 @@
+{
+  "winner": "yolo",
+  "macro_ap": {
+    "yolo": 0.36039146112492804,
+    "resnet": 0.34401961351499727
+  },
+  "eligible": [
+    "angiectasia",
+    "blood_hematin",
+    "erosion",
+    "erythema",
+    "foreign_body",
+    "ileocecal_valve",
+    "lymphangiectasia",
+    "polyp",
+    "pylorus",
+    "ulcer",
+    "galar_active_bleeding",
+    "galar_blood",
+    "good_view",
+    "galar_reduced_view",
+    "no_view",
+    "bubbles",
+    "dirt",
+    "z_line",
+    "mouth",
+    "esophagus",
+    "stomach",
+    "small_intestine",
+    "colon"
+  ]
+}

@@ -1,0 +1,71 @@
+fold,group_id,method,positive,tp,fp,fn
+0,04a78ef00c5245e0,RGB logistic 0.5,22,22,602,0
+0,0531325b64674948,RGB logistic 0.5,0,0,626,0
+0,0728084c8da942d9,RGB logistic 0.5,0,0,24,0
+0,39960e5e099a45ca,RGB logistic 0.5,0,0,7,0
+0,3ada4222967f421d,RGB logistic 0.5,0,0,179,0
+0,4560e83f9afc4685,RGB logistic 0.5,0,0,80,0
+0,495f16498db34d3c,RGB logistic 0.5,0,0,4,0
+0,4aebc5cb2d4847aa,RGB logistic 0.5,0,0,0,0
+0,5e59c7fdb16c4228,RGB logistic 0.5,0,0,74,0
+0,6cb700585c4f4070,RGB logistic 0.5,0,0,186,0
+0,89cdd41258c542c5,RGB logistic 0.5,0,0,39,0
+0,8ebf0e483cac48d6,RGB logistic 0.5,0,0,90,0
+0,AIIMS-ulcer1,RGB logistic 0.5,0,0,99,0
+0,ad91cf7ca91440aa,RGB logistic 0.5,0,0,2,0
+0,af9bd7d0e43741e3,RGB logistic 0.5,0,0,0,0
+0,c11b28a8b2344716,RGB logistic 0.5,0,0,57,0
+0,dca1377dec974312,RGB logistic 0.5,0,0,22,0
+0,df6b47bafe5143f5,RGB logistic 0.5,0,0,5,0
+0,ed02f27ef36f483e,RGB logistic 0.5,0,0,22,0
+0,04a78ef00c5245e0,yolo pooled OOF threshold,22,22,1266,0
+0,0531325b64674948,yolo pooled OOF threshold,0,0,1190,0
+0,0728084c8da942d9,yolo pooled OOF threshold,0,0,1483,0
+0,39960e5e099a45ca,yolo pooled OOF threshold,0,0,237,0
+0,3ada4222967f421d,yolo pooled OOF threshold,0,0,998,0
+0,4560e83f9afc4685,yolo pooled OOF threshold,0,0,780,0
+0,495f16498db34d3c,yolo pooled OOF threshold,0,0,323,0
+0,4aebc5cb2d4847aa,yolo pooled OOF threshold,0,0,90,0
+0,5e59c7fdb16c4228,yolo pooled OOF threshold,0,0,2387,0
+0,6cb700585c4f4070,yolo pooled OOF threshold,0,0,884,0
+0,89cdd41258c542c5,yolo pooled OOF threshold,0,0,1198,0
+0,8ebf0e483cac48d6,yolo pooled OOF threshold,0,0,1072,0
+0,AIIMS-ulcer1,yolo pooled OOF threshold,0,0,308,0
+0,ad91cf7ca91440aa,yolo pooled OOF threshold,0,0,74,0
+0,af9bd7d0e43741e3,yolo pooled OOF threshold,0,0,425,0
+0,c11b28a8b2344716,yolo pooled OOF threshold,0,0,1000,0
+0,dca1377dec974312,yolo pooled OOF threshold,0,0,1210,0
+0,df6b47bafe5143f5,yolo pooled OOF threshold,0,0,1515,0
+0,ed02f27ef36f483e,yolo pooled OOF threshold,0,0,586,0
+1,07c1fa15a20a4398,RGB logistic 0.5,0,0,0,0
+1,131368cc17e44240,RGB logistic 0.5,0,0,0,0
+1,3c8d5f0b90d7475d,RGB logistic 0.5,0,0,0,0
+1,48579eec79784294,RGB logistic 0.5,0,0,3,0
+1,5bb1d3cc7dc64cec,RGB logistic 0.5,0,0,0,0
+1,5e9beaf4e66142c8,RGB logistic 0.5,0,0,0,0
+1,64440803f87b4843,RGB logistic 0.5,0,0,28,0
+1,7ad22d50ebaf4596,RGB logistic 0.5,0,0,17,0
+1,8885668afb844852,RGB logistic 0.5,0,0,41,0
+1,d369e4f163df4aba,RGB logistic 0.5,424,107,100,317
+1,d626f4f4a5ac4785,RGB logistic 0.5,0,0,11,0
+1,d7a271f233ba4a40,RGB logistic 0.5,0,0,13,0
+1,dac1e27f7e4d4ef5,RGB logistic 0.5,0,0,424,0
+1,eb0203196e284797,RGB logistic 0.5,0,0,24,0
+1,fc32def0e7194981,RGB logistic 0.5,0,0,0,0
+1,fe5d372e43f94f68,RGB logistic 0.5,0,0,11,0
+1,07c1fa15a20a4398,yolo pooled OOF threshold,0,0,678,0
+1,131368cc17e44240,yolo pooled OOF threshold,0,0,2008,0
+1,3c8d5f0b90d7475d,yolo pooled OOF threshold,0,0,1639,0
+1,48579eec79784294,yolo pooled OOF threshold,0,0,1297,0
+1,5bb1d3cc7dc64cec,yolo pooled OOF threshold,0,0,738,0
+1,5e9beaf4e66142c8,yolo pooled OOF threshold,0,0,459,0
+1,64440803f87b4843,yolo pooled OOF threshold,0,0,1846,0
+1,7ad22d50ebaf4596,yolo pooled OOF threshold,0,0,572,0
+1,8885668afb844852,yolo pooled OOF threshold,0,0,1642,0
+1,d369e4f163df4aba,yolo pooled OOF threshold,424,416,901,8
+1,d626f4f4a5ac4785,yolo pooled OOF threshold,0,0,615,0
+1,d7a271f233ba4a40,yolo pooled OOF threshold,0,0,793,0
+1,dac1e27f7e4d4ef5,yolo pooled OOF threshold,0,0,1980,0
+1,eb0203196e284797,yolo pooled OOF threshold,0,0,864,0
+1,fc32def0e7194981,yolo pooled OOF threshold,0,0,1304,0
+1,fe5d372e43f94f68,yolo pooled OOF threshold,0,0,538,0

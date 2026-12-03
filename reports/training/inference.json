@@ -1,0 +1,54 @@
+{
+  "target": "author assignment",
+  "class_ids": [
+    "ampulla_of_vater",
+    "angiectasia",
+    "blood_fresh",
+    "blood_hematin",
+    "erosion",
+    "erythema",
+    "foreign_body",
+    "ileocecal_valve",
+    "lymphangiectasia",
+    "normal_clean_mucosa",
+    "polyp",
+    "pylorus",
+    "reduced_mucosal_view",
+    "ulcer",
+    "worms"
+  ],
+  "backbone": "models/yolo11n-cls.pt",
+  "head": "models/main/best.pt",
+  "thresholds": "reports/training/thresholds.csv",
+  "constant": [
+    0.0002706653031054884,
+    0.022384019568562508,
+    0.012071671895682812,
+    0.00032479834044352174,
+    0.010880745016038418,
+    0.004303578287363052,
+    0.02084122784435749,
+    0.09294646233320236,
+    0.016023386269807816,
+    0.7126617431640625,
+    0.0014886591816321015,
+    0.0328858345746994,
+    0.04904455319046974,
+    0.018188707530498505,
+    0.0059005036018788815
+  ],
+  "color": "mean(relu(R-max(G,B))) on preprocessed RGB",
+  "preprocessing": "PIL RGB black letterbox bilinear 224; float32 / 255",
+  "activation": "sigmoid",
+  "folds": [
+    0,
+    1
+  ],
+  "seed": 20261126,
+  "epochs": 3,
+  "comparison": [
+    "yolo",
+    "constant",
+    "blood_fresh color"
+  ]
+}

@@ -1,0 +1,36 @@
+device=mps arch=resnet50 size=224 batch=32 epochs=8 class_weight=none
+amp=True
+train=25887 val=1359 steps/epoch=809 total=6472
+epoch 01 loss=0.8299 val_acc=0.8734 val_macroF1=0.7368 lr=9.99e-05 992s
+epoch 02 loss=0.6681 val_acc=0.9088 val_macroF1=0.8085 lr=9.51e-05 2050s
+python(89825) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(89826) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(89827) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(89828) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+epoch 03 loss=0.6191 val_acc=0.9220 val_macroF1=0.8227 lr=8.12e-05 3456s
+python(90250) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(90251) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(90252) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(90253) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+epoch 04 loss=0.5861 val_acc=0.9279 val_macroF1=0.8380 lr=6.12e-05 4908s
+python(90698) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(90699) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(90700) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(90701) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+epoch 05 loss=0.5563 val_acc=0.9345 val_macroF1=0.8503 lr=3.89e-05 6372s
+python(91147) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(91148) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(91149) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(91150) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+epoch 06 loss=0.5302 val_acc=0.9367 val_macroF1=0.8537 lr=1.88e-05 7760s
+python(91609) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(91610) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(91611) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(91612) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+epoch 07 loss=0.5074 val_acc=0.9367 val_macroF1=0.8541 lr=4.96e-06 9263s
+python(92135) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(92136) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(92137) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(92138) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+epoch 08 loss=0.4994 val_acc=0.9433 val_macroF1=0.8693 lr=7.69e-12 10710s
+DONE best_val_acc=0.9433

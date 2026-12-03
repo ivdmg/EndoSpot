@@ -1,0 +1,12 @@
+device=mps arch=resnet50 size=224 batch=32 epochs=8 class_weight=sqrt
+amp=True
+train=25887 val=1359 steps/epoch=809 total=6472
+epoch 01 loss=1.4792 val_acc=0.8572 val_macroF1=0.7138 lr=9.99e-05 452s
+epoch 02 loss=1.2653 val_acc=0.8793 val_macroF1=0.7756 lr=9.51e-05 936s
+epoch 03 loss=1.1835 val_acc=0.9014 val_macroF1=0.8012 lr=8.12e-05 1447s
+epoch 04 loss=1.1268 val_acc=0.9242 val_macroF1=0.8375 lr=6.12e-05 1959s
+epoch 05 loss=1.0801 val_acc=0.9367 val_macroF1=0.8652 lr=3.89e-05 2440s
+epoch 06 loss=1.0337 val_acc=0.9382 val_macroF1=0.8645 lr=1.88e-05 2944s
+epoch 07 loss=1.0003 val_acc=0.9411 val_macroF1=0.8690 lr=4.96e-06 3472s
+epoch 08 loss=0.9869 val_acc=0.9433 val_macroF1=0.8748 lr=7.69e-12 4003s
+DONE best_val_acc=0.9433

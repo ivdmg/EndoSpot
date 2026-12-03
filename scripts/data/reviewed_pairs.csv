@@ -1,0 +1,4 @@
+left,right,decision
+Dataset/training/Ulcer/AIIMS/ulcer1_564.jpg,Dataset/validation/Ulcer/AIIMS/ulcer3_746.jpg,link_visual_match
+Dataset/training/Ulcer/AIIMS/ulcer1_569.jpg,Dataset/training/Ulcer/AIIMS/ulcer3_755.jpg,link_visual_match
+Dataset/validation/Ulcer/AIIMS/ulcer1_550.jpg,Dataset/validation/Ulcer/AIIMS/ulcer3_731.jpg,link_visual_match

@@ -1,0 +1,27 @@
+device=mps arch=resnet50 size=224 batch=32 epochs=14 lr=0.0001
+amp=True
+train=21987 val=1151 steps/epoch=197 total=2758
+epoch 01 loss=1.4919 val_acc=0.7194 val_macroF1=0.5447 lr=9.95e-05 121s
+  * new best (val_acc=0.7194)
+epoch 02 loss=0.8052 val_acc=0.7854 val_macroF1=0.6994 lr=9.86e-05 243s
+  * new best (val_acc=0.7854)
+epoch 03 loss=0.7089 val_acc=0.9227 val_macroF1=0.8542 lr=9.43e-05 375s
+  * new best (val_acc=0.9227)
+epoch 04 loss=0.6751 val_acc=0.9374 val_macroF1=0.9083 lr=8.75e-05 520s
+  * new best (val_acc=0.9374)
+epoch 05 loss=0.6483 val_acc=0.9496 val_macroF1=0.8943 lr=7.85e-05 661s
+  * new best (val_acc=0.9496)
+epoch 06 loss=0.6245 val_acc=0.9531 val_macroF1=0.9451 lr=6.78e-05 807s
+  * new best (val_acc=0.9531)
+epoch 07 loss=0.6166 val_acc=0.9470 val_macroF1=0.9169 lr=5.61e-05 951s
+epoch 08 loss=0.5990 val_acc=0.9783 val_macroF1=0.9705 lr=4.40e-05 1097s
+  * new best (val_acc=0.9783)
+epoch 09 loss=0.5906 val_acc=0.9748 val_macroF1=0.9621 lr=3.23e-05 1239s
+epoch 10 loss=0.5862 val_acc=0.9878 val_macroF1=0.9825 lr=2.16e-05 1365s
+  * new best (val_acc=0.9878)
+epoch 11 loss=0.5795 val_acc=0.9835 val_macroF1=0.9814 lr=1.26e-05 1494s
+epoch 12 loss=0.5774 val_acc=0.9870 val_macroF1=0.9833 lr=5.76e-06 1621s
+epoch 13 loss=0.5771 val_acc=0.9783 val_macroF1=0.9766 lr=1.47e-06 1750s
+epoch 14 loss=0.5759 val_acc=0.9844 val_macroF1=0.9810 lr=3.76e-11 1880s
+early stop at epoch 14
+BEST epoch=10 val_acc=0.9878 val_macroF1=0.9825

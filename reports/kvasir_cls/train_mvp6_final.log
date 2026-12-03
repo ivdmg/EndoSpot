@@ -1,0 +1,51 @@
+device=mps arch=resnet50 size=224 batch=32 epochs=8 class_weight=sqrt
+amp=True
+train=24139 val=1267 steps/epoch=755 total=6040
+epoch 01 loss=1.5261 val_acc=0.8421 val_macroF1=0.6761 lr=9.99e-05 1206s
+epoch 02 loss=1.3243 val_acc=0.8911 val_macroF1=0.7434 lr=9.51e-05 2298s
+python(89920) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(89921) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(89922) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(89923) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+epoch 03 loss=1.2277 val_acc=0.9227 val_macroF1=0.8070 lr=8.12e-05 3615s
+python(90300) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(90301) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(90302) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(90303) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+epoch 04 loss=1.1814 val_acc=0.9440 val_macroF1=0.8618 lr=6.12e-05 4946s
+python(90730) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(90731) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(90732) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(90733) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+epoch 05 loss=1.1420 val_acc=0.9376 val_macroF1=0.8653 lr=3.89e-05 6251s
+python(91142) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(91143) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(91144) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(91145) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+epoch 06 loss=1.0870 val_acc=0.9503 val_macroF1=0.8795 lr=1.88e-05 7642s
+python(91584) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(91585) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(91586) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(91587) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+epoch 07 loss=1.0520 val_acc=0.9526 val_macroF1=0.8892 lr=4.96e-06 9014s
+python(92011) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(92012) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(92013) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+python(92014) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+epoch 08 loss=1.0399 val_acc=0.9487 val_macroF1=0.8802 lr=8.83e-12 10372s
+DONE best_val_acc=0.9526
+test_top1_acc   = 0.9266
+test_macro_f1   = 0.4796  (over 6 classes with test data)
+test_macro_prec = 0.5650
+test_macro_rec  = 0.5051
+test_samples    = 19781
+
+class                   supp   prec    rec     f1
+normal_clean_mucosa    18485  0.985  0.963  0.974
+bleeding                 424  0.906  0.769  0.832
+polyp                     34  0.308  0.118  0.170
+ulcer                    582  0.438  0.108  0.174
+erosion                  161  0.078  0.547  0.137
+angiectasia               95  0.676  0.526  0.592
+
+wrote reports/kvasir_cls/test_results.json, reports/kvasir_cls/per_class.csv, reports/kvasir_cls/confusion.png

@@ -1,0 +1,199 @@
+source,split,class_id,frames,groups,positive,negative,unknown,positive_groups,negative_groups
+CapsuleVision-AIIMS,train,ampulla_of_vater,0,0,0,0,0,0,0
+CapsuleVision-AIIMS,train,angiectasia,0,0,0,0,0,0,0
+CapsuleVision-AIIMS,train,blood_fresh,0,0,0,0,0,0,0
+CapsuleVision-AIIMS,train,blood_hematin,0,0,0,0,0,0,0
+CapsuleVision-AIIMS,train,erosion,0,0,0,0,0,0,0
+CapsuleVision-AIIMS,train,erythema,0,0,0,0,0,0,0
+CapsuleVision-AIIMS,train,foreign_body,0,0,0,0,0,0,0
+CapsuleVision-AIIMS,train,ileocecal_valve,0,0,0,0,0,0,0
+CapsuleVision-AIIMS,train,lymphangiectasia,0,0,0,0,0,0,0
+CapsuleVision-AIIMS,train,normal_clean_mucosa,0,0,0,0,0,0,0
+CapsuleVision-AIIMS,train,polyp,0,0,0,0,0,0,0
+CapsuleVision-AIIMS,train,pylorus,0,0,0,0,0,0,0
+CapsuleVision-AIIMS,train,reduced_mucosal_view,0,0,0,0,0,0,0
+CapsuleVision-AIIMS,train,ulcer,0,0,0,0,0,0,0
+CapsuleVision-AIIMS,train,worms,0,0,0,0,0,0,0
+CapsuleVision-AIIMS,train,galar_active_bleeding,0,0,0,0,0,0,0
+CapsuleVision-AIIMS,train,galar_blood,0,0,0,0,0,0,0
+CapsuleVision-AIIMS,train,ibd,0,0,0,0,0,0,0
+CapsuleVision-AIIMS,train,esophagitis,0,0,0,0,0,0,0
+CapsuleVision-AIIMS,train,varices,0,0,0,0,0,0,0
+CapsuleVision-AIIMS,train,celiac,0,0,0,0,0,0,0
+CapsuleVision-AIIMS,train,cancer,0,0,0,0,0,0,0
+CapsuleVision-AIIMS,train,good_view,0,0,0,0,0,0,0
+CapsuleVision-AIIMS,train,galar_reduced_view,0,0,0,0,0,0,0
+CapsuleVision-AIIMS,train,no_view,0,0,0,0,0,0,0
+CapsuleVision-AIIMS,train,bubbles,0,0,0,0,0,0,0
+CapsuleVision-AIIMS,train,dirt,0,0,0,0,0,0,0
+CapsuleVision-AIIMS,train,z_line,0,0,0,0,0,0,0
+CapsuleVision-AIIMS,train,mouth,0,0,0,0,0,0,0
+CapsuleVision-AIIMS,train,esophagus,0,0,0,0,0,0,0
+CapsuleVision-AIIMS,train,stomach,0,0,0,0,0,0,0
+CapsuleVision-AIIMS,train,small_intestine,0,0,0,0,0,0,0
+CapsuleVision-AIIMS,train,colon,0,0,0,0,0,0,0
+CapsuleVision-AIIMS,validation,ampulla_of_vater,308,1,0,0,308,0,0
+CapsuleVision-AIIMS,validation,angiectasia,308,1,0,0,308,0,0
+CapsuleVision-AIIMS,validation,blood_fresh,308,1,0,0,308,0,0
+CapsuleVision-AIIMS,validation,blood_hematin,308,1,0,0,308,0,0
+CapsuleVision-AIIMS,validation,erosion,308,1,0,0,308,0,0
+CapsuleVision-AIIMS,validation,erythema,308,1,0,0,308,0,0
+CapsuleVision-AIIMS,validation,foreign_body,308,1,0,0,308,0,0
+CapsuleVision-AIIMS,validation,ileocecal_valve,308,1,0,0,308,0,0
+CapsuleVision-AIIMS,validation,lymphangiectasia,308,1,0,0,308,0,0
+CapsuleVision-AIIMS,validation,normal_clean_mucosa,308,1,0,0,308,0,0
+CapsuleVision-AIIMS,validation,polyp,308,1,0,0,308,0,0
+CapsuleVision-AIIMS,validation,pylorus,308,1,0,0,308,0,0
+CapsuleVision-AIIMS,validation,reduced_mucosal_view,308,1,0,0,308,0,0
+CapsuleVision-AIIMS,validation,ulcer,308,1,90,0,218,1,0
+CapsuleVision-AIIMS,validation,worms,308,1,218,0,90,1,0
+CapsuleVision-AIIMS,validation,galar_active_bleeding,308,1,0,0,308,0,0
+CapsuleVision-AIIMS,validation,galar_blood,308,1,0,0,308,0,0
+CapsuleVision-AIIMS,validation,ibd,308,1,0,0,308,0,0
+CapsuleVision-AIIMS,validation,esophagitis,308,1,0,0,308,0,0
+CapsuleVision-AIIMS,validation,varices,308,1,0,0,308,0,0
+CapsuleVision-AIIMS,validation,celiac,308,1,0,0,308,0,0
+CapsuleVision-AIIMS,validation,cancer,308,1,0,0,308,0,0
+CapsuleVision-AIIMS,validation,good_view,308,1,0,0,308,0,0
+CapsuleVision-AIIMS,validation,galar_reduced_view,308,1,0,0,308,0,0
+CapsuleVision-AIIMS,validation,no_view,308,1,0,0,308,0,0
+CapsuleVision-AIIMS,validation,bubbles,308,1,0,0,308,0,0
+CapsuleVision-AIIMS,validation,dirt,308,1,0,0,308,0,0
+CapsuleVision-AIIMS,validation,z_line,308,1,0,0,308,0,0
+CapsuleVision-AIIMS,validation,mouth,308,1,0,0,308,0,0
+CapsuleVision-AIIMS,validation,esophagus,308,1,0,0,308,0,0
+CapsuleVision-AIIMS,validation,stomach,308,1,0,0,308,0,0
+CapsuleVision-AIIMS,validation,small_intestine,308,1,0,0,308,0,0
+CapsuleVision-AIIMS,validation,colon,308,1,0,0,308,0,0
+Galar v2,train,ampulla_of_vater,13255,48,123,13132,0,8,48
+Galar v2,train,angiectasia,13255,48,493,12762,0,23,48
+Galar v2,train,blood_fresh,13255,48,0,0,13255,0,0
+Galar v2,train,blood_hematin,13255,48,147,13108,0,11,48
+Galar v2,train,erosion,13255,48,1024,12231,0,30,48
+Galar v2,train,erythema,13255,48,478,12777,0,17,48
+Galar v2,train,foreign_body,13255,48,14,13241,0,3,48
+Galar v2,train,ileocecal_valve,13255,48,109,13146,0,32,48
+Galar v2,train,lymphangiectasia,13255,48,496,12759,0,18,48
+Galar v2,train,normal_clean_mucosa,13255,48,0,0,13255,0,0
+Galar v2,train,polyp,13255,48,795,12460,0,21,48
+Galar v2,train,pylorus,13255,48,177,13078,0,40,48
+Galar v2,train,reduced_mucosal_view,13255,48,0,0,13255,0,0
+Galar v2,train,ulcer,13255,48,370,12885,0,10,48
+Galar v2,train,worms,13255,48,0,0,13255,0,0
+Galar v2,train,galar_active_bleeding,13255,48,87,13168,0,6,48
+Galar v2,train,galar_blood,13255,48,1259,11996,0,35,48
+Galar v2,train,ibd,13255,48,564,12691,0,4,48
+Galar v2,train,esophagitis,13255,48,0,13255,0,0,48
+Galar v2,train,varices,13255,48,0,13255,0,0,48
+Galar v2,train,celiac,13255,48,0,13255,0,0,48
+Galar v2,train,cancer,13255,48,1,13254,0,1,48
+Galar v2,train,good_view,13255,48,967,757,11531,5,5
+Galar v2,train,galar_reduced_view,13255,48,513,1211,11531,5,5
+Galar v2,train,no_view,13255,48,290,1434,11531,5,5
+Galar v2,train,bubbles,13255,48,1178,546,11531,5,5
+Galar v2,train,dirt,13255,48,938,786,11531,5,5
+Galar v2,train,z_line,13255,48,16,13239,0,11,48
+Galar v2,train,mouth,13255,48,72,13183,0,37,48
+Galar v2,train,esophagus,13255,48,43,13212,0,17,48
+Galar v2,train,stomach,13255,48,1564,11691,0,44,48
+Galar v2,train,small_intestine,13255,48,7611,5644,0,48,48
+Galar v2,train,colon,13255,48,3964,9291,0,44,48
+Galar v2,validation,ampulla_of_vater,12482,12,0,12482,0,0,12
+Galar v2,validation,angiectasia,12482,12,166,12316,0,7,12
+Galar v2,validation,blood_fresh,12482,12,0,0,12482,0,0
+Galar v2,validation,blood_hematin,12482,12,168,12314,0,2,12
+Galar v2,validation,erosion,12482,12,743,11739,0,7,12
+Galar v2,validation,erythema,12482,12,79,12403,0,3,12
+Galar v2,validation,foreign_body,12482,12,16,12466,0,1,12
+Galar v2,validation,ileocecal_valve,12482,12,9,12473,0,6,12
+Galar v2,validation,lymphangiectasia,12482,12,519,11963,0,9,12
+Galar v2,validation,normal_clean_mucosa,12482,12,0,0,12482,0,0
+Galar v2,validation,polyp,12482,12,140,12342,0,3,12
+Galar v2,validation,pylorus,12482,12,9,12473,0,4,12
+Galar v2,validation,reduced_mucosal_view,12482,12,0,0,12482,0,0
+Galar v2,validation,ulcer,12482,12,351,12131,0,3,12
+Galar v2,validation,worms,12482,12,0,0,12482,0,0
+Galar v2,validation,galar_active_bleeding,12482,12,85,12397,0,5,12
+Galar v2,validation,galar_blood,12482,12,2021,10461,0,10,12
+Galar v2,validation,ibd,12482,12,0,12482,0,0,12
+Galar v2,validation,esophagitis,12482,12,0,12482,0,0,12
+Galar v2,validation,varices,12482,12,0,12482,0,0,12
+Galar v2,validation,celiac,12482,12,0,12482,0,0,12
+Galar v2,validation,cancer,12482,12,0,12482,0,0,12
+Galar v2,validation,good_view,12482,12,508,226,11748,1,1
+Galar v2,validation,galar_reduced_view,12482,12,211,523,11748,1,1
+Galar v2,validation,no_view,12482,12,15,719,11748,1,1
+Galar v2,validation,bubbles,12482,12,476,258,11748,1,1
+Galar v2,validation,dirt,12482,12,253,481,11748,1,1
+Galar v2,validation,z_line,12482,12,1,12481,0,1,12
+Galar v2,validation,mouth,12482,12,82,12400,0,5,12
+Galar v2,validation,esophagus,12482,12,7,12475,0,3,12
+Galar v2,validation,stomach,12482,12,1084,11398,0,12,12
+Galar v2,validation,small_intestine,12482,12,6957,5525,0,12,12
+Galar v2,validation,colon,12482,12,4352,8130,0,11,12
+Kvasir-Capsule,train,ampulla_of_vater,19833,16,10,0,19823,1,0
+Kvasir-Capsule,train,angiectasia,19833,16,708,0,19125,3,0
+Kvasir-Capsule,train,blood_fresh,19833,16,424,0,19409,1,0
+Kvasir-Capsule,train,blood_hematin,19833,16,0,0,19833,0,0
+Kvasir-Capsule,train,erosion,19833,16,129,0,19704,3,0
+Kvasir-Capsule,train,erythema,19833,16,36,0,19797,2,0
+Kvasir-Capsule,train,foreign_body,19833,16,197,0,19636,2,0
+Kvasir-Capsule,train,ileocecal_valve,19833,16,2165,0,17668,13,0
+Kvasir-Capsule,train,lymphangiectasia,19833,16,518,0,19315,2,0
+Kvasir-Capsule,train,normal_clean_mucosa,19833,16,13576,0,6257,15,0
+Kvasir-Capsule,train,polyp,19833,16,55,0,19778,1,0
+Kvasir-Capsule,train,pylorus,19833,16,509,0,19324,11,0
+Kvasir-Capsule,train,reduced_mucosal_view,19833,16,932,0,18901,3,0
+Kvasir-Capsule,train,ulcer,19833,16,582,0,19251,1,0
+Kvasir-Capsule,train,worms,19833,16,0,0,19833,0,0
+Kvasir-Capsule,train,galar_active_bleeding,19833,16,0,0,19833,0,0
+Kvasir-Capsule,train,galar_blood,19833,16,0,0,19833,0,0
+Kvasir-Capsule,train,ibd,19833,16,0,0,19833,0,0
+Kvasir-Capsule,train,esophagitis,19833,16,0,0,19833,0,0
+Kvasir-Capsule,train,varices,19833,16,0,0,19833,0,0
+Kvasir-Capsule,train,celiac,19833,16,0,0,19833,0,0
+Kvasir-Capsule,train,cancer,19833,16,0,0,19833,0,0
+Kvasir-Capsule,train,good_view,19833,16,0,0,19833,0,0
+Kvasir-Capsule,train,galar_reduced_view,19833,16,0,0,19833,0,0
+Kvasir-Capsule,train,no_view,19833,16,0,0,19833,0,0
+Kvasir-Capsule,train,bubbles,19833,16,0,0,19833,0,0
+Kvasir-Capsule,train,dirt,19833,16,0,0,19833,0,0
+Kvasir-Capsule,train,z_line,19833,16,0,0,19833,0,0
+Kvasir-Capsule,train,mouth,19833,16,0,0,19833,0,0
+Kvasir-Capsule,train,esophagus,19833,16,0,0,19833,0,0
+Kvasir-Capsule,train,stomach,19833,16,0,0,19833,0,0
+Kvasir-Capsule,train,small_intestine,19833,16,0,0,19833,0,0
+Kvasir-Capsule,train,colon,19833,16,0,0,19833,0,0
+Kvasir-Capsule,validation,ampulla_of_vater,16805,18,0,0,16805,0,0
+Kvasir-Capsule,validation,angiectasia,16805,18,119,0,16686,2,0
+Kvasir-Capsule,validation,blood_fresh,16805,18,22,0,16783,1,0
+Kvasir-Capsule,validation,blood_hematin,16805,18,12,0,16793,1,0
+Kvasir-Capsule,validation,erosion,16805,18,273,0,16532,4,0
+Kvasir-Capsule,validation,erythema,16805,18,123,0,16682,1,0
+Kvasir-Capsule,validation,foreign_body,16805,18,573,0,16232,1,0
+Kvasir-Capsule,validation,ileocecal_valve,16805,18,1269,0,15536,15,0
+Kvasir-Capsule,validation,lymphangiectasia,16805,18,74,0,16731,1,0
+Kvasir-Capsule,validation,normal_clean_mucosa,16805,18,12754,0,4051,15,0
+Kvasir-Capsule,validation,polyp,16805,18,0,0,16805,0,0
+Kvasir-Capsule,validation,pylorus,16805,18,706,0,16099,15,0
+Kvasir-Capsule,validation,reduced_mucosal_view,16805,18,880,0,15925,3,0
+Kvasir-Capsule,validation,ulcer,16805,18,0,0,16805,0,0
+Kvasir-Capsule,validation,worms,16805,18,0,0,16805,0,0
+Kvasir-Capsule,validation,galar_active_bleeding,16805,18,0,0,16805,0,0
+Kvasir-Capsule,validation,galar_blood,16805,18,0,0,16805,0,0
+Kvasir-Capsule,validation,ibd,16805,18,0,0,16805,0,0
+Kvasir-Capsule,validation,esophagitis,16805,18,0,0,16805,0,0
+Kvasir-Capsule,validation,varices,16805,18,0,0,16805,0,0
+Kvasir-Capsule,validation,celiac,16805,18,0,0,16805,0,0
+Kvasir-Capsule,validation,cancer,16805,18,0,0,16805,0,0
+Kvasir-Capsule,validation,good_view,16805,18,0,0,16805,0,0
+Kvasir-Capsule,validation,galar_reduced_view,16805,18,0,0,16805,0,0
+Kvasir-Capsule,validation,no_view,16805,18,0,0,16805,0,0
+Kvasir-Capsule,validation,bubbles,16805,18,0,0,16805,0,0
+Kvasir-Capsule,validation,dirt,16805,18,0,0,16805,0,0
+Kvasir-Capsule,validation,z_line,16805,18,0,0,16805,0,0
+Kvasir-Capsule,validation,mouth,16805,18,0,0,16805,0,0
+Kvasir-Capsule,validation,esophagus,16805,18,0,0,16805,0,0
+Kvasir-Capsule,validation,stomach,16805,18,0,0,16805,0,0
+Kvasir-Capsule,validation,small_intestine,16805,18,0,0,16805,0,0
+Kvasir-Capsule,validation,colon,16805,18,0,0,16805,0,0

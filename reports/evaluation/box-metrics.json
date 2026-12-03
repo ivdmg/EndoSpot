@@ -1,0 +1,69 @@
+{
+  "frames": 420,
+  "boxes": 420,
+  "predictions": 0,
+  "mAP50": 0.0,
+  "mAP50_95": 0.0,
+  "classes": {
+    "ampulla_of_vater": {
+      "AP50": null,
+      "AP50_95": null
+    },
+    "angiectasia": {
+      "AP50": 0.0,
+      "AP50_95": 0.0
+    },
+    "blood_fresh": {
+      "AP50": null,
+      "AP50_95": null
+    },
+    "blood_hematin": {
+      "AP50": null,
+      "AP50_95": null
+    },
+    "erosion": {
+      "AP50": 0.0,
+      "AP50_95": 0.0
+    },
+    "erythema": {
+      "AP50": null,
+      "AP50_95": null
+    },
+    "foreign_body": {
+      "AP50": 0.0,
+      "AP50_95": 0.0
+    },
+    "ileocecal_valve": {
+      "AP50": null,
+      "AP50_95": null
+    },
+    "lymphangiectasia": {
+      "AP50": null,
+      "AP50_95": null
+    },
+    "normal_clean_mucosa": {
+      "AP50": null,
+      "AP50_95": null
+    },
+    "polyp": {
+      "AP50": null,
+      "AP50_95": null
+    },
+    "pylorus": {
+      "AP50": null,
+      "AP50_95": null
+    },
+    "reduced_mucosal_view": {
+      "AP50": null,
+      "AP50_95": null
+    },
+    "ulcer": {
+      "AP50": 0.0,
+      "AP50_95": 0.0
+    },
+    "worms": {
+      "AP50": null,
+      "AP50_95": null
+    }
+  }
+}

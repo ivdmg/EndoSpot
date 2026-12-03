@@ -1,0 +1,15 @@
+class_id,model,step,source,target,draws,unique_sha,available_sha,groups,available_groups,episodes,available_episodes
+ulcer,galar224,256,Galar,0,1024,942,12885,48,48,0,0
+ulcer,galar224,256,Galar,1,1024,252,370,10,10,155,172
+ulcer,galar320,384,Galar,0,1536,1355,12885,48,48,0,0
+ulcer,galar320,384,Galar,1,1536,286,370,10,10,164,172
+ulcer,joint224,512,Galar,0,2048,1754,12885,48,48,0,0
+ulcer,joint224,512,Galar,1,2048,305,370,10,10,167,172
+ulcer,joint224,512,Kvasir,1,1024,478,582,1,1,0,0
+angiectasia,galar224,384,Galar,0,1536,1369,12762,48,48,0,0
+angiectasia,galar224,384,Galar,1,1536,333,493,23,23,253,274
+angiectasia,galar320,384,Galar,0,1536,1369,12762,48,48,0,0
+angiectasia,galar320,384,Galar,1,1536,333,493,23,23,253,274
+angiectasia,joint224,128,Galar,0,512,489,12762,48,48,0,0
+angiectasia,joint224,128,Galar,1,512,217,493,23,23,181,274
+angiectasia,joint224,128,Kvasir,1,256,215,708,3,3,0,0

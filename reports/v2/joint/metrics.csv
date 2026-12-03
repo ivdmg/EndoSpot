@@ -1,0 +1,199 @@
+model,source,class_id,threshold,studies,positive_studies,negative_studies,reason,tp,fp,fn,tn,known,positive,precision,recall,ap,raw_tp,raw_fp,raw_fn,raw_tn
+yolo,Kvasir-Capsule,ampulla_of_vater,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+yolo,CapsuleVision-AIIMS,ampulla_of_vater,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+yolo,Galar v2,ampulla_of_vater,,12,0,12,missing Dresden calibration support,,,,,12482,0,,,,,,,
+yolo,Kvasir-Capsule,angiectasia,0.6325360536575317,2,2,0,,0.0,0.0,119.0,0.0,119,119,,0.0,,0.0,0.0,119.0,0.0
+yolo,CapsuleVision-AIIMS,angiectasia,0.6325360536575317,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+yolo,Galar v2,angiectasia,0.6325360536575317,12,7,12,,15.0,3.375,1334.0,660985.625,12482,166,0.8163265306122449,0.01111934766493699,0.011306361220098586,1.0,1.0,165.0,12315.0
+yolo,Kvasir-Capsule,blood_fresh,,1,1,0,missing Dresden calibration support,,,,,22,22,,,,,,,
+yolo,CapsuleVision-AIIMS,blood_fresh,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+yolo,Galar v2,blood_fresh,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+yolo,Kvasir-Capsule,blood_hematin,0.009730055928230286,1,1,0,,0.0,0.0,12.0,0.0,12,12,,0.0,,0.0,0.0,12.0,0.0
+yolo,CapsuleVision-AIIMS,blood_hematin,0.009730055928230286,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+yolo,Galar v2,blood_hematin,0.009730055928230286,12,2,12,,500.3125,80159.27083333333,1065.6875,580612.7291666666,12482,168,0.006202765738727058,0.31948435504469985,0.00405197385152724,67.0,3212.0,101.0,9102.0
+yolo,Kvasir-Capsule,erosion,0.4729842245578766,4,4,0,,9.0,0.0,264.0,0.0,273,273,,0.03296703296703297,,9.0,0.0,264.0,0.0
+yolo,CapsuleVision-AIIMS,erosion,0.4729842245578766,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+yolo,Galar v2,erosion,0.4729842245578766,12,7,12,,1813.4375,10139.395833333334,8183.5625,642201.6041666666,12482,743,0.15171612030620354,0.18139816945083526,0.07444994622304646,86.0,289.0,657.0,11450.0
+yolo,Kvasir-Capsule,erythema,0.268367737531662,1,1,0,,3.0,0.0,120.0,0.0,123,123,,0.024390243902439025,,3.0,0.0,120.0,0.0
+yolo,CapsuleVision-AIIMS,erythema,0.268367737531662,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+yolo,Galar v2,erythema,0.268367737531662,12,3,12,,4.0,1617.3125,269.0,660447.6875,12482,79,0.002467136964650553,0.014652014652014652,0.0005039365970196638,4.0,107.0,75.0,12296.0
+yolo,Kvasir-Capsule,foreign_body,0.00042600862798281014,1,1,0,,539.0,0.0,34.0,0.0,573,573,,0.9406631762652705,,539.0,0.0,34.0,0.0
+yolo,CapsuleVision-AIIMS,foreign_body,0.00042600862798281014,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+yolo,Galar v2,foreign_body,0.00042600862798281014,12,1,12,,7.75,141544.625,23.25,520762.375,12482,16,5.4750052763155684e-05,0.25,4.071846089509455e-05,4.0,2270.0,12.0,10196.0
+yolo,Kvasir-Capsule,ileocecal_valve,0.24370735883712769,15,15,0,,800.0,0.0,469.0,0.0,1269,1269,,0.6304176516942475,,800.0,0.0,469.0,0.0
+yolo,CapsuleVision-AIIMS,ileocecal_valve,0.24370735883712769,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+yolo,Galar v2,ileocecal_valve,0.24370735883712769,12,6,12,,333.25,45136.916666666664,106.04166666666666,616761.7916666666,12482,9,0.007328981273435696,0.7586076069429954,0.005034958493025451,2.0,587.0,7.0,11886.0
+yolo,Kvasir-Capsule,lymphangiectasia,0.05376909300684929,1,1,0,,2.0,0.0,72.0,0.0,74,74,,0.02702702702702703,,2.0,0.0,72.0,0.0
+yolo,CapsuleVision-AIIMS,lymphangiectasia,0.05376909300684929,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+yolo,Galar v2,lymphangiectasia,0.05376909300684929,12,9,12,,673.625,63454.583333333336,2587.375,595622.4166666666,12482,519,0.010504347735688337,0.2065700705305121,0.007814468268473472,157.0,1227.0,362.0,10736.0
+yolo,Kvasir-Capsule,normal_clean_mucosa,,15,15,0,missing Dresden calibration support,,,,,12754,12754,,,,,,,
+yolo,CapsuleVision-AIIMS,normal_clean_mucosa,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+yolo,Galar v2,normal_clean_mucosa,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+yolo,Kvasir-Capsule,polyp,0.07759878039360046,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+yolo,CapsuleVision-AIIMS,polyp,0.07759878039360046,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+yolo,Galar v2,polyp,0.07759878039360046,12,3,12,,413.3125,96276.08333333334,240.6875,565407.9166666666,12482,140,0.004274641458226093,0.6319762996941896,0.0029321613143896874,43.0,2557.0,97.0,9785.0
+yolo,Kvasir-Capsule,pylorus,0.4240711033344269,15,15,0,,182.0,0.0,524.0,0.0,706,706,,0.2577903682719547,,182.0,0.0,524.0,0.0
+yolo,CapsuleVision-AIIMS,pylorus,0.4240711033344269,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+yolo,Galar v2,pylorus,0.4240711033344269,12,4,12,,8.875,3718.8958333333335,190.66666666666669,658419.5625,12482,9,0.0023807793978751824,0.044476926289413236,0.0011879822079095396,1.0,99.0,8.0,12374.0
+yolo,Kvasir-Capsule,reduced_mucosal_view,,3,3,0,missing Dresden calibration support,,,,,880,880,,,,,,,
+yolo,CapsuleVision-AIIMS,reduced_mucosal_view,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+yolo,Galar v2,reduced_mucosal_view,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+yolo,Kvasir-Capsule,ulcer,0.3566792607307434,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+yolo,CapsuleVision-AIIMS,ulcer,0.3566792607307434,1,1,0,,12.0,0.0,78.0,0.0,90,90,,0.13333333333333333,,12.0,0.0,78.0,0.0
+yolo,Galar v2,ulcer,0.3566792607307434,12,3,12,,763.9375,4546.166666666666,4033.0625,652994.8333333334,12482,351,0.1438648802401083,0.15925317907025224,0.08555885805120556,37.0,221.0,314.0,11910.0
+yolo,Kvasir-Capsule,worms,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+yolo,CapsuleVision-AIIMS,worms,,1,1,0,missing Dresden calibration support,,,,,218,218,,,,,,,
+yolo,Galar v2,worms,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+yolo,Kvasir-Capsule,galar_active_bleeding,0.001737962244078517,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+yolo,CapsuleVision-AIIMS,galar_active_bleeding,0.001737962244078517,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+yolo,Galar v2,galar_active_bleeding,0.001737962244078517,12,5,12,,162.875,129235.04166666667,145.125,532794.9583333333,12482,85,0.0012587142374136625,0.528814935064935,0.0010108765602698524,61.0,5469.0,24.0,6928.0
+yolo,Kvasir-Capsule,galar_blood,0.7262829542160034,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+yolo,CapsuleVision-AIIMS,galar_blood,0.7262829542160034,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+yolo,Galar v2,galar_blood,0.7262829542160034,12,10,12,,31903.625,34865.91666666667,35022.375,560546.0833333334,12482,2021,0.47781704357463384,0.47670001195350087,0.4062575231495182,807.0,1303.0,1214.0,9158.0
+yolo,Kvasir-Capsule,ibd,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+yolo,CapsuleVision-AIIMS,ibd,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+yolo,Galar v2,ibd,,12,0,12,missing Dresden calibration support,,,,,12482,0,,,,,,,
+yolo,Kvasir-Capsule,esophagitis,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+yolo,CapsuleVision-AIIMS,esophagitis,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+yolo,Galar v2,esophagitis,,12,0,12,missing Dresden calibration support,,,,,12482,0,,,,,,,
+yolo,Kvasir-Capsule,varices,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+yolo,CapsuleVision-AIIMS,varices,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+yolo,Galar v2,varices,,12,0,12,missing Dresden calibration support,,,,,12482,0,,,,,,,
+yolo,Kvasir-Capsule,celiac,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+yolo,CapsuleVision-AIIMS,celiac,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+yolo,Galar v2,celiac,,12,0,12,missing Dresden calibration support,,,,,12482,0,,,,,,,
+yolo,Kvasir-Capsule,cancer,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+yolo,CapsuleVision-AIIMS,cancer,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+yolo,Galar v2,cancer,,12,0,12,missing Dresden calibration support,,,,,12482,0,,,,,,,
+yolo,Kvasir-Capsule,good_view,0.9036609530448914,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+yolo,CapsuleVision-AIIMS,good_view,0.9036609530448914,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+yolo,Galar v2,good_view,0.9036609530448914,1,1,1,,3926.354166666667,622.25,623.5,1636.8958333333333,734,508,0.8631997911447193,0.8629626407439799,0.9330914515205672,439.0,67.0,69.0,159.0
+yolo,Kvasir-Capsule,galar_reduced_view,0.10292274504899979,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+yolo,CapsuleVision-AIIMS,galar_reduced_view,0.10292274504899979,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+yolo,Galar v2,galar_reduced_view,0.10292274504899979,1,1,1,,1577.4791666666667,545.5625,506.60416666666663,4179.354166666667,734,211,0.743027888446215,0.7569175096965093,0.8026615745693801,155.0,54.0,56.0,469.0
+yolo,Kvasir-Capsule,no_view,0.5016120076179504,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+yolo,CapsuleVision-AIIMS,no_view,0.5016120076179504,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+yolo,Galar v2,no_view,0.5016120076179504,1,1,1,,148.4375,26.5625,26.625,6607.375,734,15,0.8482142857142857,0.8479114601927883,0.9072305668381035,13.0,4.0,2.0,715.0
+yolo,Kvasir-Capsule,bubbles,0.7580819129943848,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+yolo,CapsuleVision-AIIMS,bubbles,0.7580819129943848,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+yolo,Galar v2,bubbles,0.7580819129943848,1,1,1,,3535.479166666667,782.5208333333334,818.4375,1672.5625,734,476,0.8187770186814884,0.812022699867935,0.9040233857855453,392.0,88.0,84.0,170.0
+yolo,Kvasir-Capsule,dirt,0.27523112297058105,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+yolo,CapsuleVision-AIIMS,dirt,0.27523112297058105,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+yolo,Galar v2,dirt,0.27523112297058105,1,1,1,,1699.5416666666667,840.6875,845.3125,3423.4583333333335,734,253,0.6690505285776381,0.6678346008694014,0.705075434847959,158.0,93.0,95.0,388.0
+yolo,Kvasir-Capsule,z_line,0.002072541043162346,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+yolo,CapsuleVision-AIIMS,z_line,0.002072541043162346,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+yolo,Galar v2,z_line,0.002072541043162346,12,1,12,,1.125,12722.208333333332,0.0,649614.6666666666,12482,1,8.842022530783338e-05,1.0,8.842022530783327e-05,1.0,623.0,0.0,11858.0
+yolo,Kvasir-Capsule,mouth,0.917351484298706,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+yolo,CapsuleVision-AIIMS,mouth,0.917351484298706,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+yolo,Galar v2,mouth,0.917351484298706,12,5,12,,271.66666666666663,162.91666666666669,189.33333333333331,661714.0833333334,12482,82,0.6251198465963566,0.589298626174982,0.6178457566679257,49.0,10.0,33.0,12390.0
+yolo,Kvasir-Capsule,esophagus,0.14285902678966522,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+yolo,CapsuleVision-AIIMS,esophagus,0.14285902678966522,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+yolo,Galar v2,esophagus,0.14285902678966522,12,3,12,,73.83333333333333,754.625,46.291666666666664,661463.25,12482,7,0.08912135995574108,0.6146375303503295,0.055459322561966215,4.0,66.0,3.0,12409.0
+yolo,Kvasir-Capsule,stomach,0.4830249845981598,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+yolo,CapsuleVision-AIIMS,stomach,0.4830249845981598,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+yolo,Galar v2,stomach,0.4830249845981598,12,12,12,,26181.062499999996,8001.416666666666,8124.75,620030.7708333334,12482,1084,0.7659205282433312,0.7631669560369688,0.8474747652155395,771.0,166.0,313.0,11232.0
+yolo,Kvasir-Capsule,small_intestine,0.745957612991333,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+yolo,CapsuleVision-AIIMS,small_intestine,0.745957612991333,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+yolo,Galar v2,small_intestine,0.745957612991333,12,12,12,,211597.7291666667,28257.208333333336,28178.979166666664,394304.0833333333,12482,6957,0.8821904246464247,0.8824782466881949,0.945256260950992,5826.0,295.0,1131.0,5230.0
+yolo,Kvasir-Capsule,colon,0.07184211909770966,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+yolo,CapsuleVision-AIIMS,colon,0.07184211909770966,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+yolo,Galar v2,colon,0.07184211909770966,12,11,12,,356427.125,31811.5625,31247.229166666664,242852.0833333333,12482,4352,0.918061843076883,0.9193982556988202,0.9706469022926797,3964.0,1228.0,388.0,6902.0
+resnet,Kvasir-Capsule,ampulla_of_vater,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+resnet,CapsuleVision-AIIMS,ampulla_of_vater,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+resnet,Galar v2,ampulla_of_vater,,12,0,12,missing Dresden calibration support,,,,,12482,0,,,,,,,
+resnet,Kvasir-Capsule,angiectasia,0.4248165786266327,2,2,0,,0.0,0.0,119.0,0.0,119,119,,0.0,,0.0,0.0,119.0,0.0
+resnet,CapsuleVision-AIIMS,angiectasia,0.4248165786266327,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+resnet,Galar v2,angiectasia,0.4248165786266327,12,7,12,,45.0,649.4375,1304.0,660339.5625,12482,166,0.06480064800648007,0.033358042994810974,0.006374545605938896,3.0,10.0,163.0,12306.0
+resnet,Kvasir-Capsule,blood_fresh,,1,1,0,missing Dresden calibration support,,,,,22,22,,,,,,,
+resnet,CapsuleVision-AIIMS,blood_fresh,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+resnet,Galar v2,blood_fresh,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+resnet,Kvasir-Capsule,blood_hematin,0.015652161091566086,1,1,0,,0.0,0.0,12.0,0.0,12,12,,0.0,,0.0,0.0,12.0,0.0
+resnet,CapsuleVision-AIIMS,blood_hematin,0.015652161091566086,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+resnet,Galar v2,blood_hematin,0.015652161091566086,12,2,12,,714.5625,112112.85416666667,851.4375,548659.1458333333,12482,168,0.006333234608314025,0.4562978927203065,0.005051103477490117,66.0,2503.0,102.0,9811.0
+resnet,Kvasir-Capsule,erosion,0.22907179594039917,4,4,0,,38.0,0.0,235.0,0.0,273,273,,0.1391941391941392,,38.0,0.0,235.0,0.0
+resnet,CapsuleVision-AIIMS,erosion,0.22907179594039917,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+resnet,Galar v2,erosion,0.22907179594039917,12,7,12,,2647.875,16507.291666666668,7349.125,635833.7083333334,12482,743,0.1382329397638583,0.2648669600880264,0.07008917114674824,140.0,379.0,603.0,11360.0
+resnet,Kvasir-Capsule,erythema,0.07131019234657288,1,1,0,,30.0,0.0,93.0,0.0,123,123,,0.24390243902439024,,30.0,0.0,93.0,0.0
+resnet,CapsuleVision-AIIMS,erythema,0.07131019234657288,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+resnet,Galar v2,erythema,0.07131019234657288,12,3,12,,23.625,31328.645833333336,249.375,630736.3541666667,12482,79,0.0007535339346099997,0.08653846153846154,0.0005971588171139118,7.0,603.0,72.0,11800.0
+resnet,Kvasir-Capsule,foreign_body,0.00016062452050391585,1,1,0,,573.0,0.0,0.0,0.0,573,573,,1.0,,573.0,0.0,0.0,0.0
+resnet,CapsuleVision-AIIMS,foreign_body,0.00016062452050391585,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+resnet,Galar v2,foreign_body,0.00016062452050391585,12,1,12,,31.0,544516.0625,0.0,117790.9375,12482,16,5.692804559018258e-05,1.0,3.6543418688231545e-05,16.0,9854.0,0.0,2612.0
+resnet,Kvasir-Capsule,ileocecal_valve,0.03820044919848442,15,15,0,,993.0,0.0,276.0,0.0,1269,1269,,0.7825059101654847,,993.0,0.0,276.0,0.0
+resnet,CapsuleVision-AIIMS,ileocecal_valve,0.03820044919848442,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+resnet,Galar v2,ileocecal_valve,0.03820044919848442,12,6,12,,333.25,151575.60416666666,106.04166666666666,510323.1041666666,12482,9,0.002193749678569592,0.7586076069429954,0.0016436178466642823,2.0,2102.0,7.0,10371.0
+resnet,Kvasir-Capsule,lymphangiectasia,0.048137009143829346,1,1,0,,14.0,0.0,60.0,0.0,74,74,,0.1891891891891892,,14.0,0.0,60.0,0.0
+resnet,CapsuleVision-AIIMS,lymphangiectasia,0.048137009143829346,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+resnet,Galar v2,lymphangiectasia,0.048137009143829346,12,9,12,,1905.5,174128.5208333333,1355.5,484948.4791666667,12482,519,0.010824612145876633,0.5843299601349279,0.009003410469673352,359.0,3746.0,160.0,8217.0
+resnet,Kvasir-Capsule,normal_clean_mucosa,,15,15,0,missing Dresden calibration support,,,,,12754,12754,,,,,,,
+resnet,CapsuleVision-AIIMS,normal_clean_mucosa,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+resnet,Galar v2,normal_clean_mucosa,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+resnet,Kvasir-Capsule,polyp,0.4583566188812256,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+resnet,CapsuleVision-AIIMS,polyp,0.4583566188812256,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+resnet,Galar v2,polyp,0.4583566188812256,12,3,12,,270.625,7987.729166666666,383.375,653696.2708333333,12482,140,0.03276984669564406,0.41379969418960244,0.017087934325377644,10.0,203.0,130.0,12139.0
+resnet,Kvasir-Capsule,pylorus,0.2098119705915451,15,15,0,,508.0,0.0,198.0,0.0,706,706,,0.7195467422096318,,508.0,0.0,198.0,0.0
+resnet,CapsuleVision-AIIMS,pylorus,0.2098119705915451,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+resnet,Galar v2,pylorus,0.2098119705915451,12,4,12,,63.625,34190.1875,135.91666666666669,627948.2708333333,12482,9,0.0018574574727995606,0.31885571100438503,0.001464277012875895,3.0,815.0,6.0,11658.0
+resnet,Kvasir-Capsule,reduced_mucosal_view,,3,3,0,missing Dresden calibration support,,,,,880,880,,,,,,,
+resnet,CapsuleVision-AIIMS,reduced_mucosal_view,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+resnet,Galar v2,reduced_mucosal_view,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+resnet,Kvasir-Capsule,ulcer,0.10992340743541718,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+resnet,CapsuleVision-AIIMS,ulcer,0.10992340743541718,1,1,0,,9.0,0.0,81.0,0.0,90,90,,0.1,,9.0,0.0,81.0,0.0
+resnet,Galar v2,ulcer,0.10992340743541718,12,3,12,,1137.5,4427.354166666666,3659.5,653113.6458333333,12482,351,0.20440787232369823,0.23712737127371275,0.1426051202155062,78.0,208.0,273.0,11923.0
+resnet,Kvasir-Capsule,worms,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+resnet,CapsuleVision-AIIMS,worms,,1,1,0,missing Dresden calibration support,,,,,218,218,,,,,,,
+resnet,Galar v2,worms,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+resnet,Kvasir-Capsule,galar_active_bleeding,0.00017441539966966957,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+resnet,CapsuleVision-AIIMS,galar_active_bleeding,0.00017441539966966957,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+resnet,Galar v2,galar_active_bleeding,0.00017441539966966957,12,5,12,,281.5,467060.0,26.5,194970.0,12482,85,0.0006023432543439862,0.913961038961039,0.00045571705045674334,78.0,10048.0,7.0,2349.0
+resnet,Kvasir-Capsule,galar_blood,0.36221855878829956,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+resnet,CapsuleVision-AIIMS,galar_blood,0.36221855878829956,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+resnet,Galar v2,galar_blood,0.36221855878829956,12,10,12,,34684.1875,32743.583333333336,32241.8125,562668.4166666666,12482,2021,0.5143902441285164,0.5182468323222664,0.3959629801756348,659.0,1156.0,1362.0,9305.0
+resnet,Kvasir-Capsule,ibd,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+resnet,CapsuleVision-AIIMS,ibd,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+resnet,Galar v2,ibd,,12,0,12,missing Dresden calibration support,,,,,12482,0,,,,,,,
+resnet,Kvasir-Capsule,esophagitis,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+resnet,CapsuleVision-AIIMS,esophagitis,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+resnet,Galar v2,esophagitis,,12,0,12,missing Dresden calibration support,,,,,12482,0,,,,,,,
+resnet,Kvasir-Capsule,varices,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+resnet,CapsuleVision-AIIMS,varices,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+resnet,Galar v2,varices,,12,0,12,missing Dresden calibration support,,,,,12482,0,,,,,,,
+resnet,Kvasir-Capsule,celiac,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+resnet,CapsuleVision-AIIMS,celiac,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+resnet,Galar v2,celiac,,12,0,12,missing Dresden calibration support,,,,,12482,0,,,,,,,
+resnet,Kvasir-Capsule,cancer,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+resnet,CapsuleVision-AIIMS,cancer,,0,0,0,missing Dresden calibration support,,,,,0,0,,,,,,,
+resnet,Galar v2,cancer,,12,0,12,missing Dresden calibration support,,,,,12482,0,,,,,,,
+resnet,Kvasir-Capsule,good_view,0.9578115344047546,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+resnet,CapsuleVision-AIIMS,good_view,0.9578115344047546,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+resnet,Galar v2,good_view,0.9578115344047546,1,1,1,,3951.4583333333335,594.625,598.3958333333333,1664.5208333333333,734,508,0.8692005939178413,0.8684802168567674,0.9304441225474496,446.0,66.0,62.0,160.0
+resnet,Kvasir-Capsule,galar_reduced_view,0.08999115973711014,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+resnet,CapsuleVision-AIIMS,galar_reduced_view,0.08999115973711014,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+resnet,Galar v2,galar_reduced_view,0.08999115973711014,1,1,1,,1485.0208333333333,695.0416666666666,599.0625,4029.875,734,211,0.6811826878052043,0.7125534807469311,0.763692913686972,144.0,67.0,67.0,456.0
+resnet,Kvasir-Capsule,no_view,0.5572067499160767,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+resnet,CapsuleVision-AIIMS,no_view,0.5572067499160767,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+resnet,Galar v2,no_view,0.5572067499160767,1,1,1,,147.4375,36.5,27.625,6597.4375,734,15,0.801563030920829,0.8421992145662264,0.9254438875872066,12.0,4.0,3.0,715.0
+resnet,Kvasir-Capsule,bubbles,0.43109142780303955,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+resnet,CapsuleVision-AIIMS,bubbles,0.43109142780303955,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+resnet,Galar v2,bubbles,0.43109142780303955,1,1,1,,3413.6875,902.3958333333333,940.2291666666667,1552.6875,734,476,0.7909225184870543,0.7840498019025015,0.8926834166881991,380.0,101.0,96.0,157.0
+resnet,Kvasir-Capsule,dirt,0.3295244574546814,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+resnet,CapsuleVision-AIIMS,dirt,0.3295244574546814,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+resnet,Galar v2,dirt,0.3295244574546814,1,1,1,,1683.9791666666667,866.7708333333334,860.875,3397.375,734,253,0.6601898134535594,0.6617193192144277,0.7389006671828509,158.0,95.0,95.0,386.0
+resnet,Kvasir-Capsule,z_line,0.04119231924414635,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+resnet,CapsuleVision-AIIMS,z_line,0.04119231924414635,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+resnet,Galar v2,z_line,0.04119231924414635,12,1,12,,1.125,275.8333333333333,0.0,662061.0416666666,12482,1,0.004061982849405748,1.0,0.004061982849405748,1.0,26.0,0.0,12455.0
+resnet,Kvasir-Capsule,mouth,0.6795854568481445,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+resnet,CapsuleVision-AIIMS,mouth,0.6795854568481445,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+resnet,Galar v2,mouth,0.6795854568481445,12,5,12,,89.625,153.29166666666669,371.375,661723.7083333331,12482,82,0.3689536878216123,0.19441431670281994,0.2211742952418118,13.0,12.0,69.0,12388.0
+resnet,Kvasir-Capsule,esophagus,0.34183067083358765,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+resnet,CapsuleVision-AIIMS,esophagus,0.34183067083358765,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+resnet,Galar v2,esophagus,0.34183067083358765,12,3,12,,6.083333333333333,191.54166666666669,114.04166666666666,662026.3333333334,12482,7,0.030782205355260377,0.05064169268123483,0.009627631665115854,1.0,17.0,6.0,12458.0
+resnet,Kvasir-Capsule,stomach,0.7035191059112549,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+resnet,CapsuleVision-AIIMS,stomach,0.7035191059112549,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+resnet,Galar v2,stomach,0.7035191059112549,12,12,12,,27296.27083333333,6935.6875,7009.541666666667,621096.5,12482,1084,0.7973914482933223,0.7956748097230851,0.867735668874843,788.0,121.0,296.0,11277.0
+resnet,Kvasir-Capsule,small_intestine,0.622090756893158,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+resnet,CapsuleVision-AIIMS,small_intestine,0.622090756893158,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+resnet,Galar v2,small_intestine,0.622090756893158,12,12,12,,206411.8958333333,33236.145833333336,33364.8125,389325.14583333326,12482,6957,0.8613126750288139,0.8608504857210033,0.9419616567433644,5929.0,567.0,1028.0,4958.0
+resnet,Kvasir-Capsule,colon,0.1478869765996933,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+resnet,CapsuleVision-AIIMS,colon,0.1478869765996933,0,0,0,,0.0,0.0,0.0,0.0,0,0,,,,0.0,0.0,0.0,0.0
+resnet,Galar v2,colon,0.1478869765996933,12,11,12,,355509.0625,32178.020833333332,32165.291666666668,242485.625,12482,4352,0.917000018270749,0.9170301276807226,0.9663532882155499,3853.0,1020.0,499.0,7110.0

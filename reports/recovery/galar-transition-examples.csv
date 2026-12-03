@@ -1,0 +1,13 @@
+study_id,class_id,left_frame,right_frame,left_value,right_value,left_png_local,right_png_local,identical_pixels,split
+24,angiectasia,28450,28455,0,1,True,True,False,train
+2,angiectasia,16275,16280,1,0,True,True,False,validation
+37,erosion,56900,56905,1,0,True,True,False,train
+39,erosion,3861,3862,0,1,True,True,False,validation
+55,erythema,20032,20033,0,1,True,True,False,train
+16,erythema,81515,81520,0,1,True,True,False,validation
+17,lymphangiectasia,39260,39265,0,1,True,True,False,train
+2,lymphangiectasia,13610,13615,1,0,True,True,False,validation
+35,polyp,34765,34770,1,0,True,True,False,train
+31,polyp,10565,10570,1,0,True,True,False,validation
+6,ulcer,5110,5115,0,1,True,True,False,train
+2,ulcer,2255,2260,0,1,True,True,False,validation

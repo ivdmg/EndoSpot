@@ -1,0 +1,8 @@
+ulcer v3 mps max_score_error=2.96638488e-08 threshold_delta=2.77555756e-17 decision_flips=0
+ulcer galar224 mps max_score_error=2.97973632e-08 threshold_delta=0 decision_flips=0
+ulcer galar320 mps max_score_error=2.94769287e-08 threshold_delta=0 decision_flips=0
+ulcer joint224 mps max_score_error=2.9737091e-08 threshold_delta=0 decision_flips=0
+angiectasia v3 mps max_score_error=2.8466034e-08 threshold_delta=1.38777878e-17 decision_flips=0
+angiectasia galar224 mps max_score_error=2.96791076e-08 threshold_delta=5.55111512e-17 decision_flips=0
+angiectasia galar320 mps max_score_error=2.9663086e-08 threshold_delta=0 decision_flips=0
+angiectasia joint224 mps max_score_error=2.97805786e-08 threshold_delta=3.46944695e-18 decision_flips=0

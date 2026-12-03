@@ -1,0 +1,24 @@
+kvasir.zip: OK
+datasets/derived/sources/CapsuleVision.zip: OK
+datasets/derived/sources/WCEBleedGen.zip: OK
+datasets/derived/sources/metadata.csv: OK
+datasets/derived/sources/metadata.json: OK
+datasets/kvasir-source/official_splits/split_0.csv: OK
+datasets/kvasir-source/official_splits/split_1.csv: OK
+scripts/data/reviewed_pairs.csv: OK
+OK 47559 rows; {'dev0': 17126, 'dev1': 19841, 'test': 10592} group and SHA-256 intersections = 0
+aiims_frames.csv: OK
+benchmark.csv: OK
+class_groups.csv: OK
+classes.csv: OK
+external_index.csv: OK
+frame_index.csv: OK
+groups.csv: OK
+manifest.csv: OK
+near_pairs.csv: OK
+near_screen.csv: OK
+boxes.jpg: OK
+pairs.jpg: OK
+splits/dev0.csv: OK
+splits/dev1.csv: OK
+splits/test.csv: OK

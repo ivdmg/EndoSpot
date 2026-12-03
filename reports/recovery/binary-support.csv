@@ -1,0 +1,13 @@
+role,class_id,target,frames,studies
+calibration,ulcer,0,5390,6
+calibration,ulcer,1,343,1
+calibration,angiectasia,0,5659,6
+calibration,angiectasia,1,74,4
+check,ulcer,0,6741,6
+check,ulcer,1,8,2
+check,angiectasia,0,6657,6
+check,angiectasia,1,92,3
+train,ulcer,0,12885,48
+train,ulcer,1,370,10
+train,angiectasia,0,12762,48
+train,angiectasia,1,493,23

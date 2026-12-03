@@ -1,0 +1,22 @@
+All Galar development rows match author CSV; reproduced exact validation sample and N/n.
+Galar validation ordinary: 8812 / 12482 weighted 579764.0 / 662338.0
+Selection slice            count      mean
+model                     
+v2_resnet     10  0.065274
+v2_yolo       10  0.073301
+v3            10  0.072285
+             raw_AP  weighted_AP  raw_prevalence  weighted_prevalence
+model                                                                
+v2_resnet  0.079140     0.064726        0.022902             0.008974
+v2_yolo    0.072735     0.059393        0.022902             0.008974
+v3         0.072670     0.056471        0.022902             0.008974
+             run     window              source class_id  pool  draws  unique  group_count  pool_positive  positive_draws  unique_positive  positive_groups  negative_draws  unknown_draws
+v2_reconstructed        all      Kvasir-Capsule    ulcer 19833   3320    2872           16            582             149              133                1               0           3171
+v2_reconstructed        all CapsuleVision-AIIMS    ulcer     0      0       0            0              0               0                0                0               0              0
+v2_reconstructed        all            Galar v2    ulcer 13255  13064    6830           48            370             614              269               10           12450              0
+            best        all      Kvasir-Capsule    ulcer 19833   5142    4430           16            582             147              130                1               0           4995
+            best        all CapsuleVision-AIIMS    ulcer     0      0       0            0              0               0                0                0               0              0
+            best        all            Galar v2    ulcer 13255   8682    4817           48            370             470              244               10            8212              0
+            best checkpoint      Kvasir-Capsule    ulcer 19833   3481    3154           16            582              92               84                1               0           3389
+            best checkpoint CapsuleVision-AIIMS    ulcer     0      0       0            0              0               0                0                0               0              0
+            best checkpoint            Galar v2    ulcer 13255   5735    3563           48            370             307              187               10            5428              0

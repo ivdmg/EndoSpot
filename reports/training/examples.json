@@ -1,0 +1,26 @@
+{
+  "TP": {
+    "method": "yolo",
+    "sha256": "b2d62720d40c8dafe2f1fecf1a80f2f603cfacb70b4d31fd6223837d3e47135d",
+    "source": "Kvasir-Capsule",
+    "member": "Angiectasia/04a78ef00c5245e0_11602.jpg",
+    "group_id": "04a78ef00c5245e0",
+    "fold": 0,
+    "class_id": "angiectasia",
+    "assignment": 1,
+    "presence": "positive",
+    "score": 0.0001069233403541
+  },
+  "FN": {
+    "method": "yolo",
+    "sha256": "2d4df28964dee09d6560d672c385598eb99e799d78441c11cd17233d1a605eac",
+    "source": "Kvasir-Capsule",
+    "member": "Angiectasia/04a78ef00c5245e0_11612.jpg",
+    "group_id": "04a78ef00c5245e0",
+    "fold": 0,
+    "class_id": "angiectasia",
+    "assignment": 1,
+    "presence": "positive",
+    "score": 1.635565070046141e-07
+  }
+}

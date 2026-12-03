@@ -1,0 +1,4 @@
+train 48 Galar studies; reserve intersection = 0
+validation 12 Galar studies; reserve intersection = 0
+20 reserved studies; 234555 indexed label rows
+Image-level file, pixel and perceptual checks pending extraction.

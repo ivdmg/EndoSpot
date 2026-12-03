@@ -1,0 +1,24 @@
+{
+  "purpose": "Frozen task 09 Dresden reference baseline",
+  "model_factory": "ml/v2/run_joint.py:model_for(\"yolo\", 1)",
+  "preprocessing": "ml/main.py:tensor",
+  "score": "sigmoid(logit)",
+  "decision": "score >= threshold",
+  "calibration_role": "calibration",
+  "models": {
+    "ulcer": {
+      "weights": "reports/recovery/binary/ulcer-joint224.pt",
+      "variant": "joint224",
+      "input_size": 224,
+      "output_index": 0,
+      "threshold": 0.8026260733604431
+    },
+    "angiectasia": {
+      "weights": "reports/recovery/binary/angiectasia-galar320.pt",
+      "variant": "galar320",
+      "input_size": 320,
+      "output_index": 0,
+      "threshold": 0.9014649987220764
+    }
+  }
+}

@@ -1,0 +1,973 @@
+class_id,split,center_study,center_frame,csv_row_offset,frame,frame_delta,value,local_path,source_csv,source_index,source_positive_labels
+ulcer,train,6,8730,-2,8720,-10,0,,6.csv,1744,small intestine
+ulcer,train,6,8730,-1,8725,-5,0,datasets/galar/main/images/6/frame_008725.PNG,6.csv,1745,small intestine
+ulcer,train,6,8730,0,8730,0,1,datasets/galar/main/images/6/frame_008730.PNG,6.csv,1746,ulcer|small intestine
+ulcer,train,6,8730,1,8735,5,0,datasets/galar/main/images/6/frame_008735.PNG,6.csv,1747,erythema|erosion|small intestine
+ulcer,train,6,8730,2,8740,10,0,datasets/galar/prepared/images/6/frame_008740.PNG,6.csv,1748,erythema|erosion|small intestine
+ulcer,train,37,74920,-2,74910,-10,0,,37.csv,14982,colon
+ulcer,train,37,74920,-1,74915,-5,0,datasets/galar/main/images/37/frame_074915.PNG,37.csv,14983,colon
+ulcer,train,37,74920,0,74920,0,1,datasets/galar/main/images/37/frame_074920.PNG,37.csv,14984,ulcer|erosion|IBD|colon
+ulcer,train,37,74920,1,74925,5,1,,37.csv,14985,ulcer|erosion|IBD|colon
+ulcer,train,37,74920,2,74930,10,1,,37.csv,14986,ulcer|erosion|IBD|colon
+ulcer,train,36,43845,-2,43835,-10,0,,36.csv,8767,colon
+ulcer,train,36,43845,-1,43840,-5,0,,36.csv,8768,colon
+ulcer,train,36,43845,0,43845,0,1,datasets/galar/main/images/36/frame_043845.PNG,36.csv,8769,ulcer|IBD|colon
+ulcer,train,36,43845,1,43850,5,1,,36.csv,8770,ulcer|IBD|colon
+ulcer,train,36,43845,2,43855,10,1,datasets/galar/main/images/36/frame_043855.PNG,36.csv,8771,ulcer|IBD|colon
+ulcer,train,40,29335,-2,29333,-2,0,,40.csv,29333,colon
+ulcer,train,40,29335,-1,29334,-1,0,datasets/galar/main/images/40/frame_029334.PNG,40.csv,29334,colon
+ulcer,train,40,29335,0,29335,0,0,datasets/galar/main/images/40/frame_029335.PNG,40.csv,29335,erosion|colon
+ulcer,train,40,29335,1,29336,1,0,,40.csv,29336,erosion|colon
+ulcer,train,40,29335,2,29337,2,0,,40.csv,29337,erosion|colon
+ulcer,validation,2,2265,-2,2255,-10,0,datasets/galar/prepared/images/2/frame_002255.PNG,2.csv,451,mouth
+ulcer,validation,2,2265,-1,2260,-5,1,datasets/galar/main/images/2/frame_002260.PNG,2.csv,452,ulcer|mouth
+ulcer,validation,2,2265,0,2265,0,1,datasets/galar/main/images/2/frame_002265.PNG,2.csv,453,ulcer|mouth
+ulcer,validation,2,2265,1,2270,5,1,datasets/galar/main/images/2/frame_002270.PNG,2.csv,454,ulcer|mouth
+ulcer,validation,2,2265,2,2275,10,0,datasets/galar/main/images/2/frame_002275.PNG,2.csv,455,mouth
+ulcer,validation,31,107350,-2,107340,-10,1,,31.csv,21468,ulcer|small intestine
+ulcer,validation,31,107350,-1,107345,-5,1,,31.csv,21469,ulcer|small intestine
+ulcer,validation,31,107350,0,107350,0,1,datasets/galar/main/images/31/frame_107350.PNG,31.csv,21470,ulcer|small intestine
+ulcer,validation,31,107350,1,107355,5,1,,31.csv,21471,ulcer|small intestine
+ulcer,validation,31,107350,2,107360,10,1,,31.csv,21472,ulcer|small intestine
+ulcer,validation,25,65060,-2,65050,-10,1,datasets/galar/main/images/25/frame_065050.PNG,25.csv,13010,ulcer|small intestine
+ulcer,validation,25,65060,-1,65055,-5,1,datasets/galar/main/images/25/frame_065055.PNG,25.csv,13011,ulcer|small intestine
+ulcer,validation,25,65060,0,65060,0,1,datasets/galar/main/images/25/frame_065060.PNG,25.csv,13012,ulcer|small intestine
+ulcer,validation,25,65060,1,65065,5,1,datasets/galar/main/images/25/frame_065065.PNG,25.csv,13013,ulcer|small intestine
+ulcer,validation,25,65060,2,65070,10,0,,25.csv,13014,small intestine
+ulcer,validation,12,83165,-2,83155,-10,0,,12.csv,16631,colon
+ulcer,validation,12,83165,-1,83160,-5,0,,12.csv,16632,colon
+ulcer,validation,12,83165,0,83165,0,0,datasets/galar/main/images/12/frame_083165.PNG,12.csv,16633,colon
+ulcer,validation,12,83165,1,83170,5,0,,12.csv,16634,colon
+ulcer,validation,12,83165,2,83175,10,0,,12.csv,16635,colon
+polyp,train,60,33071,-2,33069,-2,0,,60.csv,33069,small intestine
+polyp,train,60,33071,-1,33070,-1,0,datasets/galar/main/images/60/frame_033070.PNG,60.csv,33070,small intestine
+polyp,train,60,33071,0,33071,0,1,datasets/galar/main/images/60/frame_033071.PNG,60.csv,33071,polyp|small intestine
+polyp,train,60,33071,1,33072,1,0,,60.csv,33072,small intestine
+polyp,train,60,33071,2,33073,2,0,,60.csv,33073,small intestine
+polyp,train,53,6493,-2,6491,-2,0,,53.csv,6491,blood|stomach
+polyp,train,53,6493,-1,6492,-1,0,,53.csv,6492,stomach
+polyp,train,53,6493,0,6493,0,1,datasets/galar/main/images/53/frame_006493.PNG,53.csv,6493,polyp|stomach
+polyp,train,53,6493,1,6494,1,1,,53.csv,6494,polyp|stomach
+polyp,train,53,6493,2,6495,2,1,,53.csv,6495,polyp|stomach
+polyp,train,57,20641,-2,20639,-2,1,,57.csv,20639,polyp|small intestine
+polyp,train,57,20641,-1,20640,-1,1,,57.csv,20640,polyp|small intestine
+polyp,train,57,20641,0,20641,0,1,datasets/galar/main/images/57/frame_020641.PNG,57.csv,20641,polyp|small intestine
+polyp,train,57,20641,1,20642,1,1,,57.csv,20642,polyp|small intestine
+polyp,train,57,20641,2,20643,2,1,,57.csv,20643,polyp|small intestine
+polyp,train,6,30385,-2,30375,-10,0,,6.csv,6075,ileocecal valve|colon
+polyp,train,6,30385,-1,30380,-5,0,,6.csv,6076,ileocecal valve|colon
+polyp,train,6,30385,0,30385,0,0,datasets/galar/main/images/6/frame_030385.PNG,6.csv,6077,ileocecal valve|colon
+polyp,validation,31,15530,-2,15520,-10,0,,31.csv,3104,stomach
+polyp,validation,31,15530,-1,15525,-5,1,,31.csv,3105,polyp|stomach
+polyp,validation,31,15530,0,15530,0,1,datasets/galar/main/images/31/frame_015530.PNG,31.csv,3106,polyp|stomach
+polyp,validation,31,15530,1,15535,5,1,,31.csv,3107,polyp|stomach
+polyp,validation,31,15530,2,15540,10,1,datasets/galar/main/images/31/frame_015540.PNG,31.csv,3108,polyp|stomach
+polyp,validation,11,85305,-2,85295,-10,0,,11.csv,17059,small intestine
+polyp,validation,11,85305,-1,85300,-5,0,,11.csv,17060,small intestine
+polyp,validation,11,85305,0,85305,0,1,datasets/galar/main/images/11/frame_085305.PNG,11.csv,17061,polyp|small intestine
+polyp,validation,11,85305,1,85310,5,1,,11.csv,17062,polyp|small intestine
+polyp,validation,11,85305,2,85315,10,1,,11.csv,17063,polyp|small intestine
+polyp,validation,39,13937,-2,13935,-2,1,,39.csv,13935,polyp|small intestine
+polyp,validation,39,13937,-1,13936,-1,1,,39.csv,13936,polyp|small intestine
+polyp,validation,39,13937,0,13937,0,1,datasets/galar/main/images/39/frame_013937.PNG,39.csv,13937,polyp|small intestine
+polyp,validation,39,13937,1,13938,1,1,,39.csv,13938,polyp|small intestine
+polyp,validation,39,13937,2,13939,2,1,,39.csv,13939,polyp|small intestine
+polyp,validation,2,25365,-2,25355,-10,0,datasets/galar/prepared/images/2/frame_025355.PNG,2.csv,5071,colon
+polyp,validation,2,25365,-1,25360,-5,0,datasets/galar/prepared/images/2/frame_025360.PNG,2.csv,5072,colon
+polyp,validation,2,25365,0,25365,0,0,datasets/galar/main/images/2/frame_025365.PNG,2.csv,5073,colon
+polyp,validation,2,25365,1,25370,5,0,datasets/galar/prepared/images/2/frame_025370.PNG,2.csv,5074,colon
+polyp,validation,2,25365,2,25375,10,0,datasets/galar/prepared/images/2/frame_025375.PNG,2.csv,5075,colon
+galar_active_bleeding,train,10,22120,-2,22110,-10,1,,10.csv,4422,active bleeding|blood|small intestine
+galar_active_bleeding,train,10,22120,-1,22115,-5,1,,10.csv,4423,active bleeding|blood|small intestine
+galar_active_bleeding,train,10,22120,0,22120,0,1,datasets/galar/main/images/10/frame_022120.PNG,10.csv,4424,active bleeding|blood|small intestine
+galar_active_bleeding,train,10,22120,1,22125,5,1,,10.csv,4425,active bleeding|blood|small intestine
+galar_active_bleeding,train,10,22120,2,22130,10,1,,10.csv,4426,active bleeding|blood|small intestine
+galar_active_bleeding,train,19,145305,-2,145295,-10,1,,19.csv,29059,active bleeding|small intestine
+galar_active_bleeding,train,19,145305,-1,145300,-5,1,,19.csv,29060,active bleeding|small intestine
+galar_active_bleeding,train,19,145305,0,145305,0,1,datasets/galar/main/images/19/frame_145305.PNG,19.csv,29061,active bleeding|small intestine
+galar_active_bleeding,train,19,145305,1,145310,5,1,,19.csv,29062,active bleeding|small intestine
+galar_active_bleeding,train,19,145305,2,145315,10,1,,19.csv,29063,active bleeding|small intestine
+galar_active_bleeding,train,30,34085,-2,34075,-10,1,,30.csv,6815,active bleeding|blood|small intestine
+galar_active_bleeding,train,30,34085,-1,34080,-5,1,,30.csv,6816,active bleeding|blood|small intestine
+galar_active_bleeding,train,30,34085,0,34085,0,1,datasets/galar/main/images/30/frame_034085.PNG,30.csv,6817,active bleeding|blood|small intestine
+galar_active_bleeding,train,30,34085,1,34090,5,1,,30.csv,6818,active bleeding|blood|small intestine
+galar_active_bleeding,train,30,34085,2,34095,10,1,,30.csv,6819,active bleeding|blood|small intestine
+galar_active_bleeding,train,47,4395,-2,4393,-2,0,,47.csv,4393,stomach
+galar_active_bleeding,train,47,4395,-1,4394,-1,0,,47.csv,4394,stomach
+galar_active_bleeding,train,47,4395,0,4395,0,0,datasets/galar/main/images/47/frame_004395.PNG,47.csv,4395,stomach
+galar_active_bleeding,train,47,4395,1,4396,1,0,,47.csv,4396,stomach
+galar_active_bleeding,train,47,4395,2,4397,2,0,,47.csv,4397,stomach
+galar_active_bleeding,validation,7,2845,-2,2835,-10,0,datasets/galar/prepared/images/7/frame_002835.PNG,7.csv,567,blood|small intestine
+galar_active_bleeding,validation,7,2845,-1,2840,-5,0,datasets/galar/prepared/images/7/frame_002840.PNG,7.csv,568,blood|small intestine
+galar_active_bleeding,validation,7,2845,0,2845,0,1,datasets/galar/main/images/7/frame_002845.PNG,7.csv,569,active bleeding|blood|small intestine
+galar_active_bleeding,validation,7,2845,1,2850,5,1,datasets/galar/main/images/7/frame_002850.PNG,7.csv,570,active bleeding|blood|small intestine
+galar_active_bleeding,validation,7,2845,2,2855,10,1,datasets/galar/main/images/7/frame_002855.PNG,7.csv,571,active bleeding|blood|small intestine
+galar_active_bleeding,validation,31,110795,-2,110785,-10,1,datasets/galar/main/images/31/frame_110785.PNG,31.csv,22157,ulcer|active bleeding|blood|small intestine
+galar_active_bleeding,validation,31,110795,-1,110790,-5,1,datasets/galar/main/images/31/frame_110790.PNG,31.csv,22158,ulcer|active bleeding|blood|small intestine
+galar_active_bleeding,validation,31,110795,0,110795,0,1,datasets/galar/main/images/31/frame_110795.PNG,31.csv,22159,ulcer|active bleeding|blood|small intestine
+galar_active_bleeding,validation,31,110795,1,110800,5,1,datasets/galar/main/images/31/frame_110800.PNG,31.csv,22160,ulcer|active bleeding|blood|small intestine
+galar_active_bleeding,validation,31,110795,2,110805,10,1,datasets/galar/main/images/31/frame_110805.PNG,31.csv,22161,ulcer|active bleeding|blood|small intestine
+galar_active_bleeding,validation,25,69595,-2,69585,-10,0,,25.csv,13917,small intestine
+galar_active_bleeding,validation,25,69595,-1,69590,-5,0,,25.csv,13918,small intestine
+galar_active_bleeding,validation,25,69595,0,69595,0,1,datasets/galar/main/images/25/frame_069595.PNG,25.csv,13919,active bleeding|blood|erosion|small intestine
+galar_active_bleeding,validation,25,69595,1,69600,5,1,datasets/galar/main/images/25/frame_069600.PNG,25.csv,13920,active bleeding|blood|erosion|small intestine
+galar_active_bleeding,validation,25,69595,2,69605,10,1,datasets/galar/main/images/25/frame_069605.PNG,25.csv,13921,active bleeding|blood|erosion|small intestine
+galar_active_bleeding,validation,2,15985,-2,15975,-10,0,datasets/galar/prepared/images/2/frame_015975.PNG,2.csv,3195,small intestine
+galar_active_bleeding,validation,2,15985,-1,15980,-5,0,datasets/galar/prepared/images/2/frame_015980.PNG,2.csv,3196,small intestine
+galar_active_bleeding,validation,2,15985,0,15985,0,0,datasets/galar/main/images/2/frame_015985.PNG,2.csv,3197,small intestine
+galar_active_bleeding,validation,2,15985,1,15990,5,0,datasets/galar/prepared/images/2/frame_015990.PNG,2.csv,3198,small intestine
+galar_active_bleeding,validation,2,15985,2,15995,10,0,datasets/galar/prepared/images/2/frame_015995.PNG,2.csv,3199,small intestine
+galar_blood,train,44,36106,-2,36104,-2,1,,44.csv,36104,blood|small intestine
+galar_blood,train,44,36106,-1,36105,-1,1,,44.csv,36105,blood|small intestine
+galar_blood,train,44,36106,0,36106,0,1,datasets/galar/main/images/44/frame_036106.PNG,44.csv,36106,blood|small intestine
+galar_blood,train,44,36106,1,36107,1,1,,44.csv,36107,blood|small intestine
+galar_blood,train,44,36106,2,36108,2,1,,44.csv,36108,blood|small intestine
+galar_blood,train,4,1295,-2,1285,-10,1,,4.csv,257,blood|erosion|small intestine
+galar_blood,train,4,1295,-1,1290,-5,1,,4.csv,258,blood|erosion|small intestine
+galar_blood,train,4,1295,0,1295,0,1,datasets/galar/main/images/4/frame_001295.PNG,4.csv,259,blood|erosion|small intestine
+galar_blood,train,4,1295,1,1300,5,1,,4.csv,260,blood|erosion|small intestine
+galar_blood,train,4,1295,2,1305,10,1,datasets/galar/main/images/4/frame_001305.PNG,4.csv,261,blood|erosion|small intestine
+galar_blood,train,20,56685,-2,56675,-10,0,,20.csv,11335,colon
+galar_blood,train,20,56685,-1,56680,-5,0,datasets/galar/main/images/20/frame_056680.PNG,20.csv,11336,colon
+galar_blood,train,20,56685,0,56685,0,1,datasets/galar/main/images/20/frame_056685.PNG,20.csv,11337,blood|erosion|colon
+galar_blood,train,20,56685,1,56690,5,1,,20.csv,11338,blood|erosion|colon
+galar_blood,train,20,56685,2,56695,10,0,,20.csv,11339,colon
+galar_blood,train,27,68130,-2,68120,-10,0,,27.csv,13624,colon
+galar_blood,train,27,68130,-1,68125,-5,0,,27.csv,13625,colon
+galar_blood,train,27,68130,0,68130,0,0,datasets/galar/main/images/27/frame_068130.PNG,27.csv,13626,colon
+galar_blood,train,27,68130,1,68135,5,0,,27.csv,13627,colon
+galar_blood,train,27,68130,2,68140,10,0,,27.csv,13628,colon
+galar_blood,validation,25,11740,-2,11730,-10,1,datasets/galar/main/images/25/frame_011730.PNG,25.csv,2346,blood|small intestine
+galar_blood,validation,25,11740,-1,11735,-5,1,datasets/galar/main/images/25/frame_011735.PNG,25.csv,2347,blood|small intestine
+galar_blood,validation,25,11740,0,11740,0,1,datasets/galar/main/images/25/frame_011740.PNG,25.csv,2348,blood|small intestine
+galar_blood,validation,25,11740,1,11745,5,1,datasets/galar/main/images/25/frame_011745.PNG,25.csv,2349,blood|small intestine
+galar_blood,validation,25,11740,2,11750,10,1,,25.csv,2350,blood|small intestine
+galar_blood,validation,7,77425,-2,77415,-10,0,datasets/galar/prepared/images/7/frame_077415.PNG,7.csv,15483,colon
+galar_blood,validation,7,77425,-1,77420,-5,0,datasets/galar/prepared/images/7/frame_077420.PNG,7.csv,15484,colon
+galar_blood,validation,7,77425,0,77425,0,1,datasets/galar/main/images/7/frame_077425.PNG,7.csv,15485,blood|colon
+galar_blood,validation,7,77425,1,77430,5,1,datasets/galar/prepared/images/7/frame_077430.PNG,7.csv,15486,blood|colon
+galar_blood,validation,7,77425,2,77435,10,1,datasets/galar/prepared/images/7/frame_077435.PNG,7.csv,15487,blood|colon
+galar_blood,validation,31,120770,-2,120760,-10,1,,31.csv,24152,ulcer|blood|small intestine
+galar_blood,validation,31,120770,-1,120765,-5,1,,31.csv,24153,ulcer|blood|small intestine
+galar_blood,validation,31,120770,0,120770,0,1,datasets/galar/main/images/31/frame_120770.PNG,31.csv,24154,ulcer|blood|small intestine
+galar_blood,validation,31,120770,1,120775,5,1,,31.csv,24155,ulcer|blood|small intestine
+galar_blood,validation,31,120770,2,120780,10,0,,31.csv,24156,small intestine
+galar_blood,validation,11,11760,-2,11750,-10,0,,11.csv,2350,stomach
+galar_blood,validation,11,11760,-1,11755,-5,0,,11.csv,2351,stomach
+galar_blood,validation,11,11760,0,11760,0,0,datasets/galar/main/images/11/frame_011760.PNG,11.csv,2352,stomach
+galar_blood,validation,11,11760,1,11765,5,0,,11.csv,2353,stomach
+galar_blood,validation,11,11760,2,11770,10,0,,11.csv,2354,stomach
+erythema,train,18,1390,-2,1380,-10,0,,18.csv,276,stomach
+erythema,train,18,1390,-1,1385,-5,0,datasets/galar/main/images/18/frame_001385.PNG,18.csv,277,stomach
+erythema,train,18,1390,0,1390,0,1,datasets/galar/main/images/18/frame_001390.PNG,18.csv,278,erythema|stomach
+erythema,train,18,1390,1,1395,5,1,,18.csv,279,erythema|stomach
+erythema,train,18,1390,2,1400,10,1,,18.csv,280,erythema|stomach
+erythema,train,37,19980,-2,19970,-10,0,datasets/galar/main/images/37/frame_019970.PNG,37.csv,3994,small intestine
+erythema,train,37,19980,-1,19975,-5,0,,37.csv,3995,small intestine
+erythema,train,37,19980,0,19980,0,1,datasets/galar/main/images/37/frame_019980.PNG,37.csv,3996,erythema|small intestine
+erythema,train,37,19980,1,19985,5,1,,37.csv,3997,erythema|small intestine
+erythema,train,37,19980,2,19990,10,1,,37.csv,3998,erythema|small intestine
+erythema,train,30,4480,-2,4470,-10,0,,30.csv,894,lymphangioectasis|small intestine
+erythema,train,30,4480,-1,4475,-5,0,,30.csv,895,lymphangioectasis|small intestine
+erythema,train,30,4480,0,4480,0,1,datasets/galar/main/images/30/frame_004480.PNG,30.csv,896,erythema|lymphangioectasis|small intestine
+erythema,train,30,4480,1,4485,5,1,,30.csv,897,erythema|lymphangioectasis|small intestine
+erythema,train,30,4480,2,4490,10,1,,30.csv,898,erythema|lymphangioectasis|small intestine
+erythema,train,10,5155,-2,5145,-10,0,,10.csv,1029,pylorus|small intestine
+erythema,train,10,5155,-1,5150,-5,0,,10.csv,1030,pylorus|small intestine
+erythema,train,10,5155,0,5155,0,0,datasets/galar/main/images/10/frame_005155.PNG,10.csv,1031,pylorus|small intestine
+erythema,train,10,5155,1,5160,5,0,,10.csv,1032,pylorus|small intestine
+erythema,train,10,5155,2,5165,10,0,,10.csv,1033,pylorus|small intestine
+erythema,validation,16,81685,-2,81675,-10,1,,16.csv,16335,erythema|colon
+erythema,validation,16,81685,-1,81680,-5,1,datasets/galar/main/images/16/frame_081680.PNG,16.csv,16336,erythema|colon
+erythema,validation,16,81685,0,81685,0,1,datasets/galar/main/images/16/frame_081685.PNG,16.csv,16337,erythema|colon
+erythema,validation,16,81685,1,81690,5,1,,16.csv,16338,erythema|colon
+erythema,validation,16,81685,2,81695,10,1,datasets/galar/main/images/16/frame_081695.PNG,16.csv,16339,erythema|colon
+erythema,validation,39,11880,-2,11878,-2,1,datasets/galar/main/images/39/frame_011878.PNG,39.csv,11878,active bleeding|blood|erythema|stomach
+erythema,validation,39,11880,-1,11879,-1,1,datasets/galar/main/images/39/frame_011879.PNG,39.csv,11879,active bleeding|blood|erythema|stomach
+erythema,validation,39,11880,0,11880,0,1,datasets/galar/main/images/39/frame_011880.PNG,39.csv,11880,active bleeding|blood|erythema|stomach
+erythema,validation,39,11880,1,11881,1,1,datasets/galar/main/images/39/frame_011881.PNG,39.csv,11881,blood|erythema|stomach
+erythema,validation,39,11880,2,11882,2,1,datasets/galar/main/images/39/frame_011882.PNG,39.csv,11882,blood|erythema|stomach
+erythema,validation,25,13350,-2,13340,-10,0,,25.csv,2668,small intestine
+erythema,validation,25,13350,-1,13345,-5,0,datasets/galar/main/images/25/frame_013345.PNG,25.csv,2669,small intestine
+erythema,validation,25,13350,0,13350,0,1,datasets/galar/main/images/25/frame_013350.PNG,25.csv,2670,erythema|small intestine
+erythema,validation,25,13350,1,13355,5,0,,25.csv,2671,small intestine
+erythema,validation,25,13350,2,13360,10,0,datasets/galar/main/images/25/frame_013360.PNG,25.csv,2672,small intestine
+erythema,validation,39,63483,-2,63481,-2,0,,39.csv,63481,colon
+erythema,validation,39,63483,-1,63482,-1,0,,39.csv,63482,colon
+erythema,validation,39,63483,0,63483,0,0,datasets/galar/main/images/39/frame_063483.PNG,39.csv,63483,colon
+erythema,validation,39,63483,1,63484,1,0,,39.csv,63484,colon
+erythema,validation,39,63483,2,63485,2,0,,39.csv,63485,colon
+erosion,train,13,4740,-2,4730,-10,0,,13.csv,946,good view|bubbles|small intestine
+erosion,train,13,4740,-1,4735,-5,0,datasets/galar/main/images/13/frame_004735.PNG,13.csv,947,good view|bubbles|small intestine
+erosion,train,13,4740,0,4740,0,1,datasets/galar/main/images/13/frame_004740.PNG,13.csv,948,erosion|good view|bubbles|small intestine
+erosion,train,13,4740,1,4745,5,1,,13.csv,949,erosion|good view|bubbles|small intestine
+erosion,train,13,4740,2,4750,10,1,,13.csv,950,erosion|good view|bubbles|small intestine
+erosion,train,28,25465,-2,25455,-10,0,,28.csv,5091,small intestine
+erosion,train,28,25465,-1,25460,-5,0,datasets/galar/main/images/28/frame_025460.PNG,28.csv,5092,small intestine
+erosion,train,28,25465,0,25465,0,1,datasets/galar/main/images/28/frame_025465.PNG,28.csv,5093,erosion|small intestine
+erosion,train,28,25465,1,25470,5,1,,28.csv,5094,erosion|small intestine
+erosion,train,28,25465,2,25475,10,1,,28.csv,5095,erosion|small intestine
+erosion,train,5,17380,-2,17370,-10,1,datasets/galar/main/images/5/frame_017370.PNG,5.csv,3474,erosion|good view|bubbles|small intestine
+erosion,train,5,17380,-1,17375,-5,0,datasets/galar/main/images/5/frame_017375.PNG,5.csv,3475,good view|bubbles|small intestine
+erosion,train,5,17380,0,17380,0,1,datasets/galar/main/images/5/frame_017380.PNG,5.csv,3476,erosion|good view|bubbles|small intestine
+erosion,train,5,17380,1,17385,5,1,,5.csv,3477,erosion|good view|bubbles|small intestine
+erosion,train,5,17380,2,17390,10,1,,5.csv,3478,erosion|good view|bubbles|small intestine
+erosion,train,50,2683,-2,2681,-2,0,,50.csv,2681,small intestine
+erosion,train,50,2683,-1,2682,-1,0,,50.csv,2682,small intestine
+erosion,train,50,2683,0,2683,0,0,datasets/galar/main/images/50/frame_002683.PNG,50.csv,2683,small intestine
+erosion,train,50,2683,1,2684,1,0,,50.csv,2684,small intestine
+erosion,train,50,2683,2,2685,2,0,,50.csv,2685,small intestine
+erosion,validation,51,25750,-2,25748,-2,1,,51.csv,25748,erosion|small intestine
+erosion,validation,51,25750,-1,25749,-1,1,,51.csv,25749,erosion|small intestine
+erosion,validation,51,25750,0,25750,0,1,datasets/galar/main/images/51/frame_025750.PNG,51.csv,25750,erosion|small intestine
+erosion,validation,51,25750,1,25751,1,1,,51.csv,25751,erosion|small intestine
+erosion,validation,51,25750,2,25752,2,1,datasets/galar/main/images/51/frame_025752.PNG,51.csv,25752,erosion|small intestine
+erosion,validation,12,1615,-2,1605,-10,0,,12.csv,321,stomach
+erosion,validation,12,1615,-1,1610,-5,0,,12.csv,322,stomach
+erosion,validation,12,1615,0,1615,0,1,datasets/galar/main/images/12/frame_001615.PNG,12.csv,323,erosion|stomach
+erosion,validation,12,1615,1,1620,5,1,datasets/galar/main/images/12/frame_001620.PNG,12.csv,324,erosion|stomach
+erosion,validation,12,1615,2,1625,10,1,datasets/galar/main/images/12/frame_001625.PNG,12.csv,325,erosion|stomach
+erosion,validation,52,4774,-2,4772,-2,0,,52.csv,4772,small intestine
+erosion,validation,52,4774,-1,4773,-1,0,,52.csv,4773,small intestine
+erosion,validation,52,4774,0,4774,0,1,datasets/galar/main/images/52/frame_004774.PNG,52.csv,4774,erosion|small intestine
+erosion,validation,52,4774,1,4775,1,1,datasets/galar/main/images/52/frame_004775.PNG,52.csv,4775,erosion|small intestine
+erosion,validation,52,4774,2,4776,2,1,datasets/galar/main/images/52/frame_004776.PNG,52.csv,4776,erosion|small intestine
+erosion,validation,8,27895,-2,27885,-10,0,datasets/galar/prepared/images/8/frame_027885.PNG,8.csv,5577,hematin|reduced view|dirt|colon
+erosion,validation,8,27895,-1,27890,-5,0,datasets/galar/prepared/images/8/frame_027890.PNG,8.csv,5578,hematin|reduced view|dirt|colon
+erosion,validation,8,27895,0,27895,0,0,datasets/galar/main/images/8/frame_027895.PNG,8.csv,5579,hematin|reduced view|colon
+erosion,validation,8,27895,1,27900,5,0,datasets/galar/main/images/8/frame_027900.PNG,8.csv,5580,hematin|reduced view|colon
+erosion,validation,8,27895,2,27905,10,0,datasets/galar/prepared/images/8/frame_027905.PNG,8.csv,5581,hematin|reduced view|colon
+angiectasia,train,36,37530,-2,37520,-10,0,,36.csv,7504,colon
+angiectasia,train,36,37530,-1,37525,-5,0,,36.csv,7505,colon
+angiectasia,train,36,37530,0,37530,0,1,datasets/galar/main/images/36/frame_037530.PNG,36.csv,7506,angiectasia|IBD|colon
+angiectasia,train,36,37530,1,37535,5,1,,36.csv,7507,angiectasia|IBD|colon
+angiectasia,train,36,37530,2,37540,10,1,,36.csv,7508,ulcer|angiectasia|IBD|colon
+angiectasia,train,14,9695,-2,9685,-10,1,,14.csv,1937,angiectasia|good view|bubbles|dirt|ileocecal valve|small intestine
+angiectasia,train,14,9695,-1,9690,-5,1,,14.csv,1938,angiectasia|good view|dirt|ileocecal valve|small intestine
+angiectasia,train,14,9695,0,9695,0,1,datasets/galar/main/images/14/frame_009695.PNG,14.csv,1939,angiectasia|good view|dirt|ileocecal valve|small intestine
+angiectasia,train,14,9695,1,9700,5,0,datasets/galar/main/images/14/frame_009700.PNG,14.csv,1940,good view|dirt|ileocecal valve|small intestine
+angiectasia,train,14,9695,2,9705,10,0,,14.csv,1941,good view|dirt|ileocecal valve|small intestine
+angiectasia,train,30,23040,-2,23030,-10,0,,30.csv,4606,blood|lymphangioectasis|small intestine
+angiectasia,train,30,23040,-1,23035,-5,0,,30.csv,4607,blood|lymphangioectasis|small intestine
+angiectasia,train,30,23040,0,23040,0,1,datasets/galar/main/images/30/frame_023040.PNG,30.csv,4608,blood|angiectasia|lymphangioectasis|small intestine
+angiectasia,train,30,23040,1,23045,5,1,,30.csv,4609,blood|angiectasia|lymphangioectasis|small intestine
+angiectasia,train,30,23040,2,23050,10,0,,30.csv,4610,blood|lymphangioectasis|small intestine
+angiectasia,train,50,62735,-2,62733,-2,0,,50.csv,62733,colon
+angiectasia,train,50,62735,-1,62734,-1,0,,50.csv,62734,colon
+angiectasia,train,50,62735,0,62735,0,0,datasets/galar/main/images/50/frame_062735.PNG,50.csv,62735,colon
+angiectasia,train,50,62735,1,62736,1,0,,50.csv,62736,colon
+angiectasia,train,50,62735,2,62737,2,0,,50.csv,62737,colon
+angiectasia,validation,12,29850,-2,29840,-10,0,,12.csv,5968,small intestine
+angiectasia,validation,12,29850,-1,29845,-5,0,,12.csv,5969,small intestine
+angiectasia,validation,12,29850,0,29850,0,1,datasets/galar/main/images/12/frame_029850.PNG,12.csv,5970,angiectasia|small intestine
+angiectasia,validation,12,29850,1,29855,5,0,,12.csv,5971,small intestine
+angiectasia,validation,12,29850,2,29860,10,0,,12.csv,5972,small intestine
+angiectasia,validation,7,30960,-2,30950,-10,1,datasets/galar/main/images/7/frame_030950.PNG,7.csv,6190,blood|angiectasia|small intestine
+angiectasia,validation,7,30960,-1,30955,-5,1,datasets/galar/main/images/7/frame_030955.PNG,7.csv,6191,blood|angiectasia|small intestine
+angiectasia,validation,7,30960,0,30960,0,1,datasets/galar/main/images/7/frame_030960.PNG,7.csv,6192,blood|angiectasia|small intestine
+angiectasia,validation,7,30960,1,30965,5,1,datasets/galar/main/images/7/frame_030965.PNG,7.csv,6193,blood|angiectasia|small intestine
+angiectasia,validation,7,30960,2,30970,10,1,datasets/galar/prepared/images/7/frame_030970.PNG,7.csv,6194,blood|angiectasia|small intestine
+angiectasia,validation,16,81425,-2,81415,-10,1,,16.csv,16283,angiectasia|colon
+angiectasia,validation,16,81425,-1,81420,-5,1,datasets/galar/main/images/16/frame_081420.PNG,16.csv,16284,erythema|angiectasia|colon
+angiectasia,validation,16,81425,0,81425,0,1,datasets/galar/main/images/16/frame_081425.PNG,16.csv,16285,erythema|angiectasia|colon
+angiectasia,validation,16,81425,1,81430,5,1,,16.csv,16286,angiectasia|colon
+angiectasia,validation,16,81425,2,81435,10,1,,16.csv,16287,angiectasia|colon
+angiectasia,validation,7,1910,-2,1900,-10,0,datasets/galar/prepared/images/7/frame_001900.PNG,7.csv,380,pylorus|stomach
+angiectasia,validation,7,1910,-1,1905,-5,0,datasets/galar/prepared/images/7/frame_001905.PNG,7.csv,381,pylorus|stomach
+angiectasia,validation,7,1910,0,1910,0,0,datasets/galar/main/images/7/frame_001910.PNG,7.csv,382,pylorus|stomach
+angiectasia,validation,7,1910,1,1915,5,0,datasets/galar/prepared/images/7/frame_001915.PNG,7.csv,383,pylorus|stomach
+angiectasia,validation,7,1910,2,1920,10,0,datasets/galar/main/images/7/frame_001920.PNG,7.csv,384,pylorus|stomach
+ibd,train,37,57030,-2,57020,-10,0,,37.csv,11404,small intestine
+ibd,train,37,57030,-1,57025,-5,0,,37.csv,11405,small intestine
+ibd,train,37,57030,0,57030,0,1,datasets/galar/main/images/37/frame_057030.PNG,37.csv,11406,ulcer|erosion|IBD|small intestine
+ibd,train,37,57030,1,57035,5,1,,37.csv,11407,ulcer|erosion|IBD|small intestine
+ibd,train,37,57030,2,57040,10,0,datasets/galar/main/images/37/frame_057040.PNG,37.csv,11408,small intestine
+ibd,train,36,62015,-2,62005,-10,0,,36.csv,12401,colon
+ibd,train,36,62015,-1,62010,-5,0,,36.csv,12402,colon
+ibd,train,36,62015,0,62015,0,1,datasets/galar/main/images/36/frame_062015.PNG,36.csv,12403,ulcer|IBD|colon
+ibd,train,36,62015,1,62020,5,0,datasets/galar/main/images/36/frame_062020.PNG,36.csv,12404,colon
+ibd,train,36,62015,2,62025,10,0,,36.csv,12405,colon
+ibd,train,15,20430,-2,20420,-10,0,,15.csv,4084,colon
+ibd,train,15,20430,-1,20425,-5,0,datasets/galar/main/images/15/frame_020425.PNG,15.csv,4085,colon
+ibd,train,15,20430,0,20430,0,1,datasets/galar/main/images/15/frame_020430.PNG,15.csv,4086,polyp|erythema|IBD|colon
+ibd,train,15,20430,1,20435,5,1,,15.csv,4087,polyp|erythema|IBD|colon
+ibd,train,15,20430,2,20440,10,1,,15.csv,4088,polyp|erythema|IBD|colon
+ibd,train,40,36273,-2,36271,-2,0,,40.csv,36271,colon
+ibd,train,40,36273,-1,36272,-1,0,,40.csv,36272,colon
+ibd,train,40,36273,0,36273,0,0,datasets/galar/main/images/40/frame_036273.PNG,40.csv,36273,colon
+ibd,train,40,36273,1,36274,1,0,datasets/galar/main/images/40/frame_036274.PNG,40.csv,36274,ulcer|colon
+ibd,train,40,36273,2,36275,2,0,,40.csv,36275,ulcer|colon
+ibd,validation,16,50085,-2,50075,-10,0,,16.csv,10015,small intestine
+ibd,validation,16,50085,-1,50080,-5,0,,16.csv,10016,small intestine
+ibd,validation,16,50085,0,50085,0,0,datasets/galar/main/images/16/frame_050085.PNG,16.csv,10017,small intestine
+ibd,validation,16,50085,1,50090,5,0,datasets/galar/main/images/16/frame_050090.PNG,16.csv,10018,small intestine
+ibd,validation,16,50085,2,50095,10,0,,16.csv,10019,small intestine
+foreign_body,train,6,17865,-2,17855,-10,1,,6.csv,3571,foreign body|small intestine
+foreign_body,train,6,17865,-1,17860,-5,1,,6.csv,3572,foreign body|small intestine
+foreign_body,train,6,17865,0,17865,0,1,datasets/galar/main/images/6/frame_017865.PNG,6.csv,3573,foreign body|small intestine
+foreign_body,train,6,17865,1,17870,5,1,,6.csv,3574,foreign body|small intestine
+foreign_body,train,6,17865,2,17875,10,1,,6.csv,3575,foreign body|small intestine
+foreign_body,train,55,1261,-2,1259,-2,0,datasets/galar/main/images/55/frame_001259.PNG,55.csv,1259,small intestine
+foreign_body,train,55,1261,-1,1260,-1,1,,55.csv,1260,foreign body|small intestine
+foreign_body,train,55,1261,0,1261,0,1,datasets/galar/main/images/55/frame_001261.PNG,55.csv,1261,foreign body|small intestine
+foreign_body,train,55,1261,1,1262,1,1,,55.csv,1262,foreign body|small intestine
+foreign_body,train,55,1261,2,1263,2,0,datasets/galar/main/images/55/frame_001263.PNG,55.csv,1263,small intestine
+foreign_body,train,13,4450,-2,4440,-10,0,,13.csv,888,good view|bubbles|small intestine
+foreign_body,train,13,4450,-1,4445,-5,0,datasets/galar/main/images/13/frame_004445.PNG,13.csv,889,good view|bubbles|small intestine
+foreign_body,train,13,4450,0,4450,0,1,datasets/galar/main/images/13/frame_004450.PNG,13.csv,890,foreign body|good view|bubbles|small intestine
+foreign_body,train,13,4450,1,4455,5,0,datasets/galar/main/images/13/frame_004455.PNG,13.csv,891,good view|bubbles|small intestine
+foreign_body,train,13,4450,2,4460,10,0,datasets/galar/main/images/13/frame_004460.PNG,13.csv,892,lymphangioectasis|good view|bubbles|small intestine
+foreign_body,train,22,2385,-2,2375,-10,0,,22.csv,475,good view|small intestine
+foreign_body,train,22,2385,-1,2380,-5,0,,22.csv,476,good view|small intestine
+foreign_body,train,22,2385,0,2385,0,0,datasets/galar/main/images/22/frame_002385.PNG,22.csv,477,good view|small intestine
+foreign_body,train,22,2385,1,2390,5,0,,22.csv,478,good view|small intestine
+foreign_body,train,22,2385,2,2395,10,0,,22.csv,479,good view|small intestine
+foreign_body,validation,31,16760,-2,16750,-10,1,,31.csv,3350,foreign body|small intestine
+foreign_body,validation,31,16760,-1,16755,-5,1,,31.csv,3351,foreign body|small intestine
+foreign_body,validation,31,16760,0,16760,0,1,datasets/galar/main/images/31/frame_016760.PNG,31.csv,3352,foreign body|small intestine
+foreign_body,validation,31,16760,1,16765,5,1,,31.csv,3353,foreign body|small intestine
+foreign_body,validation,31,16760,2,16770,10,0,,31.csv,3354,small intestine
+foreign_body,validation,7,52885,-2,52875,-10,0,datasets/galar/prepared/images/7/frame_052875.PNG,7.csv,10575,blood|small intestine
+foreign_body,validation,7,52885,-1,52880,-5,0,datasets/galar/main/images/7/frame_052880.PNG,7.csv,10576,blood|small intestine
+foreign_body,validation,7,52885,0,52885,0,0,datasets/galar/main/images/7/frame_052885.PNG,7.csv,10577,blood|small intestine
+foreign_body,validation,7,52885,1,52890,5,0,datasets/galar/prepared/images/7/frame_052890.PNG,7.csv,10578,blood|small intestine
+foreign_body,validation,7,52885,2,52895,10,0,datasets/galar/prepared/images/7/frame_052895.PNG,7.csv,10579,blood|small intestine
+esophagitis,train,28,44485,-2,44475,-10,0,,28.csv,8895,small intestine
+esophagitis,train,28,44485,-1,44480,-5,0,,28.csv,8896,small intestine
+esophagitis,train,28,44485,0,44485,0,0,datasets/galar/main/images/28/frame_044485.PNG,28.csv,8897,small intestine
+esophagitis,train,28,44485,1,44490,5,0,,28.csv,8898,small intestine
+esophagitis,train,28,44485,2,44495,10,0,,28.csv,8899,small intestine
+esophagitis,validation,39,8557,-2,8555,-2,0,,39.csv,8555,blood|erosion|stomach
+esophagitis,validation,39,8557,-1,8556,-1,0,,39.csv,8556,blood|erosion|stomach
+esophagitis,validation,39,8557,0,8557,0,0,datasets/galar/main/images/39/frame_008557.PNG,39.csv,8557,blood|erosion|stomach
+esophagitis,validation,39,8557,1,8558,1,0,,39.csv,8558,blood|erosion|stomach
+esophagitis,validation,39,8557,2,8559,2,0,,39.csv,8559,blood|erosion|stomach
+varices,train,41,55607,-2,55605,-2,0,,41.csv,55605,colon
+varices,train,41,55607,-1,55606,-1,0,datasets/galar/main/images/41/frame_055606.PNG,41.csv,55606,colon
+varices,train,41,55607,0,55607,0,0,datasets/galar/main/images/41/frame_055607.PNG,41.csv,55607,erosion|colon
+varices,train,41,55607,1,55608,1,0,,41.csv,55608,erosion|colon
+varices,train,41,55607,2,55609,2,0,,41.csv,55609,erosion|colon
+varices,validation,39,18445,-2,18443,-2,0,,39.csv,18443,small intestine
+varices,validation,39,18445,-1,18444,-1,0,,39.csv,18444,small intestine
+varices,validation,39,18445,0,18445,0,0,datasets/galar/main/images/39/frame_018445.PNG,39.csv,18445,small intestine
+varices,validation,39,18445,1,18446,1,0,,39.csv,18446,small intestine
+varices,validation,39,18445,2,18447,2,0,,39.csv,18447,small intestine
+blood_hematin,train,59,98609,-2,98607,-2,1,,59.csv,98607,hematin|colon
+blood_hematin,train,59,98609,-1,98608,-1,1,,59.csv,98608,hematin|colon
+blood_hematin,train,59,98609,0,98609,0,1,datasets/galar/main/images/59/frame_098609.PNG,59.csv,98609,hematin|colon
+blood_hematin,train,59,98609,1,98610,1,1,,59.csv,98610,hematin|colon
+blood_hematin,train,59,98609,2,98611,2,1,,59.csv,98611,hematin|colon
+blood_hematin,train,35,5955,-2,5945,-10,1,,35.csv,1189,hematin|small intestine
+blood_hematin,train,35,5955,-1,5950,-5,1,,35.csv,1190,hematin|small intestine
+blood_hematin,train,35,5955,0,5955,0,1,datasets/galar/main/images/35/frame_005955.PNG,35.csv,1191,hematin|small intestine
+blood_hematin,train,35,5955,1,5960,5,1,,35.csv,1192,hematin|small intestine
+blood_hematin,train,35,5955,2,5965,10,1,,35.csv,1193,hematin|small intestine
+blood_hematin,train,6,4925,-2,4915,-10,1,,6.csv,983,hematin|stomach
+blood_hematin,train,6,4925,-1,4920,-5,1,,6.csv,984,hematin|stomach
+blood_hematin,train,6,4925,0,4925,0,1,datasets/galar/main/images/6/frame_004925.PNG,6.csv,985,erythema|hematin|stomach
+blood_hematin,train,6,4925,1,4930,5,0,datasets/galar/main/images/6/frame_004930.PNG,6.csv,986,pylorus|stomach
+blood_hematin,train,6,4925,2,4935,10,1,,6.csv,987,hematin|small intestine
+blood_hematin,train,30,44990,-2,44980,-10,0,,30.csv,8996,small intestine
+blood_hematin,train,30,44990,-1,44985,-5,0,,30.csv,8997,small intestine
+blood_hematin,train,30,44990,0,44990,0,0,datasets/galar/main/images/30/frame_044990.PNG,30.csv,8998,small intestine
+blood_hematin,train,30,44990,1,44995,5,0,,30.csv,8999,small intestine
+blood_hematin,train,30,44990,2,45000,10,0,,30.csv,9000,small intestine
+blood_hematin,validation,25,19485,-2,19475,-10,1,datasets/galar/main/images/25/frame_019475.PNG,25.csv,3895,hematin|small intestine
+blood_hematin,validation,25,19485,-1,19480,-5,1,datasets/galar/main/images/25/frame_019480.PNG,25.csv,3896,hematin|small intestine
+blood_hematin,validation,25,19485,0,19485,0,1,datasets/galar/main/images/25/frame_019485.PNG,25.csv,3897,hematin|small intestine
+blood_hematin,validation,25,19485,1,19490,5,0,,25.csv,3898,small intestine
+blood_hematin,validation,25,19485,2,19495,10,0,,25.csv,3899,small intestine
+blood_hematin,validation,8,26605,-2,26595,-10,1,datasets/galar/main/images/8/frame_026595.PNG,8.csv,5319,hematin|reduced view|colon
+blood_hematin,validation,8,26605,-1,26600,-5,1,datasets/galar/main/images/8/frame_026600.PNG,8.csv,5320,hematin|reduced view|colon
+blood_hematin,validation,8,26605,0,26605,0,1,datasets/galar/main/images/8/frame_026605.PNG,8.csv,5321,hematin|reduced view|colon
+blood_hematin,validation,8,26605,1,26610,5,1,datasets/galar/prepared/images/8/frame_026610.PNG,8.csv,5322,hematin|reduced view|colon
+blood_hematin,validation,8,26605,2,26615,10,1,datasets/galar/prepared/images/8/frame_026615.PNG,8.csv,5323,hematin|reduced view|colon
+blood_hematin,validation,16,65810,-2,65800,-10,0,,16.csv,13160,small intestine
+blood_hematin,validation,16,65810,-1,65805,-5,0,,16.csv,13161,small intestine
+blood_hematin,validation,16,65810,0,65810,0,0,datasets/galar/main/images/16/frame_065810.PNG,16.csv,13162,small intestine
+blood_hematin,validation,16,65810,1,65815,5,0,,16.csv,13163,small intestine
+blood_hematin,validation,16,65810,2,65820,10,0,,16.csv,13164,small intestine
+celiac,train,13,3345,-2,3335,-10,0,,13.csv,667,good view|bubbles|small intestine
+celiac,train,13,3345,-1,3340,-5,0,,13.csv,668,good view|bubbles|small intestine
+celiac,train,13,3345,0,3345,0,0,datasets/galar/main/images/13/frame_003345.PNG,13.csv,669,good view|bubbles|small intestine
+celiac,train,13,3345,1,3350,5,0,,13.csv,670,good view|bubbles|small intestine
+celiac,train,13,3345,2,3355,10,0,,13.csv,671,good view|bubbles|small intestine
+celiac,validation,49,114437,-2,114435,-2,0,,49.csv,114435,colon
+celiac,validation,49,114437,-1,114436,-1,0,,49.csv,114436,colon
+celiac,validation,49,114437,0,114437,0,0,datasets/galar/main/images/49/frame_114437.PNG,49.csv,114437,colon
+celiac,validation,49,114437,1,114438,1,0,,49.csv,114438,colon
+celiac,validation,49,114437,2,114439,2,0,,49.csv,114439,colon
+cancer,train,30,30415,-2,30405,-10,0,datasets/galar/main/images/30/frame_030405.PNG,30.csv,6081,active bleeding|blood|lymphangioectasis|small intestine
+cancer,train,30,30415,-1,30410,-5,1,,30.csv,6082,active bleeding|blood|cancer|small intestine
+cancer,train,30,30415,0,30415,0,1,datasets/galar/main/images/30/frame_030415.PNG,30.csv,6083,active bleeding|blood|cancer|small intestine
+cancer,train,30,30415,1,30420,5,1,,30.csv,6084,active bleeding|blood|cancer|small intestine
+cancer,train,30,30415,2,30425,10,0,,30.csv,6085,active bleeding|blood|small intestine
+cancer,train,50,1633,-2,1631,-2,0,datasets/galar/main/images/50/frame_001631.PNG,50.csv,1631,small intestine
+cancer,train,50,1633,-1,1632,-1,0,datasets/galar/main/images/50/frame_001632.PNG,50.csv,1632,erythema|small intestine
+cancer,train,50,1633,0,1633,0,0,datasets/galar/main/images/50/frame_001633.PNG,50.csv,1633,small intestine
+cancer,train,50,1633,1,1634,1,0,,50.csv,1634,small intestine
+cancer,train,50,1633,2,1635,2,0,,50.csv,1635,small intestine
+cancer,validation,12,65585,-2,65575,-10,0,,12.csv,13115,colon
+cancer,validation,12,65585,-1,65580,-5,0,,12.csv,13116,colon
+cancer,validation,12,65585,0,65585,0,0,datasets/galar/main/images/12/frame_065585.PNG,12.csv,13117,colon
+cancer,validation,12,65585,1,65590,5,0,,12.csv,13118,colon
+cancer,validation,12,65585,2,65595,10,0,,12.csv,13119,colon
+lymphangiectasia,train,21,8945,-2,8935,-10,0,datasets/galar/main/images/21/frame_008935.PNG,21.csv,1787,small intestine
+lymphangiectasia,train,21,8945,-1,8940,-5,1,datasets/galar/main/images/21/frame_008940.PNG,21.csv,1788,blood|lymphangioectasis|small intestine
+lymphangiectasia,train,21,8945,0,8945,0,1,datasets/galar/main/images/21/frame_008945.PNG,21.csv,1789,blood|lymphangioectasis|small intestine
+lymphangiectasia,train,21,8945,1,8950,5,0,datasets/galar/main/images/21/frame_008950.PNG,21.csv,1790,small intestine
+lymphangiectasia,train,21,8945,2,8955,10,0,,21.csv,1791,small intestine
+lymphangiectasia,train,9,7925,-2,7915,-10,0,datasets/galar/main/images/9/frame_007915.PNG,9.csv,1583,good view|bubbles|dirt|small intestine
+lymphangiectasia,train,9,7925,-1,7920,-5,0,datasets/galar/main/images/9/frame_007920.PNG,9.csv,1584,good view|bubbles|dirt|small intestine
+lymphangiectasia,train,9,7925,0,7925,0,1,datasets/galar/main/images/9/frame_007925.PNG,9.csv,1585,lymphangioectasis|good view|bubbles|small intestine
+lymphangiectasia,train,9,7925,1,7930,5,0,datasets/galar/main/images/9/frame_007930.PNG,9.csv,1586,good view|bubbles|dirt|small intestine
+lymphangiectasia,train,9,7925,2,7935,10,0,,9.csv,1587,good view|bubbles|dirt|small intestine
+lymphangiectasia,train,19,114960,-2,114950,-10,0,,19.csv,22990,small intestine
+lymphangiectasia,train,19,114960,-1,114955,-5,0,,19.csv,22991,polyp|small intestine
+lymphangiectasia,train,19,114960,0,114960,0,1,datasets/galar/main/images/19/frame_114960.PNG,19.csv,22992,lymphangioectasis|small intestine
+lymphangiectasia,train,19,114960,1,114965,5,0,datasets/galar/main/images/19/frame_114965.PNG,19.csv,22993,small intestine
+lymphangiectasia,train,19,114960,2,114970,10,0,,19.csv,22994,small intestine
+lymphangiectasia,train,14,7610,-2,7600,-10,0,,14.csv,1520,good view|bubbles|dirt|small intestine
+lymphangiectasia,train,14,7610,-1,7605,-5,0,,14.csv,1521,good view|bubbles|dirt|small intestine
+lymphangiectasia,train,14,7610,0,7610,0,0,datasets/galar/main/images/14/frame_007610.PNG,14.csv,1522,good view|bubbles|dirt|small intestine
+lymphangiectasia,train,14,7610,1,7615,5,0,,14.csv,1523,good view|bubbles|dirt|small intestine
+lymphangiectasia,train,14,7610,2,7620,10,0,,14.csv,1524,good view|bubbles|dirt|small intestine
+lymphangiectasia,validation,11,50925,-2,50915,-10,1,,11.csv,10183,lymphangioectasis|small intestine
+lymphangiectasia,validation,11,50925,-1,50920,-5,1,,11.csv,10184,lymphangioectasis|small intestine
+lymphangiectasia,validation,11,50925,0,50925,0,1,datasets/galar/main/images/11/frame_050925.PNG,11.csv,10185,lymphangioectasis|small intestine
+lymphangiectasia,validation,11,50925,1,50930,5,0,,11.csv,10186,small intestine
+lymphangiectasia,validation,11,50925,2,50935,10,0,,11.csv,10187,small intestine
+lymphangiectasia,validation,7,4505,-2,4495,-10,1,datasets/galar/main/images/7/frame_004495.PNG,7.csv,899,blood|lymphangioectasis|small intestine
+lymphangiectasia,validation,7,4505,-1,4500,-5,1,datasets/galar/main/images/7/frame_004500.PNG,7.csv,900,blood|lymphangioectasis|small intestine
+lymphangiectasia,validation,7,4505,0,4505,0,1,datasets/galar/main/images/7/frame_004505.PNG,7.csv,901,blood|lymphangioectasis|small intestine
+lymphangiectasia,validation,7,4505,1,4510,5,1,datasets/galar/main/images/7/frame_004510.PNG,7.csv,902,blood|lymphangioectasis|small intestine
+lymphangiectasia,validation,7,4505,2,4515,10,1,datasets/galar/main/images/7/frame_004515.PNG,7.csv,903,blood|lymphangioectasis|small intestine
+lymphangiectasia,validation,2,13605,-2,13595,-10,0,datasets/galar/prepared/images/2/frame_013595.PNG,2.csv,2719,small intestine
+lymphangiectasia,validation,2,13605,-1,13600,-5,1,datasets/galar/main/images/2/frame_013600.PNG,2.csv,2720,lymphangioectasis|small intestine
+lymphangiectasia,validation,2,13605,0,13605,0,1,datasets/galar/main/images/2/frame_013605.PNG,2.csv,2721,lymphangioectasis|small intestine
+lymphangiectasia,validation,2,13605,1,13610,5,1,datasets/galar/main/images/2/frame_013610.PNG,2.csv,2722,lymphangioectasis|small intestine
+lymphangiectasia,validation,2,13605,2,13615,10,0,datasets/galar/prepared/images/2/frame_013615.PNG,2.csv,2723,small intestine
+lymphangiectasia,validation,8,1070,-2,1060,-10,0,datasets/galar/main/images/8/frame_001060.PNG,8.csv,212,good view|bubbles|stomach
+lymphangiectasia,validation,8,1070,-1,1065,-5,0,datasets/galar/prepared/images/8/frame_001065.PNG,8.csv,213,good view|bubbles|stomach
+lymphangiectasia,validation,8,1070,0,1070,0,0,datasets/galar/main/images/8/frame_001070.PNG,8.csv,214,good view|bubbles|stomach
+lymphangiectasia,validation,8,1070,1,1075,5,0,datasets/galar/prepared/images/8/frame_001075.PNG,8.csv,215,good view|bubbles|stomach
+lymphangiectasia,validation,8,1070,2,1080,10,0,datasets/galar/prepared/images/8/frame_001080.PNG,8.csv,216,good view|bubbles|stomach
+good_view,train,5,17625,-2,17615,-10,1,datasets/galar/main/images/5/frame_017615.PNG,5.csv,3523,erosion|good view|bubbles|small intestine
+good_view,train,5,17625,-1,17620,-5,1,datasets/galar/prepared/images/5/frame_017620.PNG,5.csv,3524,erosion|good view|bubbles|small intestine
+good_view,train,5,17625,0,17625,0,1,datasets/galar/main/images/5/frame_017625.PNG,5.csv,3525,good view|bubbles|small intestine
+good_view,train,5,17625,1,17630,5,1,,5.csv,3526,good view|bubbles|small intestine
+good_view,train,5,17625,2,17635,10,1,,5.csv,3527,good view|bubbles|small intestine
+good_view,train,9,15350,-2,15340,-10,1,datasets/galar/main/images/9/frame_015340.PNG,9.csv,3068,good view|bubbles|dirt|small intestine
+good_view,train,9,15350,-1,15345,-5,0,,9.csv,3069,reduced view|dirt|small intestine
+good_view,train,9,15350,0,15350,0,1,datasets/galar/main/images/9/frame_015350.PNG,9.csv,3070,good view|dirt|small intestine
+good_view,train,9,15350,1,15355,5,1,,9.csv,3071,good view|dirt|small intestine
+good_view,train,9,15350,2,15360,10,1,,9.csv,3072,good view|dirt|small intestine
+good_view,train,22,29845,-2,29835,-10,1,,22.csv,5967,good view|bubbles|small intestine
+good_view,train,22,29845,-1,29840,-5,1,datasets/galar/main/images/22/frame_029840.PNG,22.csv,5968,good view|bubbles|small intestine
+good_view,train,22,29845,0,29845,0,1,datasets/galar/main/images/22/frame_029845.PNG,22.csv,5969,good view|bubbles|small intestine
+good_view,train,22,29845,1,29850,5,1,,22.csv,5970,good view|bubbles|small intestine
+good_view,train,22,29845,2,29855,10,1,,22.csv,5971,good view|bubbles|small intestine
+good_view,train,22,7910,-2,7900,-10,0,,22.csv,1580,reduced view|bubbles|small intestine
+good_view,train,22,7910,-1,7905,-5,0,,22.csv,1581,reduced view|bubbles|small intestine
+good_view,train,22,7910,0,7910,0,0,datasets/galar/main/images/22/frame_007910.PNG,22.csv,1582,reduced view|bubbles|small intestine
+good_view,train,22,7910,1,7915,5,0,,22.csv,1583,reduced view|bubbles|small intestine
+good_view,train,22,7910,2,7920,10,0,,22.csv,1584,reduced view|bubbles|small intestine
+good_view,validation,8,23995,-2,23985,-10,1,datasets/galar/prepared/images/8/frame_023985.PNG,8.csv,4797,good view|small intestine
+good_view,validation,8,23995,-1,23990,-5,1,datasets/galar/prepared/images/8/frame_023990.PNG,8.csv,4798,good view|bubbles|small intestine
+good_view,validation,8,23995,0,23995,0,1,datasets/galar/main/images/8/frame_023995.PNG,8.csv,4799,good view|small intestine
+good_view,validation,8,23995,1,24000,5,1,datasets/galar/prepared/images/8/frame_024000.PNG,8.csv,4800,good view|small intestine
+good_view,validation,8,23995,2,24005,10,1,datasets/galar/prepared/images/8/frame_024005.PNG,8.csv,4801,good view|small intestine
+good_view,validation,8,33035,-2,33025,-10,1,datasets/galar/prepared/images/8/frame_033025.PNG,8.csv,6605,hematin|good view|bubbles|dirt|colon
+good_view,validation,8,33035,-1,33030,-5,0,datasets/galar/prepared/images/8/frame_033030.PNG,8.csv,6606,hematin|reduced view|bubbles|dirt|colon
+good_view,validation,8,33035,0,33035,0,0,datasets/galar/main/images/8/frame_033035.PNG,8.csv,6607,hematin|reduced view|bubbles|dirt|colon
+good_view,validation,8,33035,1,33040,5,0,datasets/galar/prepared/images/8/frame_033040.PNG,8.csv,6608,hematin|reduced view|bubbles|dirt|colon
+good_view,validation,8,33035,2,33045,10,0,datasets/galar/prepared/images/8/frame_033045.PNG,8.csv,6609,hematin|reduced view|bubbles|dirt|colon
+galar_reduced_view,train,13,19515,-2,19505,-10,1,,13.csv,3901,reduced view|bubbles|dirt|colon
+galar_reduced_view,train,13,19515,-1,19510,-5,1,,13.csv,3902,reduced view|no view|bubbles|dirt|colon
+galar_reduced_view,train,13,19515,0,19515,0,1,datasets/galar/main/images/13/frame_019515.PNG,13.csv,3903,reduced view|no view|bubbles|dirt|colon
+galar_reduced_view,train,13,19515,1,19520,5,1,,13.csv,3904,reduced view|bubbles|dirt|colon
+galar_reduced_view,train,13,19515,2,19525,10,1,,13.csv,3905,reduced view|bubbles|dirt|colon
+galar_reduced_view,train,22,8875,-2,8865,-10,1,,22.csv,1773,reduced view|bubbles|small intestine
+galar_reduced_view,train,22,8875,-1,8870,-5,1,,22.csv,1774,reduced view|bubbles|small intestine
+galar_reduced_view,train,22,8875,0,8875,0,1,datasets/galar/main/images/22/frame_008875.PNG,22.csv,1775,reduced view|bubbles|small intestine
+galar_reduced_view,train,22,8875,1,8880,5,1,,22.csv,1776,reduced view|bubbles|small intestine
+galar_reduced_view,train,22,8875,2,8885,10,1,,22.csv,1777,reduced view|bubbles|small intestine
+galar_reduced_view,train,5,18480,-2,18470,-10,0,,5.csv,3694,good view|bubbles|small intestine
+galar_reduced_view,train,5,18480,-1,18475,-5,1,,5.csv,3695,reduced view|bubbles|dirt|small intestine
+galar_reduced_view,train,5,18480,0,18480,0,1,datasets/galar/main/images/5/frame_018480.PNG,5.csv,3696,reduced view|bubbles|dirt|small intestine
+galar_reduced_view,train,5,18480,1,18485,5,0,datasets/galar/main/images/5/frame_018485.PNG,5.csv,3697,good view|bubbles|dirt|small intestine
+galar_reduced_view,train,5,18480,2,18490,10,1,,5.csv,3698,reduced view|bubbles|dirt|small intestine
+galar_reduced_view,train,5,16370,-2,16360,-10,0,,5.csv,3272,good view|bubbles|small intestine
+galar_reduced_view,train,5,16370,-1,16365,-5,0,,5.csv,3273,good view|bubbles|small intestine
+galar_reduced_view,train,5,16370,0,16370,0,0,datasets/galar/main/images/5/frame_016370.PNG,5.csv,3274,good view|bubbles|small intestine
+galar_reduced_view,train,5,16370,1,16375,5,0,,5.csv,3275,good view|bubbles|small intestine
+galar_reduced_view,train,5,16370,2,16380,10,0,,5.csv,3276,good view|bubbles|small intestine
+galar_reduced_view,validation,8,14420,-2,14410,-10,0,datasets/galar/prepared/images/8/frame_014410.PNG,8.csv,2882,good view|bubbles|dirt|small intestine
+galar_reduced_view,validation,8,14420,-1,14415,-5,1,datasets/galar/prepared/images/8/frame_014415.PNG,8.csv,2883,reduced view|bubbles|dirt|small intestine
+galar_reduced_view,validation,8,14420,0,14420,0,1,datasets/galar/main/images/8/frame_014420.PNG,8.csv,2884,reduced view|bubbles|dirt|small intestine
+galar_reduced_view,validation,8,14420,1,14425,5,1,datasets/galar/prepared/images/8/frame_014425.PNG,8.csv,2885,reduced view|bubbles|dirt|small intestine
+galar_reduced_view,validation,8,14420,2,14430,10,1,datasets/galar/prepared/images/8/frame_014430.PNG,8.csv,2886,reduced view|bubbles|dirt|small intestine
+galar_reduced_view,validation,8,11450,-2,11440,-10,0,datasets/galar/prepared/images/8/frame_011440.PNG,8.csv,2288,good view|bubbles|dirt|small intestine
+galar_reduced_view,validation,8,11450,-1,11445,-5,0,datasets/galar/prepared/images/8/frame_011445.PNG,8.csv,2289,good view|bubbles|dirt|small intestine
+galar_reduced_view,validation,8,11450,0,11450,0,0,datasets/galar/main/images/8/frame_011450.PNG,8.csv,2290,good view|bubbles|dirt|small intestine
+galar_reduced_view,validation,8,11450,1,11455,5,0,datasets/galar/prepared/images/8/frame_011455.PNG,8.csv,2291,good view|bubbles|dirt|small intestine
+galar_reduced_view,validation,8,11450,2,11460,10,0,datasets/galar/prepared/images/8/frame_011460.PNG,8.csv,2292,good view|bubbles|dirt|small intestine
+no_view,train,14,13700,-2,13690,-10,0,,14.csv,2738,reduced view|dirt|colon
+no_view,train,14,13700,-1,13695,-5,0,,14.csv,2739,reduced view|dirt|colon
+no_view,train,14,13700,0,13700,0,1,datasets/galar/main/images/14/frame_013700.PNG,14.csv,2740,no view|bubbles|dirt|colon
+no_view,train,14,13700,1,13705,5,0,,14.csv,2741,reduced view|dirt|colon
+no_view,train,14,13700,2,13710,10,0,,14.csv,2742,reduced view|dirt|colon
+no_view,train,22,34305,-2,34295,-10,0,,22.csv,6859,reduced view|bubbles|small intestine
+no_view,train,22,34305,-1,34300,-5,1,,22.csv,6860,no view|bubbles|small intestine
+no_view,train,22,34305,0,34305,0,1,datasets/galar/main/images/22/frame_034305.PNG,22.csv,6861,no view|bubbles|small intestine
+no_view,train,22,34305,1,34310,5,1,,22.csv,6862,no view|bubbles|small intestine
+no_view,train,22,34305,2,34315,10,0,,22.csv,6863,good view|small intestine
+no_view,train,9,20735,-2,20725,-10,1,,9.csv,4145,no view|bubbles|dirt|colon
+no_view,train,9,20735,-1,20730,-5,1,,9.csv,4146,no view|bubbles|dirt|colon
+no_view,train,9,20735,0,20735,0,1,datasets/galar/main/images/9/frame_020735.PNG,9.csv,4147,no view|bubbles|dirt|colon
+no_view,train,9,20735,1,20740,5,1,,9.csv,4148,no view|bubbles|dirt|colon
+no_view,train,9,20735,2,20745,10,1,,9.csv,4149,no view|bubbles|dirt|colon
+no_view,train,9,10795,-2,10785,-10,0,,9.csv,2157,good view|bubbles|small intestine
+no_view,train,9,10795,-1,10790,-5,0,,9.csv,2158,good view|bubbles|dirt|small intestine
+no_view,train,9,10795,0,10795,0,0,datasets/galar/main/images/9/frame_010795.PNG,9.csv,2159,good view|bubbles|dirt|small intestine
+no_view,train,9,10795,1,10800,5,0,datasets/galar/main/images/9/frame_010800.PNG,9.csv,2160,good view|bubbles|dirt|small intestine
+no_view,train,9,10795,2,10805,10,0,,9.csv,2161,good view|bubbles|small intestine
+no_view,validation,8,34095,-2,34085,-10,0,datasets/galar/main/images/8/frame_034085.PNG,8.csv,6817,hematin|reduced view|bubbles|dirt|colon
+no_view,validation,8,34095,-1,34090,-5,0,datasets/galar/main/images/8/frame_034090.PNG,8.csv,6818,hematin|reduced view|bubbles|dirt|colon
+no_view,validation,8,34095,0,34095,0,1,datasets/galar/main/images/8/frame_034095.PNG,8.csv,6819,hematin|no view|bubbles|dirt|colon
+no_view,validation,8,34095,1,34100,5,1,datasets/galar/main/images/8/frame_034100.PNG,8.csv,6820,hematin|no view|bubbles|dirt|colon
+no_view,validation,8,34095,2,34105,10,0,datasets/galar/main/images/8/frame_034105.PNG,8.csv,6821,hematin|reduced view|bubbles|dirt|colon
+no_view,validation,8,30740,-2,30730,-10,0,datasets/galar/prepared/images/8/frame_030730.PNG,8.csv,6146,hematin|good view|bubbles|colon
+no_view,validation,8,30740,-1,30735,-5,0,datasets/galar/prepared/images/8/frame_030735.PNG,8.csv,6147,hematin|good view|bubbles|colon
+no_view,validation,8,30740,0,30740,0,0,datasets/galar/main/images/8/frame_030740.PNG,8.csv,6148,hematin|good view|bubbles|dirt|colon
+no_view,validation,8,30740,1,30745,5,0,datasets/galar/prepared/images/8/frame_030745.PNG,8.csv,6149,hematin|good view|bubbles|dirt|colon
+no_view,validation,8,30740,2,30750,10,0,datasets/galar/main/images/8/frame_030750.PNG,8.csv,6150,hematin|good view|bubbles|dirt|colon
+bubbles,train,22,28650,-2,28640,-10,1,,22.csv,5728,good view|bubbles|small intestine
+bubbles,train,22,28650,-1,28645,-5,1,,22.csv,5729,reduced view|bubbles|small intestine
+bubbles,train,22,28650,0,28650,0,1,datasets/galar/main/images/22/frame_028650.PNG,22.csv,5730,reduced view|bubbles|small intestine
+bubbles,train,22,28650,1,28655,5,1,,22.csv,5731,reduced view|bubbles|small intestine
+bubbles,train,22,28650,2,28660,10,0,,22.csv,5732,good view|small intestine
+bubbles,train,13,5755,-2,5745,-10,1,datasets/galar/main/images/13/frame_005745.PNG,13.csv,1149,ulcer|good view|bubbles|small intestine
+bubbles,train,13,5755,-1,5750,-5,1,,13.csv,1150,ulcer|good view|bubbles|small intestine
+bubbles,train,13,5755,0,5755,0,1,datasets/galar/main/images/13/frame_005755.PNG,13.csv,1151,good view|bubbles|small intestine
+bubbles,train,13,5755,1,5760,5,1,datasets/galar/main/images/13/frame_005760.PNG,13.csv,1152,ulcer|good view|bubbles|small intestine
+bubbles,train,13,5755,2,5765,10,1,,13.csv,1153,ulcer|good view|bubbles|small intestine
+bubbles,train,9,13810,-2,13800,-10,1,,9.csv,2760,good view|bubbles|dirt|small intestine
+bubbles,train,9,13810,-1,13805,-5,1,,9.csv,2761,reduced view|bubbles|dirt|small intestine
+bubbles,train,9,13810,0,13810,0,1,datasets/galar/main/images/9/frame_013810.PNG,9.csv,2762,reduced view|bubbles|dirt|small intestine
+bubbles,train,9,13810,1,13815,5,1,,9.csv,2763,reduced view|bubbles|dirt|small intestine
+bubbles,train,9,13810,2,13820,10,1,,9.csv,2764,good view|bubbles|dirt|small intestine
+bubbles,train,13,15155,-2,15145,-10,0,,13.csv,3029,reduced view|dirt|colon
+bubbles,train,13,15155,-1,15150,-5,0,,13.csv,3030,reduced view|dirt|colon
+bubbles,train,13,15155,0,15155,0,0,datasets/galar/main/images/13/frame_015155.PNG,13.csv,3031,reduced view|dirt|colon
+bubbles,train,13,15155,1,15160,5,0,,13.csv,3032,reduced view|dirt|colon
+bubbles,train,13,15155,2,15165,10,0,,13.csv,3033,reduced view|dirt|colon
+bubbles,validation,8,1210,-2,1200,-10,1,datasets/galar/prepared/images/8/frame_001200.PNG,8.csv,240,good view|bubbles|stomach
+bubbles,validation,8,1210,-1,1205,-5,1,datasets/galar/prepared/images/8/frame_001205.PNG,8.csv,241,good view|bubbles|stomach
+bubbles,validation,8,1210,0,1210,0,1,datasets/galar/main/images/8/frame_001210.PNG,8.csv,242,good view|bubbles|stomach
+bubbles,validation,8,1210,1,1215,5,1,datasets/galar/prepared/images/8/frame_001215.PNG,8.csv,243,good view|bubbles|stomach
+bubbles,validation,8,1210,2,1220,10,1,datasets/galar/prepared/images/8/frame_001220.PNG,8.csv,244,good view|bubbles|stomach
+bubbles,validation,8,21365,-2,21355,-10,0,datasets/galar/prepared/images/8/frame_021355.PNG,8.csv,4271,good view|small intestine
+bubbles,validation,8,21365,-1,21360,-5,0,datasets/galar/main/images/8/frame_021360.PNG,8.csv,4272,good view|small intestine
+bubbles,validation,8,21365,0,21365,0,0,datasets/galar/main/images/8/frame_021365.PNG,8.csv,4273,good view|small intestine
+bubbles,validation,8,21365,1,21370,5,0,datasets/galar/prepared/images/8/frame_021370.PNG,8.csv,4274,good view|small intestine
+bubbles,validation,8,21365,2,21375,10,0,datasets/galar/prepared/images/8/frame_021375.PNG,8.csv,4275,good view|small intestine
+dirt,train,9,13810,-2,13800,-10,1,,9.csv,2760,good view|bubbles|dirt|small intestine
+dirt,train,9,13810,-1,13805,-5,1,,9.csv,2761,reduced view|bubbles|dirt|small intestine
+dirt,train,9,13810,0,13810,0,1,datasets/galar/main/images/9/frame_013810.PNG,9.csv,2762,reduced view|bubbles|dirt|small intestine
+dirt,train,9,13810,1,13815,5,1,,9.csv,2763,reduced view|bubbles|dirt|small intestine
+dirt,train,9,13810,2,13820,10,1,,9.csv,2764,good view|bubbles|dirt|small intestine
+dirt,train,5,26025,-2,26015,-10,0,,5.csv,5203,good view|small intestine
+dirt,train,5,26025,-1,26020,-5,0,,5.csv,5204,good view|small intestine
+dirt,train,5,26025,0,26025,0,1,datasets/galar/main/images/5/frame_026025.PNG,5.csv,5205,good view|dirt|small intestine
+dirt,train,5,26025,1,26030,5,1,,5.csv,5206,good view|dirt|small intestine
+dirt,train,5,26025,2,26035,10,1,,5.csv,5207,good view|dirt|small intestine
+dirt,train,22,5140,-2,5130,-10,0,,22.csv,1026,good view|bubbles|small intestine
+dirt,train,22,5140,-1,5135,-5,1,,22.csv,1027,good view|dirt|small intestine
+dirt,train,22,5140,0,5140,0,1,datasets/galar/main/images/22/frame_005140.PNG,22.csv,1028,good view|dirt|small intestine
+dirt,train,22,5140,1,5145,5,1,,22.csv,1029,good view|dirt|small intestine
+dirt,train,22,5140,2,5150,10,0,datasets/galar/main/images/22/frame_005150.PNG,22.csv,1030,good view|bubbles|small intestine
+dirt,train,9,3330,-2,3320,-10,0,,9.csv,664,good view|bubbles|small intestine
+dirt,train,9,3330,-1,3325,-5,0,,9.csv,665,good view|bubbles|small intestine
+dirt,train,9,3330,0,3330,0,0,datasets/galar/main/images/9/frame_003330.PNG,9.csv,666,good view|bubbles|small intestine
+dirt,train,9,3330,1,3335,5,1,,9.csv,667,good view|bubbles|dirt|small intestine
+dirt,train,9,3330,2,3340,10,1,,9.csv,668,good view|bubbles|dirt|small intestine
+dirt,validation,8,33310,-2,33300,-10,1,datasets/galar/prepared/images/8/frame_033300.PNG,8.csv,6660,hematin|reduced view|bubbles|dirt|colon
+dirt,validation,8,33310,-1,33305,-5,1,datasets/galar/prepared/images/8/frame_033305.PNG,8.csv,6661,hematin|reduced view|bubbles|dirt|colon
+dirt,validation,8,33310,0,33310,0,1,datasets/galar/main/images/8/frame_033310.PNG,8.csv,6662,hematin|reduced view|bubbles|dirt|colon
+dirt,validation,8,33310,1,33315,5,1,datasets/galar/prepared/images/8/frame_033315.PNG,8.csv,6663,hematin|good view|bubbles|dirt|colon
+dirt,validation,8,33310,2,33320,10,1,datasets/galar/prepared/images/8/frame_033320.PNG,8.csv,6664,hematin|good view|bubbles|dirt|colon
+dirt,validation,8,17940,-2,17930,-10,0,datasets/galar/prepared/images/8/frame_017930.PNG,8.csv,3586,good view|small intestine
+dirt,validation,8,17940,-1,17935,-5,0,datasets/galar/prepared/images/8/frame_017935.PNG,8.csv,3587,good view|small intestine
+dirt,validation,8,17940,0,17940,0,0,datasets/galar/main/images/8/frame_017940.PNG,8.csv,3588,good view|small intestine
+dirt,validation,8,17940,1,17945,5,0,datasets/galar/prepared/images/8/frame_017945.PNG,8.csv,3589,good view|small intestine
+dirt,validation,8,17940,2,17950,10,0,datasets/galar/prepared/images/8/frame_017950.PNG,8.csv,3590,good view|small intestine
+z_line,train,40,109,-2,107,-2,0,,40.csv,107,esophagus
+z_line,train,40,109,-1,108,-1,0,,40.csv,108,esophagus
+z_line,train,40,109,0,109,0,1,datasets/galar/main/images/40/frame_000109.PNG,40.csv,109,z-line|esophagus
+z_line,train,40,109,1,110,1,0,datasets/galar/main/images/40/frame_000110.PNG,40.csv,110,blood|stomach
+z_line,train,40,109,2,111,2,0,,40.csv,111,stomach
+z_line,train,17,2190,-2,2180,-10,0,,17.csv,436,esophagus
+z_line,train,17,2190,-1,2185,-5,1,,17.csv,437,z-line|esophagus
+z_line,train,17,2190,0,2190,0,1,datasets/galar/main/images/17/frame_002190.PNG,17.csv,438,z-line|esophagus
+z_line,train,17,2190,1,2195,5,1,,17.csv,439,z-line|esophagus
+z_line,train,17,2190,2,2200,10,0,,17.csv,440,stomach
+z_line,train,32,115,-2,105,-10,0,,32.csv,21,esophagus
+z_line,train,32,115,-1,110,-5,0,,32.csv,22,esophagus
+z_line,train,32,115,0,115,0,1,datasets/galar/main/images/32/frame_000115.PNG,32.csv,23,z-line|esophagus
+z_line,train,32,115,1,120,5,0,,32.csv,24,stomach
+z_line,train,32,115,2,125,10,0,,32.csv,25,stomach
+z_line,train,32,91225,-2,91215,-10,0,,32.csv,18243,colon
+z_line,train,32,91225,-1,91220,-5,0,,32.csv,18244,colon
+z_line,train,32,91225,0,91225,0,0,datasets/galar/main/images/32/frame_091225.PNG,32.csv,18245,colon
+z_line,train,32,91225,1,91230,5,0,,32.csv,18246,colon
+z_line,train,32,91225,2,91235,10,0,,32.csv,18247,colon
+z_line,validation,25,280,-2,270,-10,0,,25.csv,54,esophagus
+z_line,validation,25,280,-1,275,-5,0,,25.csv,55,esophagus
+z_line,validation,25,280,0,280,0,1,datasets/galar/main/images/25/frame_000280.PNG,25.csv,56,blood|z-line|esophagus
+z_line,validation,25,280,1,285,5,0,datasets/galar/main/images/25/frame_000285.PNG,25.csv,57,blood|stomach
+z_line,validation,25,280,2,290,10,0,datasets/galar/main/images/25/frame_000290.PNG,25.csv,58,blood|stomach
+z_line,validation,52,115426,-2,115424,-2,0,,52.csv,115424,colon
+z_line,validation,52,115426,-1,115425,-1,0,,52.csv,115425,colon
+z_line,validation,52,115426,0,115426,0,0,datasets/galar/main/images/52/frame_115426.PNG,52.csv,115426,colon
+z_line,validation,52,115426,1,115427,1,0,,52.csv,115427,colon
+z_line,validation,52,115426,2,115428,2,0,,52.csv,115428,colon
+pylorus,train,60,8267,-2,8265,-2,1,,60.csv,8265,blood|pylorus|stomach
+pylorus,train,60,8267,-1,8266,-1,1,,60.csv,8266,pylorus|stomach
+pylorus,train,60,8267,0,8267,0,1,datasets/galar/main/images/60/frame_008267.PNG,60.csv,8267,pylorus|stomach
+pylorus,train,60,8267,1,8268,1,1,,60.csv,8268,pylorus|stomach
+pylorus,train,60,8267,2,8269,2,1,,60.csv,8269,pylorus|stomach
+pylorus,train,28,15550,-2,15540,-10,1,,28.csv,3108,lymphangioectasis|pylorus|stomach
+pylorus,train,28,15550,-1,15545,-5,1,,28.csv,3109,lymphangioectasis|pylorus|stomach
+pylorus,train,28,15550,0,15550,0,1,datasets/galar/main/images/28/frame_015550.PNG,28.csv,3110,lymphangioectasis|pylorus|stomach
+pylorus,train,28,15550,1,15555,5,1,,28.csv,3111,lymphangioectasis|pylorus|stomach
+pylorus,train,28,15550,2,15560,10,1,,28.csv,3112,lymphangioectasis|pylorus|stomach
+pylorus,train,29,4815,-2,4805,-10,0,,29.csv,961,stomach
+pylorus,train,29,4815,-1,4810,-5,1,,29.csv,962,pylorus|stomach
+pylorus,train,29,4815,0,4815,0,1,datasets/galar/main/images/29/frame_004815.PNG,29.csv,963,pylorus|stomach
+pylorus,train,29,4815,1,4820,5,0,,29.csv,964,stomach
+pylorus,train,29,4815,2,4825,10,0,,29.csv,965,small intestine
+pylorus,train,24,27085,-2,27075,-10,0,,24.csv,5415,angiectasia|small intestine
+pylorus,train,24,27085,-1,27080,-5,0,,24.csv,5416,angiectasia|small intestine
+pylorus,train,24,27085,0,27085,0,0,datasets/galar/main/images/24/frame_027085.PNG,24.csv,5417,angiectasia|small intestine
+pylorus,train,24,27085,1,27090,5,0,datasets/galar/main/images/24/frame_027090.PNG,24.csv,5418,small intestine
+pylorus,train,24,27085,2,27095,10,0,,24.csv,5419,small intestine
+pylorus,validation,8,9340,-2,9330,-10,0,datasets/galar/prepared/images/8/frame_009330.PNG,8.csv,1866,good view|bubbles|stomach
+pylorus,validation,8,9340,-1,9335,-5,0,datasets/galar/prepared/images/8/frame_009335.PNG,8.csv,1867,good view|bubbles|stomach
+pylorus,validation,8,9340,0,9340,0,1,datasets/galar/main/images/8/frame_009340.PNG,8.csv,1868,good view|bubbles|pylorus|stomach
+pylorus,validation,8,9340,1,9345,5,1,datasets/galar/prepared/images/8/frame_009345.PNG,8.csv,1869,good view|bubbles|pylorus|stomach
+pylorus,validation,8,9340,2,9350,10,0,datasets/galar/prepared/images/8/frame_009350.PNG,8.csv,1870,good view|bubbles|small intestine
+pylorus,validation,7,1710,-2,1700,-10,1,datasets/galar/prepared/images/7/frame_001700.PNG,7.csv,340,pylorus|stomach
+pylorus,validation,7,1710,-1,1705,-5,1,datasets/galar/prepared/images/7/frame_001705.PNG,7.csv,341,pylorus|stomach
+pylorus,validation,7,1710,0,1710,0,1,datasets/galar/main/images/7/frame_001710.PNG,7.csv,342,pylorus|stomach
+pylorus,validation,7,1710,1,1715,5,1,datasets/galar/prepared/images/7/frame_001715.PNG,7.csv,343,pylorus|stomach
+pylorus,validation,7,1710,2,1720,10,1,datasets/galar/prepared/images/7/frame_001720.PNG,7.csv,344,pylorus|stomach
+pylorus,validation,11,31555,-2,31545,-10,1,,11.csv,6309,pylorus|stomach
+pylorus,validation,11,31555,-1,31550,-5,1,,11.csv,6310,pylorus|stomach
+pylorus,validation,11,31555,0,31555,0,1,datasets/galar/main/images/11/frame_031555.PNG,11.csv,6311,pylorus|stomach
+pylorus,validation,11,31555,1,31560,5,1,,11.csv,6312,pylorus|stomach
+pylorus,validation,11,31555,2,31565,10,1,,11.csv,6313,pylorus|stomach
+pylorus,validation,49,72018,-2,72016,-2,0,,49.csv,72016,colon
+pylorus,validation,49,72018,-1,72017,-1,0,,49.csv,72017,colon
+pylorus,validation,49,72018,0,72018,0,0,datasets/galar/main/images/49/frame_072018.PNG,49.csv,72018,colon
+pylorus,validation,49,72018,1,72019,1,0,,49.csv,72019,colon
+pylorus,validation,49,72018,2,72020,2,0,,49.csv,72020,colon
+ampulla_of_vater,train,29,6595,-2,6585,-10,0,,29.csv,1317,small intestine
+ampulla_of_vater,train,29,6595,-1,6590,-5,1,,29.csv,1318,ampulla of vater|small intestine
+ampulla_of_vater,train,29,6595,0,6595,0,1,datasets/galar/main/images/29/frame_006595.PNG,29.csv,1319,ampulla of vater|small intestine
+ampulla_of_vater,train,29,6595,1,6600,5,0,,29.csv,1320,small intestine
+ampulla_of_vater,train,29,6595,2,6605,10,0,,29.csv,1321,small intestine
+ampulla_of_vater,train,5,3740,-2,3730,-10,0,,5.csv,746,good view|small intestine
+ampulla_of_vater,train,5,3740,-1,3735,-5,1,,5.csv,747,good view|ampulla of vater|small intestine
+ampulla_of_vater,train,5,3740,0,3740,0,1,datasets/galar/main/images/5/frame_003740.PNG,5.csv,748,good view|ampulla of vater|small intestine
+ampulla_of_vater,train,5,3740,1,3745,5,0,,5.csv,749,good view|small intestine
+ampulla_of_vater,train,5,3740,2,3750,10,0,,5.csv,750,good view|small intestine
+ampulla_of_vater,train,26,6355,-2,6345,-10,1,,26.csv,1269,ampulla of vater|small intestine
+ampulla_of_vater,train,26,6355,-1,6350,-5,1,,26.csv,1270,ampulla of vater|small intestine
+ampulla_of_vater,train,26,6355,0,6355,0,1,datasets/galar/main/images/26/frame_006355.PNG,26.csv,1271,ampulla of vater|small intestine
+ampulla_of_vater,train,26,6355,1,6360,5,1,,26.csv,1272,ampulla of vater|small intestine
+ampulla_of_vater,train,26,6355,2,6365,10,1,,26.csv,1273,ampulla of vater|small intestine
+ampulla_of_vater,train,47,19266,-2,19264,-2,0,,47.csv,19264,polyp|small intestine
+ampulla_of_vater,train,47,19266,-1,19265,-1,0,,47.csv,19265,polyp|small intestine
+ampulla_of_vater,train,47,19266,0,19266,0,0,datasets/galar/main/images/47/frame_019266.PNG,47.csv,19266,small intestine
+ampulla_of_vater,train,47,19266,1,19267,1,0,,47.csv,19267,small intestine
+ampulla_of_vater,train,47,19266,2,19268,2,0,,47.csv,19268,small intestine
+ampulla_of_vater,validation,52,128580,-2,128578,-2,0,,52.csv,128578,blood|colon
+ampulla_of_vater,validation,52,128580,-1,128579,-1,0,,52.csv,128579,blood|colon
+ampulla_of_vater,validation,52,128580,0,128580,0,0,datasets/galar/main/images/52/frame_128580.PNG,52.csv,128580,blood|colon
+ampulla_of_vater,validation,52,128580,1,128581,1,0,,52.csv,128581,blood|colon
+ampulla_of_vater,validation,52,128580,2,128582,2,0,datasets/galar/main/images/52/frame_128582.PNG,52.csv,128582,blood|colon
+ileocecal_valve,train,17,118210,-2,118200,-10,1,,17.csv,23640,ileocecal valve|small intestine
+ileocecal_valve,train,17,118210,-1,118205,-5,1,,17.csv,23641,ileocecal valve|small intestine
+ileocecal_valve,train,17,118210,0,118210,0,1,datasets/galar/main/images/17/frame_118210.PNG,17.csv,23642,ileocecal valve|small intestine
+ileocecal_valve,train,17,118210,1,118215,5,1,,17.csv,23643,ileocecal valve|small intestine
+ileocecal_valve,train,17,118210,2,118220,10,1,,17.csv,23644,ileocecal valve|small intestine
+ileocecal_valve,train,53,46979,-2,46977,-2,0,,53.csv,46977,small intestine
+ileocecal_valve,train,53,46979,-1,46978,-1,0,,53.csv,46978,small intestine
+ileocecal_valve,train,53,46979,0,46979,0,1,datasets/galar/main/images/53/frame_046979.PNG,53.csv,46979,ileocecal valve|small intestine
+ileocecal_valve,train,53,46979,1,46980,1,0,,53.csv,46980,colon
+ileocecal_valve,train,53,46979,2,46981,2,0,,53.csv,46981,colon
+ileocecal_valve,train,6,29930,-2,29920,-10,1,,6.csv,5984,ileocecal valve|colon
+ileocecal_valve,train,6,29930,-1,29925,-5,1,,6.csv,5985,ileocecal valve|colon
+ileocecal_valve,train,6,29930,0,29930,0,1,datasets/galar/main/images/6/frame_029930.PNG,6.csv,5986,ileocecal valve|colon
+ileocecal_valve,train,6,29930,1,29935,5,1,,6.csv,5987,ileocecal valve|colon
+ileocecal_valve,train,6,29930,2,29940,10,1,,6.csv,5988,ileocecal valve|colon
+ileocecal_valve,train,22,37080,-2,37070,-10,0,,22.csv,7414,reduced view|small intestine
+ileocecal_valve,train,22,37080,-1,37075,-5,0,,22.csv,7415,reduced view|small intestine
+ileocecal_valve,train,22,37080,0,37080,0,0,datasets/galar/main/images/22/frame_037080.PNG,22.csv,7416,no view|small intestine
+ileocecal_valve,train,22,37080,1,37085,5,0,,22.csv,7417,reduced view|bubbles|small intestine
+ileocecal_valve,train,22,37080,2,37090,10,0,,22.csv,7418,no view|small intestine
+ileocecal_valve,validation,12,60635,-2,60625,-10,1,,12.csv,12125,ileocecal valve|small intestine
+ileocecal_valve,validation,12,60635,-1,60630,-5,1,,12.csv,12126,ileocecal valve|small intestine
+ileocecal_valve,validation,12,60635,0,60635,0,1,datasets/galar/main/images/12/frame_060635.PNG,12.csv,12127,ileocecal valve|small intestine
+ileocecal_valve,validation,12,60635,1,60640,5,0,,12.csv,12128,small intestine
+ileocecal_valve,validation,12,60635,2,60645,10,0,,12.csv,12129,small intestine
+ileocecal_valve,validation,16,83555,-2,83545,-10,1,,16.csv,16709,ileocecal valve|colon
+ileocecal_valve,validation,16,83555,-1,83550,-5,1,,16.csv,16710,ileocecal valve|colon
+ileocecal_valve,validation,16,83555,0,83555,0,1,datasets/galar/main/images/16/frame_083555.PNG,16.csv,16711,ileocecal valve|colon
+ileocecal_valve,validation,16,83555,1,83560,5,1,,16.csv,16712,ileocecal valve|colon
+ileocecal_valve,validation,16,83555,2,83565,10,1,,16.csv,16713,ileocecal valve|colon
+ileocecal_valve,validation,39,60751,-2,60749,-2,1,,39.csv,60749,ileocecal valve|small intestine
+ileocecal_valve,validation,39,60751,-1,60750,-1,1,,39.csv,60750,ileocecal valve|small intestine
+ileocecal_valve,validation,39,60751,0,60751,0,1,datasets/galar/main/images/39/frame_060751.PNG,39.csv,60751,ileocecal valve|small intestine
+ileocecal_valve,validation,39,60751,1,60752,1,1,,39.csv,60752,ileocecal valve|small intestine
+ileocecal_valve,validation,39,60751,2,60753,2,1,,39.csv,60753,ileocecal valve|small intestine
+ileocecal_valve,validation,51,17696,-2,17694,-2,0,,51.csv,17694,erosion|small intestine
+ileocecal_valve,validation,51,17696,-1,17695,-1,0,,51.csv,17695,erosion|small intestine
+ileocecal_valve,validation,51,17696,0,17696,0,0,datasets/galar/main/images/51/frame_017696.PNG,51.csv,17696,erosion|small intestine
+ileocecal_valve,validation,51,17696,1,17697,1,0,,51.csv,17697,erosion|small intestine
+ileocecal_valve,validation,51,17696,2,17698,2,0,,51.csv,17698,erosion|small intestine
+mouth,train,38,245,0,245,0,1,datasets/galar/main/images/38/frame_000245.PNG,38.csv,49,mouth
+mouth,train,38,245,1,250,5,1,,38.csv,50,mouth
+mouth,train,38,245,2,255,10,1,,38.csv,51,mouth
+mouth,train,45,123,0,123,0,1,datasets/galar/main/images/45/frame_000123.PNG,45.csv,123,mouth
+mouth,train,45,123,1,124,1,1,,45.csv,124,mouth
+mouth,train,45,123,2,125,2,1,,45.csv,125,mouth
+mouth,train,15,155,0,155,0,1,datasets/galar/main/images/15/frame_000155.PNG,15.csv,31,mouth
+mouth,train,15,155,1,165,10,1,,15.csv,33,mouth
+mouth,train,15,155,2,170,15,1,,15.csv,34,mouth
+mouth,train,50,101424,-2,101422,-2,0,,50.csv,101422,colon
+mouth,train,50,101424,-1,101423,-1,0,,50.csv,101423,colon
+mouth,train,50,101424,0,101424,0,0,datasets/galar/main/images/50/frame_101424.PNG,50.csv,101424,colon
+mouth,train,50,101424,1,101425,1,0,,50.csv,101425,colon
+mouth,train,50,101424,2,101426,2,0,,50.csv,101426,colon
+mouth,validation,16,70,-2,60,-10,1,,16.csv,12,mouth
+mouth,validation,16,70,-1,65,-5,1,,16.csv,13,mouth
+mouth,validation,16,70,0,70,0,1,datasets/galar/main/images/16/frame_000070.PNG,16.csv,14,mouth
+mouth,validation,16,70,1,75,5,1,,16.csv,15,mouth
+mouth,validation,16,70,2,80,10,1,,16.csv,16,mouth
+mouth,validation,25,150,-2,140,-10,1,,25.csv,28,mouth
+mouth,validation,25,150,-1,145,-5,1,,25.csv,29,mouth
+mouth,validation,25,150,0,150,0,1,datasets/galar/main/images/25/frame_000150.PNG,25.csv,30,blood|mouth
+mouth,validation,25,150,1,155,5,1,datasets/galar/main/images/25/frame_000155.PNG,25.csv,31,blood|mouth
+mouth,validation,25,150,2,160,10,1,,25.csv,32,mouth
+mouth,validation,11,65,-2,55,-10,1,,11.csv,11,mouth
+mouth,validation,11,65,-1,60,-5,1,,11.csv,12,mouth
+mouth,validation,11,65,0,65,0,1,datasets/galar/main/images/11/frame_000065.PNG,11.csv,13,mouth
+mouth,validation,11,65,1,70,5,0,,11.csv,14,esophagus
+mouth,validation,11,65,2,75,10,0,,11.csv,15,esophagus
+mouth,validation,52,57400,-2,57398,-2,0,,52.csv,57398,colon
+mouth,validation,52,57400,-1,57399,-1,0,,52.csv,57399,colon
+mouth,validation,52,57400,0,57400,0,0,datasets/galar/main/images/52/frame_057400.PNG,52.csv,57400,colon
+mouth,validation,52,57400,1,57401,1,0,,52.csv,57401,colon
+mouth,validation,52,57400,2,57402,2,0,,52.csv,57402,colon
+esophagus,train,17,1465,-2,1455,-10,1,,17.csv,291,esophagus
+esophagus,train,17,1465,-1,1460,-5,1,,17.csv,292,esophagus
+esophagus,train,17,1465,0,1465,0,1,datasets/galar/main/images/17/frame_001465.PNG,17.csv,293,esophagus
+esophagus,train,17,1465,1,1470,5,1,,17.csv,294,esophagus
+esophagus,train,17,1465,2,1475,10,1,,17.csv,295,esophagus
+esophagus,train,57,644,-2,642,-2,1,,57.csv,642,esophagus
+esophagus,train,57,644,-1,643,-1,1,,57.csv,643,pylorus|esophagus
+esophagus,train,57,644,0,644,0,1,datasets/galar/main/images/57/frame_000644.PNG,57.csv,644,pylorus|esophagus
+esophagus,train,57,644,1,645,1,1,,57.csv,645,esophagus
+esophagus,train,57,644,2,646,2,1,,57.csv,646,esophagus
+esophagus,train,32,115,-2,105,-10,1,,32.csv,21,esophagus
+esophagus,train,32,115,-1,110,-5,1,,32.csv,22,esophagus
+esophagus,train,32,115,0,115,0,1,datasets/galar/main/images/32/frame_000115.PNG,32.csv,23,z-line|esophagus
+esophagus,train,32,115,1,120,5,0,,32.csv,24,stomach
+esophagus,train,32,115,2,125,10,0,,32.csv,25,stomach
+esophagus,train,24,42260,-2,42250,-10,0,,24.csv,8450,small intestine
+esophagus,train,24,42260,-1,42255,-5,0,,24.csv,8451,small intestine
+esophagus,train,24,42260,0,42260,0,0,datasets/galar/main/images/24/frame_042260.PNG,24.csv,8452,small intestine
+esophagus,train,24,42260,1,42265,5,0,,24.csv,8453,small intestine
+esophagus,train,24,42260,2,42270,10,0,,24.csv,8454,small intestine
+esophagus,validation,2,2235,-2,2225,-10,0,datasets/galar/prepared/images/2/frame_002225.PNG,2.csv,445,mouth
+esophagus,validation,2,2235,-1,2230,-5,0,datasets/galar/prepared/images/2/frame_002230.PNG,2.csv,446,mouth
+esophagus,validation,2,2235,0,2235,0,1,datasets/galar/main/images/2/frame_002235.PNG,2.csv,447,esophagus
+esophagus,validation,2,2235,1,2240,5,0,datasets/galar/prepared/images/2/frame_002240.PNG,2.csv,448,mouth
+esophagus,validation,2,2235,2,2245,10,0,datasets/galar/main/images/2/frame_002245.PNG,2.csv,449,mouth
+esophagus,validation,25,280,-2,270,-10,1,,25.csv,54,esophagus
+esophagus,validation,25,280,-1,275,-5,1,,25.csv,55,esophagus
+esophagus,validation,25,280,0,280,0,1,datasets/galar/main/images/25/frame_000280.PNG,25.csv,56,blood|z-line|esophagus
+esophagus,validation,25,280,1,285,5,0,datasets/galar/main/images/25/frame_000285.PNG,25.csv,57,blood|stomach
+esophagus,validation,25,280,2,290,10,0,datasets/galar/main/images/25/frame_000290.PNG,25.csv,58,blood|stomach
+esophagus,validation,12,625,-2,615,-10,1,,12.csv,123,esophagus
+esophagus,validation,12,625,-1,620,-5,1,datasets/galar/main/images/12/frame_000620.PNG,12.csv,124,esophagus
+esophagus,validation,12,625,0,625,0,1,datasets/galar/main/images/12/frame_000625.PNG,12.csv,125,esophagus
+esophagus,validation,12,625,1,630,5,1,,12.csv,126,esophagus
+esophagus,validation,12,625,2,635,10,1,,12.csv,127,esophagus
+esophagus,validation,8,18165,-2,18155,-10,0,datasets/galar/prepared/images/8/frame_018155.PNG,8.csv,3631,good view|dirt|small intestine
+esophagus,validation,8,18165,-1,18160,-5,0,datasets/galar/prepared/images/8/frame_018160.PNG,8.csv,3632,good view|dirt|small intestine
+esophagus,validation,8,18165,0,18165,0,0,datasets/galar/main/images/8/frame_018165.PNG,8.csv,3633,good view|dirt|small intestine
+esophagus,validation,8,18165,1,18170,5,0,datasets/galar/prepared/images/8/frame_018170.PNG,8.csv,3634,good view|dirt|small intestine
+esophagus,validation,8,18165,2,18175,10,0,datasets/galar/prepared/images/8/frame_018175.PNG,8.csv,3635,good view|dirt|small intestine
+stomach,train,14,475,-2,465,-10,1,,14.csv,93,good view|stomach
+stomach,train,14,475,-1,470,-5,1,,14.csv,94,good view|pylorus|stomach
+stomach,train,14,475,0,475,0,1,datasets/galar/main/images/14/frame_000475.PNG,14.csv,95,good view|dirt|pylorus|stomach
+stomach,train,14,475,1,480,5,1,,14.csv,96,good view|dirt|pylorus|stomach
+stomach,train,14,475,2,485,10,1,,14.csv,97,good view|dirt|stomach
+stomach,train,6,3365,-2,3355,-10,1,,6.csv,671,hematin|stomach
+stomach,train,6,3365,-1,3360,-5,1,datasets/galar/main/images/6/frame_003360.PNG,6.csv,672,hematin|stomach
+stomach,train,6,3365,0,3365,0,1,datasets/galar/main/images/6/frame_003365.PNG,6.csv,673,stomach
+stomach,train,6,3365,1,3370,5,1,,6.csv,674,stomach
+stomach,train,6,3365,2,3375,10,1,,6.csv,675,stomach
+stomach,train,32,900,-2,890,-10,1,,32.csv,178,pylorus|stomach
+stomach,train,32,900,-1,895,-5,1,,32.csv,179,pylorus|stomach
+stomach,train,32,900,0,900,0,1,datasets/galar/main/images/32/frame_000900.PNG,32.csv,180,pylorus|stomach
+stomach,train,32,900,1,905,5,1,,32.csv,181,pylorus|stomach
+stomach,train,32,900,2,910,10,1,,32.csv,182,pylorus|stomach
+stomach,train,45,99294,-2,99292,-2,0,,45.csv,99292,small intestine
+stomach,train,45,99294,-1,99293,-1,0,,45.csv,99293,small intestine
+stomach,train,45,99294,0,99294,0,0,datasets/galar/main/images/45/frame_099294.PNG,45.csv,99294,small intestine
+stomach,train,45,99294,1,99295,1,0,,45.csv,99295,small intestine
+stomach,train,45,99294,2,99296,2,0,,45.csv,99296,small intestine
+stomach,validation,25,340,-2,330,-10,1,,25.csv,66,stomach
+stomach,validation,25,340,-1,335,-5,1,,25.csv,67,stomach
+stomach,validation,25,340,0,340,0,1,datasets/galar/main/images/25/frame_000340.PNG,25.csv,68,stomach
+stomach,validation,25,340,1,345,5,1,,25.csv,69,stomach
+stomach,validation,25,340,2,350,10,1,,25.csv,70,stomach
+stomach,validation,31,13235,-2,13225,-10,1,,31.csv,2645,stomach
+stomach,validation,31,13235,-1,13230,-5,1,,31.csv,2646,stomach
+stomach,validation,31,13235,0,13235,0,1,datasets/galar/main/images/31/frame_013235.PNG,31.csv,2647,stomach
+stomach,validation,31,13235,1,13240,5,1,,31.csv,2648,stomach
+stomach,validation,31,13235,2,13245,10,1,,31.csv,2649,stomach
+stomach,validation,8,1060,-2,1050,-10,1,datasets/galar/prepared/images/8/frame_001050.PNG,8.csv,210,good view|bubbles|stomach
+stomach,validation,8,1060,-1,1055,-5,1,datasets/galar/prepared/images/8/frame_001055.PNG,8.csv,211,good view|bubbles|stomach
+stomach,validation,8,1060,0,1060,0,1,datasets/galar/main/images/8/frame_001060.PNG,8.csv,212,good view|bubbles|stomach
+stomach,validation,8,1060,1,1065,5,1,datasets/galar/prepared/images/8/frame_001065.PNG,8.csv,213,good view|bubbles|stomach
+stomach,validation,8,1060,2,1070,10,1,datasets/galar/main/images/8/frame_001070.PNG,8.csv,214,good view|bubbles|stomach
+stomach,validation,7,48750,-2,48740,-10,0,datasets/galar/prepared/images/7/frame_048740.PNG,7.csv,9748,small intestine
+stomach,validation,7,48750,-1,48745,-5,0,datasets/galar/prepared/images/7/frame_048745.PNG,7.csv,9749,small intestine
+stomach,validation,7,48750,0,48750,0,0,datasets/galar/main/images/7/frame_048750.PNG,7.csv,9750,small intestine
+stomach,validation,7,48750,1,48755,5,0,datasets/galar/main/images/7/frame_048755.PNG,7.csv,9751,small intestine
+stomach,validation,7,48750,2,48760,10,0,datasets/galar/prepared/images/7/frame_048760.PNG,7.csv,9752,small intestine
+small_intestine,train,27,25765,-2,25755,-10,1,,27.csv,5151,small intestine
+small_intestine,train,27,25765,-1,25760,-5,1,,27.csv,5152,small intestine
+small_intestine,train,27,25765,0,25765,0,1,datasets/galar/main/images/27/frame_025765.PNG,27.csv,5153,small intestine
+small_intestine,train,27,25765,1,25770,5,1,,27.csv,5154,active bleeding|blood|small intestine
+small_intestine,train,27,25765,2,25775,10,1,,27.csv,5155,active bleeding|blood|small intestine
+small_intestine,train,10,22265,-2,22255,-10,1,,10.csv,4451,active bleeding|blood|small intestine
+small_intestine,train,10,22265,-1,22260,-5,1,,10.csv,4452,active bleeding|blood|small intestine
+small_intestine,train,10,22265,0,22265,0,1,datasets/galar/main/images/10/frame_022265.PNG,10.csv,4453,small intestine
+small_intestine,train,10,22265,1,22270,5,1,,10.csv,4454,small intestine
+small_intestine,train,10,22265,2,22275,10,1,,10.csv,4455,small intestine
+small_intestine,train,23,51750,-2,51740,-10,1,datasets/galar/main/images/23/frame_051740.PNG,23.csv,10348,small intestine
+small_intestine,train,23,51750,-1,51745,-5,1,datasets/galar/main/images/23/frame_051745.PNG,23.csv,10349,small intestine
+small_intestine,train,23,51750,0,51750,0,1,datasets/galar/main/images/23/frame_051750.PNG,23.csv,10350,blood|small intestine
+small_intestine,train,23,51750,1,51755,5,1,datasets/galar/main/images/23/frame_051755.PNG,23.csv,10351,small intestine
+small_intestine,train,23,51750,2,51760,10,1,,23.csv,10352,small intestine
+small_intestine,train,59,65946,-2,65944,-2,0,,59.csv,65944,colon
+small_intestine,train,59,65946,-1,65945,-1,0,,59.csv,65945,colon
+small_intestine,train,59,65946,0,65946,0,0,datasets/galar/main/images/59/frame_065946.PNG,59.csv,65946,colon
+small_intestine,train,59,65946,1,65947,1,0,,59.csv,65947,colon
+small_intestine,train,59,65946,2,65948,2,0,,59.csv,65948,colon
+small_intestine,validation,31,63790,-2,63780,-10,1,,31.csv,12756,small intestine
+small_intestine,validation,31,63790,-1,63785,-5,1,,31.csv,12757,small intestine
+small_intestine,validation,31,63790,0,63790,0,1,datasets/galar/main/images/31/frame_063790.PNG,31.csv,12758,small intestine
+small_intestine,validation,31,63790,1,63795,5,1,,31.csv,12759,small intestine
+small_intestine,validation,31,63790,2,63800,10,1,,31.csv,12760,small intestine
+small_intestine,validation,52,7317,-2,7315,-2,1,,52.csv,7315,blood|small intestine
+small_intestine,validation,52,7317,-1,7316,-1,1,,52.csv,7316,blood|small intestine
+small_intestine,validation,52,7317,0,7317,0,1,datasets/galar/main/images/52/frame_007317.PNG,52.csv,7317,blood|small intestine
+small_intestine,validation,52,7317,1,7318,1,1,,52.csv,7318,blood|small intestine
+small_intestine,validation,52,7317,2,7319,2,1,,52.csv,7319,blood|small intestine
+small_intestine,validation,49,35641,-2,35639,-2,1,,49.csv,35639,small intestine
+small_intestine,validation,49,35641,-1,35640,-1,1,,49.csv,35640,small intestine
+small_intestine,validation,49,35641,0,35641,0,1,datasets/galar/main/images/49/frame_035641.PNG,49.csv,35641,lymphangioectasis|small intestine
+small_intestine,validation,49,35641,1,35642,1,1,datasets/galar/main/images/49/frame_035642.PNG,49.csv,35642,lymphangioectasis|small intestine
+small_intestine,validation,49,35641,2,35643,2,1,datasets/galar/main/images/49/frame_035643.PNG,49.csv,35643,lymphangioectasis|small intestine
+small_intestine,validation,11,19285,-2,19275,-10,0,,11.csv,3855,stomach
+small_intestine,validation,11,19285,-1,19280,-5,0,,11.csv,3856,stomach
+small_intestine,validation,11,19285,0,19285,0,0,datasets/galar/main/images/11/frame_019285.PNG,11.csv,3857,stomach
+small_intestine,validation,11,19285,1,19290,5,0,,11.csv,3858,stomach
+small_intestine,validation,11,19285,2,19295,10,0,,11.csv,3859,stomach
+colon,train,29,76905,-2,76895,-10,1,,29.csv,15379,colon
+colon,train,29,76905,-1,76900,-5,1,,29.csv,15380,colon
+colon,train,29,76905,0,76905,0,1,datasets/galar/main/images/29/frame_076905.PNG,29.csv,15381,colon
+colon,train,29,76905,1,76910,5,1,,29.csv,15382,colon
+colon,train,29,76905,2,76915,10,1,,29.csv,15383,colon
+colon,train,20,60605,-2,60595,-10,1,,20.csv,12119,colon
+colon,train,20,60605,-1,60600,-5,1,,20.csv,12120,colon
+colon,train,20,60605,0,60605,0,1,datasets/galar/main/images/20/frame_060605.PNG,20.csv,12121,colon
+colon,train,20,60605,1,60610,5,1,,20.csv,12122,colon
+colon,train,20,60605,2,60615,10,1,,20.csv,12123,colon
+colon,train,9,18480,-2,18470,-10,1,,9.csv,3694,no view|bubbles|dirt|colon
+colon,train,9,18480,-1,18475,-5,1,,9.csv,3695,no view|bubbles|dirt|colon
+colon,train,9,18480,0,18480,0,1,datasets/galar/main/images/9/frame_018480.PNG,9.csv,3696,no view|bubbles|dirt|colon
+colon,train,9,18480,1,18485,5,1,,9.csv,3697,no view|bubbles|dirt|colon
+colon,train,9,18480,2,18490,10,1,,9.csv,3698,no view|bubbles|dirt|colon
+colon,train,30,35810,-2,35800,-10,0,,30.csv,7160,blood|small intestine
+colon,train,30,35810,-1,35805,-5,0,,30.csv,7161,blood|small intestine
+colon,train,30,35810,0,35810,0,0,datasets/galar/main/images/30/frame_035810.PNG,30.csv,7162,small intestine
+colon,train,30,35810,1,35815,5,0,,30.csv,7163,small intestine
+colon,train,30,35810,2,35820,10,0,,30.csv,7164,small intestine
+colon,validation,11,82925,-2,82915,-10,1,,11.csv,16583,colon
+colon,validation,11,82925,-1,82920,-5,1,,11.csv,16584,colon
+colon,validation,11,82925,0,82925,0,1,datasets/galar/main/images/11/frame_082925.PNG,11.csv,16585,colon
+colon,validation,11,82925,1,82930,5,1,,11.csv,16586,colon
+colon,validation,11,82925,2,82935,10,1,,11.csv,16587,colon
+colon,validation,51,42660,-2,42658,-2,1,,51.csv,42658,blood|colon
+colon,validation,51,42660,-1,42659,-1,1,,51.csv,42659,blood|colon
+colon,validation,51,42660,0,42660,0,1,datasets/galar/main/images/51/frame_042660.PNG,51.csv,42660,blood|colon
+colon,validation,51,42660,1,42661,1,1,,51.csv,42661,blood|colon
+colon,validation,51,42660,2,42662,2,1,,51.csv,42662,blood|colon
+colon,validation,7,110090,-2,110080,-10,1,datasets/galar/prepared/images/7/frame_110080.PNG,7.csv,22016,colon
+colon,validation,7,110090,-1,110085,-5,1,datasets/galar/prepared/images/7/frame_110085.PNG,7.csv,22017,colon
+colon,validation,7,110090,0,110090,0,1,datasets/galar/main/images/7/frame_110090.PNG,7.csv,22018,colon
+colon,validation,7,110090,1,110095,5,1,datasets/galar/prepared/images/7/frame_110095.PNG,7.csv,22019,colon
+colon,validation,7,110090,2,110100,10,1,datasets/galar/prepared/images/7/frame_110100.PNG,7.csv,22020,colon
+colon,validation,39,10590,-2,10588,-2,0,,39.csv,10588,erosion|stomach
+colon,validation,39,10590,-1,10589,-1,0,,39.csv,10589,erosion|stomach
+colon,validation,39,10590,0,10590,0,0,datasets/galar/main/images/39/frame_010590.PNG,39.csv,10590,erosion|stomach
+colon,validation,39,10590,1,10591,1,0,,39.csv,10591,erosion|stomach
+colon,validation,39,10590,2,10592,2,0,,39.csv,10592,blood|erosion|stomach
+blood_fresh,train,57,102242,-2,102240,-2,unknown,,57.csv,102240,colon
+blood_fresh,train,57,102242,-1,102241,-1,unknown,,57.csv,102241,colon
+blood_fresh,train,57,102242,0,102242,0,unknown,datasets/galar/main/images/57/frame_102242.PNG,57.csv,102242,colon
+blood_fresh,train,57,102242,1,102243,1,unknown,,57.csv,102243,colon
+blood_fresh,train,57,102242,2,102244,2,unknown,,57.csv,102244,colon
+blood_fresh,validation,16,76350,-2,76340,-10,unknown,,16.csv,15268,colon
+blood_fresh,validation,16,76350,-1,76345,-5,unknown,,16.csv,15269,colon
+blood_fresh,validation,16,76350,0,76350,0,unknown,datasets/galar/main/images/16/frame_076350.PNG,16.csv,15270,colon
+blood_fresh,validation,16,76350,1,76355,5,unknown,,16.csv,15271,colon
+blood_fresh,validation,16,76350,2,76360,10,unknown,,16.csv,15272,colon
+normal_clean_mucosa,train,53,71392,-2,71390,-2,unknown,,53.csv,71390,colon
+normal_clean_mucosa,train,53,71392,-1,71391,-1,unknown,,53.csv,71391,colon
+normal_clean_mucosa,train,53,71392,0,71392,0,unknown,datasets/galar/main/images/53/frame_071392.PNG,53.csv,71392,blood|erosion|colon
+normal_clean_mucosa,train,53,71392,1,71393,1,unknown,,53.csv,71393,blood|erosion|colon
+normal_clean_mucosa,train,53,71392,2,71394,2,unknown,,53.csv,71394,blood|erosion|colon
+normal_clean_mucosa,validation,25,3810,-2,3800,-10,unknown,,25.csv,760,small intestine
+normal_clean_mucosa,validation,25,3810,-1,3805,-5,unknown,,25.csv,761,small intestine
+normal_clean_mucosa,validation,25,3810,0,3810,0,unknown,datasets/galar/main/images/25/frame_003810.PNG,25.csv,762,small intestine
+normal_clean_mucosa,validation,25,3810,1,3815,5,unknown,,25.csv,763,small intestine
+normal_clean_mucosa,validation,25,3810,2,3820,10,unknown,,25.csv,764,small intestine
+worms,train,45,25115,-2,25113,-2,unknown,,45.csv,25113,blood|erosion|stomach
+worms,train,45,25115,-1,25114,-1,unknown,datasets/galar/main/images/45/frame_025114.PNG,45.csv,25114,blood|erosion|stomach
+worms,train,45,25115,0,25115,0,unknown,datasets/galar/main/images/45/frame_025115.PNG,45.csv,25115,stomach
+worms,train,45,25115,1,25116,1,unknown,,45.csv,25116,blood|stomach
+worms,train,45,25115,2,25117,2,unknown,,45.csv,25117,blood|stomach
+worms,validation,25,75935,-2,75925,-10,unknown,,25.csv,15185,small intestine
+worms,validation,25,75935,-1,75930,-5,unknown,,25.csv,15186,small intestine
+worms,validation,25,75935,0,75935,0,unknown,datasets/galar/main/images/25/frame_075935.PNG,25.csv,15187,small intestine
+worms,validation,25,75935,1,75940,5,unknown,,25.csv,15188,small intestine
+worms,validation,25,75935,2,75945,10,unknown,,25.csv,15189,small intestine
+reduced_mucosal_view,train,24,28115,-2,28105,-10,unknown,,24.csv,5621,angiectasia|small intestine
+reduced_mucosal_view,train,24,28115,-1,28110,-5,unknown,,24.csv,5622,angiectasia|small intestine
+reduced_mucosal_view,train,24,28115,0,28115,0,unknown,datasets/galar/main/images/24/frame_028115.PNG,24.csv,5623,small intestine
+reduced_mucosal_view,train,24,28115,1,28120,5,unknown,,24.csv,5624,small intestine
+reduced_mucosal_view,train,24,28115,2,28125,10,unknown,,24.csv,5625,small intestine
+reduced_mucosal_view,validation,11,3735,-2,3725,-10,unknown,,11.csv,745,stomach
+reduced_mucosal_view,validation,11,3735,-1,3730,-5,unknown,,11.csv,746,stomach
+reduced_mucosal_view,validation,11,3735,0,3735,0,unknown,datasets/galar/main/images/11/frame_003735.PNG,11.csv,747,stomach
+reduced_mucosal_view,validation,11,3735,1,3740,5,unknown,,11.csv,748,stomach
+reduced_mucosal_view,validation,11,3735,2,3745,10,unknown,,11.csv,749,stomach
