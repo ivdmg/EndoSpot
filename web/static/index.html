@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EndoSpot — анализ капсульной эндоскопии</title>
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<div class="workspace">
+  <header class="topbar">
+    <a class="brand" href="/">
+      <span class="brand-mark"><i data-lucide="scan-line"></i></span>
+      <strong>EndoSpot</strong>
+    </a>
+    <div class="video-picker">
+      <span class="picker-label" id="picker-label">Исследование</span>
+      <details class="study-picker" id="study-picker">
+        <summary aria-labelledby="picker-label study-title">
+          <span id="study-title">Загрузка…</span>
+          <i data-lucide="chevron-down"></i>
+        </summary>
+        <div class="study-options" id="study-options"></div>
+      </details>
+    </div>
+  </header>
+  <div class="page-heading">
+    <h1>Просмотр исследования</h1>
+  </div>
+  <p class="load-error" id="load-error" role="alert" hidden>Не удалось загрузить список исследований. Обновите страницу, чтобы повторить попытку.</p>
+
+
+<main class="layout">
+  <section class="player-col" aria-label="Плеер">
+    <div class="player-head">
+      <h2><i data-lucide="film"></i> Видеозапись</h2>
+      <span class="frame-number" id="frame-number">Кадр —</span>
+    </div>
+    <div class="stage">
+      <video id="video" preload="auto" playsinline></video>
+      <span class="stage-finding" id="stage-finding" hidden><span class="finding-dot"></span><span id="stage-finding-name"></span></span>
+      <div class="stage-status" id="stage-status"><i data-lucide="loader"></i></div>
+    </div>
+
+    <div class="transport">
+      <button id="btn-prev" class="icon-btn" title="Предыдущий кадр" aria-label="Предыдущий кадр"><i data-lucide="step-back"></i></button>
+      <button id="btn-play" class="play-btn" title="Воспроизвести" aria-label="Воспроизвести"><i data-lucide="play"></i></button>
+      <button id="btn-next" class="icon-btn" title="Следующий кадр" aria-label="Следующий кадр"><i data-lucide="step-forward"></i></button>
+      <span class="timecode"><span id="t-cur">00:00</span><span class="sep">/</span><span id="t-dur">00:00</span></span>
+    </div>
+
+    <div class="timeline" id="timeline">
+      <div class="tl-toolbar">
+        <span class="tl-title">Таймлайн исследования</span>
+        <div class="tl-tools">
+          <label class="switch" title="Показывать маркеры находок">
+            <input type="checkbox" id="toggle-findings" checked>
+            <span class="switch-track"><span class="switch-thumb"></span></span>
+            <span class="switch-label">Маркеры</span>
+          </label>
+          <div class="zoom-controls" role="group" aria-label="Масштаб таймлайна">
+            <button type="button" id="zoom-out" title="Уменьшить масштаб" aria-label="Уменьшить масштаб" disabled><i data-lucide="minus"></i></button>
+            <button type="button" id="zoom-reset" title="Показать всю запись" aria-label="Показать всю запись">1×</button>
+            <button type="button" id="zoom-in" title="Увеличить масштаб" aria-label="Увеличить масштаб" disabled><i data-lucide="plus"></i></button>
+          </div>
+        </div>
+      </div>
+      <div class="tl-scroll" id="tl-scroll" role="region" aria-label="Шкала времени" tabindex="0">
+        <div class="tl-content" id="tl-content">
+          <div class="tl-ruler" id="tl-ruler"></div>
+          <div class="tl-track" id="tl-track">
+            <div class="tl-strip is-monochrome" id="tl-strip"></div>
+            <div class="tl-eps" id="tl-eps"></div>
+            <div class="tl-playhead" id="tl-playhead"></div>
+          </div>
+        </div>
+      </div>
+      <input class="tl-pan" id="tl-pan" type="range" min="0" max="0" value="0" aria-label="Прокрутить таймлайн" hidden>
+    </div>
+  </section>
+
+  <aside class="findings-col">
+    <div class="findings-head">
+      <h2>Находки</h2>
+      <span class="count" id="find-count">0</span>
+    </div>
+    <p class="findings-sub">Эпизоды в порядке появления</p>
+    <ul class="findings-list" id="findings-list"></ul>
+  </aside>
+</main>
+
+<dialog class="modal-dialog" id="modal" aria-labelledby="modal-title">
+  <div class="modal">
+    <button class="modal-close" id="modal-close" aria-label="Закрыть"><i data-lucide="x"></i></button>
+    <div class="modal-media">
+      <img class="modal-thumb" id="modal-thumb" alt="">
+    </div>
+    <div class="modal-body">
+      <div class="modal-kicker"><span class="dot" id="modal-dot"></span><span id="modal-title">Находка</span></div>
+      <div class="modal-rows">
+        <div class="row"><span>Пиковый кадр</span><b id="modal-peak">—</b></div>
+        <div class="row"><span>Интервал находки</span><b id="modal-range">—</b></div>
+        <div class="row"><span>Уверенность модели</span><b id="modal-conf">—</b></div>
+      </div>
+      <div class="conf-bar"><span id="modal-conf-bar"></span></div>
+      <p class="modal-note" id="modal-note"></p>
+    </div>
+  </div>
+</dialog>
+
+</div>
+<script src="/static/vendor/lucide.min.js"></script>
+<script src="/static/studies.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>
