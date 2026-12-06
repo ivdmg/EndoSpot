@@ -19,20 +19,31 @@ import torch
 from PIL import Image
 
 sys.path.insert(0, "ml/kvasir_cls")
-from dataset import CLASSES, build_model, device, get_transforms  # noqa: E402
+from dataset import CLASSES as CLASSES6, build_model, device, get_transforms  # noqa: E402
+
+# Overridden from the checkpoint after loading: the model now has a `stomach`
+# class, and the label list must come from the weights, not from the module.
+CLASSES = list(CLASSES6)
+CONTEXT_CLASSES = {"normal_clean_mucosa", "stomach"}
 
 PROJECT = Path(__file__).resolve().parent.parent.parent
 IMG = PROJECT / "datasets" / "kvasir" / "images"
 MEDIA = PROJECT / "web" / "media"
 DATA = PROJECT / "web" / "data"
+# The validated 6-class findings model. The 7-class gastric variant exists
+# (models/kvasir_cls/gi7_best.pt) but does not transfer from Galar to Kvasir;
+# see reports/kvasir_cls_gi7/RESULTS.md.
 WEIGHTS = PROJECT / "models" / "kvasir_cls" / "best.pt"
 
-# Two demo videos (held-out Kvasir split_1 recordings).
+# Two demo videos (held-out Kvasir split_1 recordings) + one study that starts
+# before the pylorus, so the timeline can show the stomach -> small bowel transition.
 DEMOS = [
     {"id": "bleeding", "video_id": "d369e4f163df4aba",
      "title": "Кровотечение в тонкой кишке", "target_sec": 175},
     {"id": "erosion", "video_id": "eb0203196e284797",
      "title": "Эрозия слизистой тонкой кишки", "target_sec": 150},
+    {"id": "segments", "video_id": "dac1e27f7e4d4ef5",
+     "title": "Желудок → тонкая кишка: без ложных находок", "target_sec": 150},
 ]
 CONF = 0.5       # min confidence for a frame to count as a finding
 MAX_GAP_MS = 6000    # merge same-class episodes separated by <= this gap
@@ -40,11 +51,18 @@ MIN_EPISODE_MS = 0  # keep short single-frame findings (per architecture spec)
 NAMES_RU = {
     "normal_clean_mucosa": "Нормальная чистая слизистая", "bleeding": "Кровотечение",
     "polyp": "Полип", "ulcer": "Язва", "erosion": "Эрозия", "angiectasia": "Ангиоэктазия",
+    "stomach": "Желудок",
 }
 
 
 def kvasir_frames(video_id):
-    rows = []
+    """Held-out frames of one study plus its annotated landmark frames.
+
+    Pylorus / ileocecal-valve frames are not part of the 6-class pathology set at
+    all (they were dropped before training), so adding them keeps the demo honest
+    while giving the timeline its real segment transitions.
+    """
+    rows, seen = [], set()
     for r in csv.DictReader((PROJECT / "datasets" / "kvasir" / "mvp6_test.csv").open()):
         fn = r["filename"]
         if fn.startswith(("SEE-AI__", "KID__", "AIIMS__", "WCEBleedGen__")):
@@ -53,6 +71,14 @@ def kvasir_frames(video_id):
             continue
         frame = int(fn.rsplit("_", 1)[1].split(".")[0])
         rows.append((frame, fn, r["class_id"]))
+        seen.add(fn)
+    index = PROJECT / "datasets" / "derived" / "frame_index.csv"
+    for r in csv.DictReader(index.open()):
+        if r["video_id"] != video_id or r["class_id"] not in ("pylorus", "ileocecal_valve"):
+            continue
+        if r["filename"] in seen:
+            continue
+        rows.append((int(r["frame_number"]), r["filename"], r["class_id"]))
     rows.sort()
     return rows
 
@@ -94,7 +120,7 @@ def merge_episodes(per_frame, fps):
     for i, (idx, _cls, _cf) in enumerate(per_frame):
         cls = sm[i]
         t = ms(idx)
-        if cls != "normal_clean_mucosa":
+        if cls not in CONTEXT_CLASSES:
             if cur and cur["class_id"] == cls:
                 cur["end_ms"] = t
                 if confs[i] >= cur["_peak_conf"]:
@@ -131,7 +157,9 @@ def main():
     DATA.mkdir(parents=True, exist_ok=True)
 
     ckpt = torch.load(WEIGHTS, map_location="cpu")
-    model = build_model(ckpt["arch"])
+    global CLASSES
+    CLASSES = list(ckpt["classes"])
+    model = build_model(ckpt["arch"], num_classes=len(CLASSES))
     model.load_state_dict(ckpt["state_dict"])
     dev = device()
     model.to(dev).eval()

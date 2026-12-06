@@ -1,0 +1,101 @@
+% !TeX program = xelatex
+% Сборка: XeLaTeX (в Overleaf выберите Menu → Compiler → XeLaTeX).
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=12mm,top=9mm,bottom=11mm]{geometry}
+\usepackage{fontspec}
+\usepackage[russian]{babel}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\setmainfont{cmunss.otf}[
+  BoldFont=cmunsx.otf,
+  ItalicFont=cmunsi.otf,
+  BoldItalicFont=cmunso.otf
+]
+\hypersetup{
+  pdftitle={Ганюшкин Иван — резюме},
+  pdfauthor={Ганюшкин Иван},
+  pdflang={ru-RU}
+}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{1.5em}
+\setlist[itemize]{
+  label=\textbullet,
+  leftmargin=7mm,
+  topsep=3pt,
+  itemsep=3pt,
+  parsep=0pt
+}
+
+\newcommand{\cvsection}[1]{%
+  \par\addvspace{9pt}%
+  {\large\bfseries #1}\par\nopagebreak
+  \vspace{2pt}\hrule height 0.45pt\vspace{3pt}\nopagebreak
+}
+\newcommand{\cvheading}[2]{%
+  \noindent\hspace*{3.5mm}\textbf{#1}\hfill #2\par\nopagebreak
+}
+\newcommand{\cvdetail}[2]{%
+  \noindent\hspace*{3.5mm}\textit{#1}\hfill\textit{#2}\par\nopagebreak
+}
+\newcommand{\cvskill}[2]{%
+  \par\hangindent=3.5mm\hangafter=0
+  \textbf{#1:} #2\par\vspace{2pt}
+}
+
+\begin{document}
+\fontsize{11}{14}\selectfont
+
+{\centering
+  {\fontsize{21}{23}\selectfont\bfseries Ганюшкин Иван\par}
+  {\fontsize{14}{17}\selectfont\bfseries Специалист по разметке данных\par}
+  \vspace{4pt}
+  {\small
+    \href{tel:+79279857224}{+7 927 985-72-24}
+    \enspace\textbar\enspace
+    \href{mailto:ivanganushkin71581@gmail.com}{ivanganushkin71581@gmail.com}
+    \enspace\textbar\enspace
+    Telegram: \href{https://t.me/ivdmm}{@ivdmm}\par
+  }
+}
+
+\cvsection{Образование}
+% Название и направление указаны по запросу. Степень и даты можно добавить после подтверждения.
+\cvheading{ЛГТУ}{}
+\cvdetail{Информатика, вычислительная техника и искусственный интеллект}{}
+
+\cvsection{Проектный опыт}
+\cvheading{EndoSpot — разметка кадров капсульной эндоскопии}{}
+\cvdetail{Подготовка данных и контроль качества разметки}{}
+\begin{itemize}
+  \item Систематизировал покадровую разметку по 15 классам: анатомические ориентиры, находки и качество обзора. В контрольную выборку вошёл 10\,591 уникальный кадр из 9 видеозаписей.
+  \item Проверил согласованность меток классов и координат рамок. Для оценки локализации выделил 420 кадров, на которых у всех назначенных классов были валидные рамки.
+  \item Проверил точные и визуально похожие дубли. При сравнении кадров отдельно учитывал центральную область изображения, чтобы чёрная окантовка капсулы меньше влияла на поиск совпадений. Разделил данные по видеозаписям для независимой оценки.
+  \item Разобрал пограничные случаи: малые очаги, ограниченный обзор и ложные срабатывания на свежую кровь. При анализе ошибок учитывал неполноту аннотаций: отсутствие метки оставляет наличие признака неопределённым.
+\end{itemize}
+
+\vspace{4pt}
+\cvheading{Сервис транскрибации и протоколирования видеовстреч}{}
+\cvdetail{Менеджер проекта и системный аналитик учебного прототипа}{}
+\begin{itemize}
+  % Перед отправкой уточните фактический объём управленческих обязанностей.
+  \item Курировал работу кросс-функциональной команды: согласовывал объём прототипа, расставлял приоритеты, распределял задачи и координировал передачу результатов между участниками.
+  \item Спроектировал сценарий от загрузки записи и распознавания речи до черновика протокола и его подтверждения пользователем. Определил структуру протокола: решения, задачи, инициаторы, ответственные и сроки.
+  \item Сформулировал критерии проверки черновика нейросети: соответствие расшифровке, полнота решений, точность имён и сроков, ясность формулировок.
+  \item На 10 тестовых расшифровках сравнил ручное составление протокола с автоматическим черновиком. Выделил два типа ошибок для доработки: пропущенные решения и неверно назначенные ответственные.
+\end{itemize}
+
+\cvsection{Дополнительная деятельность}
+\begin{itemize}
+  \item Преподаю разработку веб-приложений в университете.
+  \item Пишу научную работу по применению искусственного интеллекта в медицине. Исследую анализ данных капсульной эндоскопии.
+\end{itemize}
+
+\cvsection{Технические навыки}
+\cvskill{Разметка и контроль качества}{Классификация кадров, проверка аннотаций и рамок, поиск дублей, разбор спорных случаев.}
+\cvskill{Работа с текстом и нейросетями}{Проверка черновика по исходной расшифровке, извлечение решений и задач, формулирование критериев оценки ответа.}
+\cvskill{Координация команды}{Постановка задач, приоритизация, согласование требований и критериев приёмки.}
+\cvskill{Инструменты}{Python, SQL, Excel, Google Sheets, Git, Jira, Confluence.}
+
+\end{document}

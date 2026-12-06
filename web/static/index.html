@@ -18,7 +18,6 @@
       <details class="study-picker" id="study-picker">
         <summary aria-labelledby="picker-label study-title">
           <span id="study-title">Загрузка…</span>
-          <i data-lucide="chevron-down"></i>
         </summary>
         <div class="study-options" id="study-options"></div>
       </details>
@@ -47,12 +46,34 @@
       <button id="btn-play" class="play-btn" title="Воспроизвести" aria-label="Воспроизвести"><i data-lucide="play"></i></button>
       <button id="btn-next" class="icon-btn" title="Следующий кадр" aria-label="Следующий кадр"><i data-lucide="step-forward"></i></button>
       <span class="timecode"><span id="t-cur">00:00</span><span class="sep">/</span><span id="t-dur">00:00</span></span>
+      <label class="speed-control" title="Скорость воспроизведения">
+        <i data-lucide="gauge"></i>
+        <span class="sr-label">Скорость</span>
+        <select id="speed-select" aria-label="Скорость воспроизведения">
+          <option value="0.1">0.1×</option>
+          <option value="0.2">0.2×</option>
+          <option value="0.25">0.25×</option>
+          <option value="0.5">0.5×</option>
+          <option value="0.75">0.75×</option>
+          <option value="1" selected>1×</option>
+          <option value="1.5">1.5×</option>
+          <option value="2">2×</option>
+        </select>
+      </label>
     </div>
 
     <div class="timeline" id="timeline">
       <div class="tl-toolbar">
-        <span class="tl-title">Таймлайн исследования</span>
+        <div class="tl-heading">
+          <span class="tl-title">Таймлайн исследования</span>
+          <span class="tl-current" id="segment-chip" hidden><span id="segment-chip-name"></span></span>
+        </div>
         <div class="tl-tools">
+          <label class="switch" title="Показывать отделы ЖКТ">
+            <input type="checkbox" id="toggle-segments" checked>
+            <span class="switch-track"><span class="switch-thumb"></span></span>
+            <span class="switch-label">Отделы</span>
+          </label>
           <label class="switch" title="Показывать маркеры находок">
             <input type="checkbox" id="toggle-findings" checked>
             <span class="switch-track"><span class="switch-thumb"></span></span>
@@ -68,6 +89,7 @@
       <div class="tl-scroll" id="tl-scroll" role="region" aria-label="Шкала времени" tabindex="0">
         <div class="tl-content" id="tl-content">
           <div class="tl-ruler" id="tl-ruler"></div>
+          <div class="tl-segments" id="tl-segments" role="group" aria-label="Отделы ЖКТ"></div>
           <div class="tl-track" id="tl-track">
             <div class="tl-strip is-monochrome" id="tl-strip"></div>
             <div class="tl-eps" id="tl-eps"></div>

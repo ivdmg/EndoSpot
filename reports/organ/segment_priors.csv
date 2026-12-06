@@ -1,0 +1,11 @@
+class_id,stomach,small_bowel,colon,p_small_bowel,odds_ratio_small_bowel
+normal_clean_mucosa,816,33522,0,0.904,6.67
+angiectasia,108,758,0,0.0204,0.25
+ulcer,0,727,0,0.0196,55.81
+lymphangiectasia,0,592,0,0.016,45.28
+foreign_body,301,475,0,0.0128,0.05
+blood_fresh,22,424,0,0.0114,0.71
+erosion,91,371,44,0.01,0.09
+erythema,0,159,0,0.0043,12.05
+polyp,0,55,0,0.0015,4.18
+blood_hematin,12,0,0,0.0,0.0

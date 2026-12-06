@@ -1,0 +1,10 @@
+bleeding: 1328 frames, fps=7.6 -> ~175s
+  predictions: {'normal_clean_mucosa': 905, 'bleeding': 350, 'ulcer': 1, 'angiectasia': 18, 'erosion': 54}
+  episodes: [('bleeding', 1711, 3026), ('bleeding', 107105, 108553), ('bleeding', 111842, 113421), ('bleeding', 114474, 115526), ('bleeding', 117105, 122368), ('bleeding', 124342, 155526), ('angiectasia', 155658, 158158), ('erosion', 158289, 162632), ('erosion', 164737, 166842), ('erosion', 167368, 168158), ('bleeding', 171184, 174605)]
+erosion: 855 frames, fps=5.7 -> ~150s
+  predictions: {'normal_clean_mucosa': 776, 'erosion': 36, 'ulcer': 25, 'bleeding': 1, 'angiectasia': 17}
+  episodes: [('ulcer', 1579, 3158), ('ulcer', 8947, 10351), ('angiectasia', 10526, 10877), ('erosion', 103158, 107895), ('erosion', 108947, 110175), ('ulcer', 146667, 146667), ('angiectasia', 146842, 147544), ('angiectasia', 149123, 149649)]
+segments: 2152 frames, fps=14.3 -> ~150s
+  predictions: {'erosion': 21, 'normal_clean_mucosa': 2008, 'ulcer': 75, 'bleeding': 44, 'angiectasia': 4}
+  episodes: [('erosion', 0, 559), ('erosion', 2028, 2308), ('erosion', 15245, 15245), ('erosion', 15455, 15524), ('bleeding', 49371, 50070), ('ulcer', 50140, 50559), ('bleeding', 50629, 50699), ('ulcer', 51119, 53077), ('bleeding', 53147, 53566), ('ulcer', 53706, 53776), ('ulcer', 54406, 55105), ('bleeding', 55175, 55874), ('bleeding', 56014, 56014), ('ulcer', 56224, 56364), ('ulcer', 57133, 58042), ('bleeding', 58182, 58182), ('bleeding', 58322, 58881), ('bleeding', 59021, 59091)]
+wrote /Users/ivan/УлГТУ/EndoSpot/web/data/manifest.json and /Users/ivan/УлГТУ/EndoSpot/web/data/frames.json

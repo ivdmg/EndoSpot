@@ -1,0 +1,8 @@
+init from best.pt: missing=2 unexpected=0
+device=mps arch=resnet50 size=224 batch=32 train=27686 holdout=1453 stomach_val=246 steps/epoch=866 amp=True
+epoch 01 loss=1.1542 val_acc=0.9506 val_macroF1=0.8972 stomach_acc=0.9959 elapsed=522s
+epoch 02 loss=1.0640 val_acc=0.9559 val_macroF1=0.8955 stomach_acc=0.9756 elapsed=1058s
+epoch 03 loss=1.0170 val_acc=0.9523 val_macroF1=0.9104 stomach_acc=0.9878 elapsed=1569s
+epoch 04 loss=0.9693 val_acc=0.9647 val_macroF1=0.9280 stomach_acc=0.9919 elapsed=2055s
+epoch 05 loss=0.9435 val_acc=0.9635 val_macroF1=0.9252 stomach_acc=0.9919 elapsed=2543s
+DONE best_score=0.9599

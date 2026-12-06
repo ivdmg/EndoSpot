@@ -1,0 +1,149 @@
+{
+  "regression": {
+    "n": 19781,
+    "new_top1": 0.9307,
+    "old_top1": 0.9356,
+    "new": [
+      {
+        "class_id": "normal_clean_mucosa",
+        "name_ru": "Нормальная чистая слизистая",
+        "support": 18485,
+        "precision": 0.9858,
+        "recall": 0.9648,
+        "f1": 0.9752
+      },
+      {
+        "class_id": "bleeding",
+        "name_ru": "Кровотечение",
+        "support": 424,
+        "precision": 0.8799,
+        "recall": 0.7948,
+        "f1": 0.8352
+      },
+      {
+        "class_id": "polyp",
+        "name_ru": "Полип",
+        "support": 34,
+        "precision": 0.375,
+        "recall": 0.0882,
+        "f1": 0.1429
+      },
+      {
+        "class_id": "ulcer",
+        "name_ru": "Язва",
+        "support": 582,
+        "precision": 0.3969,
+        "recall": 0.1753,
+        "f1": 0.2431
+      },
+      {
+        "class_id": "erosion",
+        "name_ru": "Эрозия",
+        "support": 161,
+        "precision": 0.0993,
+        "recall": 0.5901,
+        "f1": 0.1699
+      },
+      {
+        "class_id": "angiectasia",
+        "name_ru": "Ангиоэктазия",
+        "support": 95,
+        "precision": 0.4762,
+        "recall": 0.4211,
+        "f1": 0.4469
+      }
+    ],
+    "old": [
+      {
+        "class_id": "normal_clean_mucosa",
+        "name_ru": "Нормальная чистая слизистая",
+        "support": 18485,
+        "precision": 0.9873,
+        "recall": 0.9678,
+        "f1": 0.9774
+      },
+      {
+        "class_id": "bleeding",
+        "name_ru": "Кровотечение",
+        "support": 424,
+        "precision": 0.8582,
+        "recall": 0.8137,
+        "f1": 0.8354
+      },
+      {
+        "class_id": "polyp",
+        "name_ru": "Полип",
+        "support": 34,
+        "precision": 0.7143,
+        "recall": 0.1471,
+        "f1": 0.2439
+      },
+      {
+        "class_id": "ulcer",
+        "name_ru": "Язва",
+        "support": 582,
+        "precision": 0.4571,
+        "recall": 0.2199,
+        "f1": 0.297
+      },
+      {
+        "class_id": "erosion",
+        "name_ru": "Эрозия",
+        "support": 161,
+        "precision": 0.1142,
+        "recall": 0.646,
+        "f1": 0.194
+      },
+      {
+        "class_id": "angiectasia",
+        "name_ru": "Ангиоэктазия",
+        "support": 95,
+        "precision": 0.5968,
+        "recall": 0.3895,
+        "f1": 0.4713
+      }
+    ],
+    "new_agreement_with_old": 0.9653,
+    "stomach_leak": 0.0001,
+    "clean_n": 17770,
+    "clean_new_top1": 0.9364,
+    "clean_old_top1": 0.9419,
+    "clean_new_f1": 0.4534,
+    "clean_old_f1": 0.4725
+  },
+  "gastric": {
+    "n": 412,
+    "new_stomach_acc": 0.9539,
+    "old_stomach_acc": 0.6408,
+    "old_flagged_as_finding": 0.3592,
+    "new_flagged_as_finding": 0.0218,
+    "old_top_preds": {
+      "normal_clean_mucosa": 264,
+      "bleeding": 84,
+      "polyp": 30,
+      "angiectasia": 28,
+      "erosion": 4,
+      "ulcer": 2
+    },
+    "new_top_preds": {
+      "stomach": 393,
+      "normal_clean_mucosa": 10,
+      "bleeding": 5,
+      "angiectasia": 3,
+      "erosion": 1
+    }
+  },
+  "real_gastric_findings": {
+    "n": 0
+  },
+  "classes": [
+    "normal_clean_mucosa",
+    "bleeding",
+    "polyp",
+    "ulcer",
+    "erosion",
+    "angiectasia",
+    "stomach"
+  ],
+  "weights": "/Users/ivan/УлГТУ/EndoSpot/models/kvasir_cls/gi7_best.pt"
+}

@@ -78,8 +78,6 @@ svg.lucide { width: 17px; height: 17px; flex: none; stroke-width: 1.7; }
 }
 .study-picker summary::-webkit-details-marker { display: none; }
 .study-picker summary:hover, .study-picker[open] summary { background: var(--surface-2); }
-.study-picker summary svg { color: var(--muted); transition: transform 160ms ease; }
-.study-picker[open] summary svg { transform: rotate(180deg); }
 .study-options {
   position: absolute;
   inset: calc(100% + 6px) 0 auto;
@@ -103,9 +101,6 @@ svg.lucide { width: 17px; height: 17px; flex: none; stroke-width: 1.7; }
 .study-options button:hover, .study-options button:focus-visible { background: var(--surface-2); }
 .study-options button:focus-visible { outline-offset: -2px; }
 .study-options button[aria-pressed="true"] { font-weight: 650; background: #ededed; }
-@media (prefers-reduced-motion: reduce) {
-  .study-picker summary svg { transition: none; }
-}
 
 .page-heading, .layout, .load-error { max-width: 1536px; margin-inline: auto; }
 .page-heading { padding: clamp(22px, 3vw, 38px) var(--gutter) 23px; }
@@ -222,6 +217,34 @@ svg.lucide { width: 17px; height: 17px; flex: none; stroke-width: 1.7; }
   font: 12px var(--mono);
 }
 .timecode .sep, #t-dur { color: var(--muted); }
+.speed-control {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 4px 2px 8px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  color: var(--muted);
+}
+.speed-control svg { width: 15px; height: 15px; }
+.speed-control select {
+  border: 0;
+  background: transparent;
+  padding: 4px 2px;
+  font: 12px var(--mono);
+  color: var(--ink);
+  cursor: pointer;
+}
+.speed-control select:focus-visible { outline-offset: 0; }
+.sr-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
 .timeline { padding: 13px 16px 17px; }
 .tl-toolbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 12px; }
 .tl-tools { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
@@ -246,6 +269,61 @@ svg.lucide { width: 17px; height: 17px; flex: none; stroke-width: 1.7; }
 .tl-content { width: 100%; padding: 2px 6px 6px; }
 .tl-pan { display: block; width: 100%; margin: 3px 0 0; accent-color: var(--ink); }
 .tl-title { font-size: 13px; font-weight: 650; }
+.tl-heading { display: flex; align-items: baseline; gap: 10px; min-width: 0; }
+.tl-current {
+  padding-left: 10px;
+  border-left: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.tl-segments {
+  position: relative;
+  height: 22px;
+  margin: 2px 0 5px;
+  border-bottom: 1px solid var(--line);
+  overflow: hidden;
+}
+.tl-segments[hidden] { display: none; }
+.tl-segments .seg {
+  position: absolute;
+  inset: 0 auto 0 0;
+  display: flex;
+  align-items: center;
+  padding: 0 8px;
+  border: 0;
+  border-left: 1px solid #fff;
+  background: transparent;
+  color: #7a6242;
+  font: 600 9.5px/1 var(--sans);
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+.tl-segments .seg:first-child { border-left: 0; }
+.tl-segments .seg:hover { filter: brightness(.985); }
+.tl-segments .seg:focus-visible { outline-offset: -2px; }
+.tl-segments .seg.narrow { padding: 0; }
+.tl-segments .seg.narrow span { display: none; }
+.tl-segments .seg-stomach { --seg-color: #a58a5f; background: #f6f2ea; }
+.tl-segments .seg-small_bowel { --seg-color: #4f7a5c; background: #edf3ee; color: #456a52; }
+.tl-segments .seg-sb_proximal { --seg-color: #466f53; background: #eaf1ec; color: #3f6349; }
+.tl-segments .seg-sb_middle { --seg-color: #5a8465; background: #eff5f0; color: #4a7055; }
+.tl-segments .seg-sb_distal { --seg-color: #7aa183; background: #f4f8f5; color: #5c7d64; }
+.tl-segments .seg-colon { --seg-color: #6b5e8c; background: #f1eff6; color: #5b5279; }
+.tl-segments .seg.active { color: var(--ink); box-shadow: inset 0 -2px var(--seg-color); }
+.tl-segments .seg-bound {
+  position: absolute;
+  top: 4px;
+  bottom: 0;
+  width: 0;
+  border-left: 1px solid #1717178f;
+  pointer-events: none;
+}
 .switch { display: inline-flex; align-items: center; gap: 7px; cursor: pointer; font-size: 12px; }
 .switch input { position: absolute; opacity: 0; width: 1px; height: 1px; }
 .switch-track { width: 30px; height: 17px; border-radius: 20px; background: #aaa; padding: 2px; }

@@ -1,0 +1,302 @@
+{
+  "n_frames": 10325,
+  "accuracy": 0.787,
+  "macro_f1": 0.6466,
+  "per_class": [
+    {
+      "class_id": "other",
+      "support": 7969,
+      "precision": 0.8564,
+      "recall": 0.8725,
+      "f1": 0.8644
+    },
+    {
+      "class_id": "pylorus",
+      "support": 598,
+      "precision": 0.6203,
+      "recall": 0.5518,
+      "f1": 0.5841
+    },
+    {
+      "class_id": "ileocecal_valve",
+      "support": 1758,
+      "precision": 0.5036,
+      "recall": 0.4795,
+      "f1": 0.4913
+    }
+  ],
+  "confusion": [
+    [
+      6953,
+      191,
+      825
+    ],
+    [
+      262,
+      330,
+      6
+    ],
+    [
+      904,
+      11,
+      843
+    ]
+  ],
+  "segment_accuracy": 0.7763,
+  "segment_iou": {
+    "stomach": 0.353,
+    "small_bowel": 0.7112,
+    "colon": 0.224
+  },
+  "boundary_summary": {
+    "pylorus": {
+      "videos": 8,
+      "hit_rate": 0.75,
+      "median_abs_err": 12,
+      "mean_abs_err": 140.6,
+      "hit_at": {
+        "+-10": 0.4286,
+        "+-50": 0.5714,
+        "+-200": 0.8571
+      },
+      "mean_conf": 0.7468,
+      "below_min_conf": 1
+    },
+    "ileocecal_valve": {
+      "videos": 7,
+      "hit_rate": 1.0,
+      "median_abs_err": 20,
+      "mean_abs_err": 107.1,
+      "hit_at": {
+        "+-10": 0.4286,
+        "+-50": 0.5714,
+        "+-200": 0.8571
+      },
+      "mean_conf": 0.8,
+      "below_min_conf": 0
+    }
+  },
+  "config": {
+    "arch": "resnet50",
+    "epochs": 5,
+    "size": 224,
+    "batch": 32,
+    "lr": 0.0001,
+    "workers": 0,
+    "warmup_epochs": 0.5,
+    "class_weight": "sqrt",
+    "amp": 1
+  },
+  "boundaries": [
+    {
+      "video_id": "131368cc17e44240",
+      "landmark": "ileocecal_valve",
+      "gt_start": 30438,
+      "gt_end": 31698,
+      "gt_mid": 31068.0,
+      "pred_frame": 31659,
+      "pred_conf": 0.8589,
+      "err_frames": 591,
+      "err_pct_span": 1.93,
+      "hit": true,
+      "span_frames": 30557,
+      "n_frames": 2034
+    },
+    {
+      "video_id": "3ada4222967f421d",
+      "landmark": "ileocecal_valve",
+      "gt_start": 40523,
+      "gt_end": 40528,
+      "gt_mid": 40525.5,
+      "pred_frame": 40527,
+      "pred_conf": 0.9468,
+      "err_frames": 2,
+      "err_pct_span": 0.0,
+      "hit": true,
+      "span_frames": 40501,
+      "n_frames": 1002
+    },
+    {
+      "video_id": "8885668afb844852",
+      "landmark": "ileocecal_valve",
+      "gt_start": 35506,
+      "gt_end": 35706,
+      "gt_mid": 35606.0,
+      "pred_frame": 35678,
+      "pred_conf": 0.491,
+      "err_frames": 72,
+      "err_pct_span": 0.23,
+      "hit": true,
+      "span_frames": 31904,
+      "n_frames": 2021
+    },
+    {
+      "video_id": "8a00709108cd4e2b",
+      "landmark": "ileocecal_valve",
+      "gt_start": 17578,
+      "gt_end": 17634,
+      "gt_mid": 17606.0,
+      "pred_frame": 17609,
+      "pred_conf": 0.9388,
+      "err_frames": 3,
+      "err_pct_span": 0.02,
+      "hit": true,
+      "span_frames": 12964,
+      "n_frames": 542
+    },
+    {
+      "video_id": "ad91cf7ca91440aa",
+      "landmark": "ileocecal_valve",
+      "gt_start": 32536,
+      "gt_end": 32587,
+      "gt_mid": 32561.5,
+      "pred_frame": 32581,
+      "pred_conf": 0.6187,
+      "err_frames": 20,
+      "err_pct_span": 0.06,
+      "hit": true,
+      "span_frames": 31733,
+      "n_frames": 74
+    },
+    {
+      "video_id": "af9bd7d0e43741e3",
+      "landmark": "ileocecal_valve",
+      "gt_start": 30144,
+      "gt_end": 30284,
+      "gt_mid": 30214.0,
+      "pred_frame": 30272,
+      "pred_conf": 0.8693,
+      "err_frames": 58,
+      "err_pct_span": 0.21,
+      "hit": true,
+      "span_frames": 28250,
+      "n_frames": 431
+    },
+    {
+      "video_id": "d7a271f233ba4a40",
+      "landmark": "ileocecal_valve",
+      "gt_start": 29875,
+      "gt_end": 29915,
+      "gt_mid": 29895.0,
+      "pred_frame": 29891,
+      "pred_conf": 0.8766,
+      "err_frames": -4,
+      "err_pct_span": 0.02,
+      "hit": true,
+      "span_frames": 25311,
+      "n_frames": 945
+    },
+    {
+      "video_id": "0531325b64674948",
+      "landmark": "pylorus",
+      "gt_start": 3397,
+      "gt_end": 3575,
+      "gt_mid": 3486.0,
+      "pred_frame": 3397,
+      "pred_conf": 0.8281,
+      "err_frames": -89,
+      "err_pct_span": 0.88,
+      "hit": true,
+      "span_frames": 10119,
+      "n_frames": 1191
+    },
+    {
+      "video_id": "131368cc17e44240",
+      "landmark": "pylorus",
+      "gt_start": 1141,
+      "gt_end": 1241,
+      "gt_mid": 1191.0,
+      "pred_frame": 1179,
+      "pred_conf": 0.632,
+      "err_frames": -12,
+      "err_pct_span": 0.04,
+      "hit": true,
+      "span_frames": 30557,
+      "n_frames": 2034
+    },
+    {
+      "video_id": "3ada4222967f421d",
+      "landmark": "pylorus",
+      "gt_start": 3255,
+      "gt_end": 3260,
+      "gt_mid": 3257.5,
+      "pred_frame": 2474,
+      "pred_conf": 0.8521,
+      "err_frames": -784,
+      "err_pct_span": 1.93,
+      "hit": false,
+      "span_frames": 40501,
+      "n_frames": 1002
+    },
+    {
+      "video_id": "8885668afb844852",
+      "landmark": "pylorus",
+      "gt_start": 3802,
+      "gt_end": 4022,
+      "gt_mid": 3912.0,
+      "pred_frame": 3998,
+      "pred_conf": 0.9431,
+      "err_frames": 86,
+      "err_pct_span": 0.27,
+      "hit": true,
+      "span_frames": 31904,
+      "n_frames": 2021
+    },
+    {
+      "video_id": "ad91cf7ca91440aa",
+      "landmark": "pylorus",
+      "gt_start": 854,
+      "gt_end": 864,
+      "gt_mid": 859.0,
+      "pred_frame": 856,
+      "pred_conf": 0.86,
+      "err_frames": -3,
+      "err_pct_span": 0.01,
+      "hit": true,
+      "span_frames": 31733,
+      "n_frames": 74
+    },
+    {
+      "video_id": "af9bd7d0e43741e3",
+      "landmark": "pylorus",
+      "gt_start": 2034,
+      "gt_end": 2084,
+      "gt_mid": 2059.0,
+      "pred_frame": null,
+      "pred_conf": 0.0,
+      "err_frames": null,
+      "err_pct_span": null,
+      "hit": false,
+      "span_frames": 28250,
+      "n_frames": 431
+    },
+    {
+      "video_id": "d7a271f233ba4a40",
+      "landmark": "pylorus",
+      "gt_start": 4604,
+      "gt_end": 4621,
+      "gt_mid": 4612.5,
+      "pred_frame": 4605,
+      "pred_conf": 0.8872,
+      "err_frames": -8,
+      "err_pct_span": 0.03,
+      "hit": true,
+      "span_frames": 25311,
+      "n_frames": 945
+    },
+    {
+      "video_id": "fb86bc87d3874cd7",
+      "landmark": "pylorus",
+      "gt_start": 3657,
+      "gt_end": 3667,
+      "gt_mid": 3662.0,
+      "pred_frame": 3664,
+      "pred_conf": 0.9716,
+      "err_frames": 2,
+      "err_pct_span": 0.01,
+      "hit": true,
+      "span_frames": 30405,
+      "n_frames": 2085
+    }
+  ]
+}

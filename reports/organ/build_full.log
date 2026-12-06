@@ -1,0 +1,7 @@
+source: {'duration': 1742.531567, 'fps': 30.0, 'codec': 'h264', 'pix_fmt': 'yuv420p', 'width': 336, 'height': 336}
+frames=3485 at 2.0 fps, duration=1742.5s
+findings: {'angiectasia': 22, 'normal_clean_mucosa': 2864, 'erosion': 152, 'bleeding': 189, 'ulcer': 257, 'polyp': 1} raw episodes=94 kept=21
+segments: [('stomach', 0, 257000), ('small_bowel', 257000, 1688500), ('colon', 1688500, 1742532)]
+boundaries: [('pylorus', 257000, 0.934), ('ileocecal_valve', 1688500, 0.898)]
+episodes: 21 duration_ms: 1742532
+GT pylorus @ 256983ms | predicted 257000

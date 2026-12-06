@@ -1,0 +1,255 @@
+{
+  "segment_frames": {
+    "stomach": 1351,
+    "small_bowel": 39998,
+    "colon": 44
+  },
+  "counts": {
+    "stomach": {
+      "angiectasia": 108,
+      "blood_fresh": 22,
+      "blood_hematin": 12,
+      "erosion": 91,
+      "foreign_body": 301,
+      "normal_clean_mucosa": 816
+    },
+    "small_bowel": {
+      "angiectasia": 758,
+      "blood_fresh": 424,
+      "erosion": 371,
+      "erythema": 159,
+      "foreign_body": 475,
+      "lymphangiectasia": 592,
+      "normal_clean_mucosa": 33522,
+      "polyp": 55,
+      "ulcer": 727
+    },
+    "colon": {
+      "erosion": 44
+    }
+  },
+  "table": {
+    "angiectasia": {
+      "stomach": {
+        "n": 108,
+        "p": 0.08
+      },
+      "small_bowel": {
+        "n": 758,
+        "p": 0.02044063317423078
+      },
+      "colon": {
+        "n": 0,
+        "p": 0.0
+      }
+    },
+    "blood_fresh": {
+      "stomach": {
+        "n": 22,
+        "p": 0.016296296296296295
+      },
+      "small_bowel": {
+        "n": 424,
+        "p": 0.011433810640994526
+      },
+      "colon": {
+        "n": 0,
+        "p": 0.0
+      }
+    },
+    "blood_hematin": {
+      "stomach": {
+        "n": 12,
+        "p": 0.008888888888888889
+      },
+      "small_bowel": {
+        "n": 0,
+        "p": 0.0
+      },
+      "colon": {
+        "n": 0,
+        "p": 0.0
+      }
+    },
+    "erosion": {
+      "stomach": {
+        "n": 91,
+        "p": 0.0674074074074074
+      },
+      "small_bowel": {
+        "n": 371,
+        "p": 0.01000458431087021
+      },
+      "colon": {
+        "n": 44,
+        "p": 1.0
+      }
+    },
+    "erythema": {
+      "stomach": {
+        "n": 0,
+        "p": 0.0
+      },
+      "small_bowel": {
+        "n": 159,
+        "p": 0.004287678990372947
+      },
+      "colon": {
+        "n": 0,
+        "p": 0.0
+      }
+    },
+    "foreign_body": {
+      "stomach": {
+        "n": 301,
+        "p": 0.22296296296296297
+      },
+      "small_bowel": {
+        "n": 475,
+        "p": 0.012809103902057547
+      },
+      "colon": {
+        "n": 0,
+        "p": 0.0
+      }
+    },
+    "lymphangiectasia": {
+      "stomach": {
+        "n": 0,
+        "p": 0.0
+      },
+      "small_bowel": {
+        "n": 592,
+        "p": 0.015964188442143302
+      },
+      "colon": {
+        "n": 0,
+        "p": 0.0
+      }
+    },
+    "normal_clean_mucosa": {
+      "stomach": {
+        "n": 816,
+        "p": 0.6044444444444445
+      },
+      "small_bowel": {
+        "n": 33522,
+        "p": 0.9039721705363644
+      },
+      "colon": {
+        "n": 0,
+        "p": 0.0
+      }
+    },
+    "polyp": {
+      "stomach": {
+        "n": 0,
+        "p": 0.0
+      },
+      "small_bowel": {
+        "n": 55,
+        "p": 0.0014831593991856107
+      },
+      "colon": {
+        "n": 0,
+        "p": 0.0
+      }
+    },
+    "ulcer": {
+      "stomach": {
+        "n": 0,
+        "p": 0.0
+      },
+      "small_bowel": {
+        "n": 727,
+        "p": 0.019604670603780707
+      },
+      "colon": {
+        "n": 0,
+        "p": 0.0
+      }
+    }
+  },
+  "rows": [
+    {
+      "class_id": "normal_clean_mucosa",
+      "stomach": 816,
+      "small_bowel": 33522,
+      "colon": 0,
+      "p_small_bowel": 0.904,
+      "odds_ratio_small_bowel": 6.67
+    },
+    {
+      "class_id": "angiectasia",
+      "stomach": 108,
+      "small_bowel": 758,
+      "colon": 0,
+      "p_small_bowel": 0.0204,
+      "odds_ratio_small_bowel": 0.25
+    },
+    {
+      "class_id": "ulcer",
+      "stomach": 0,
+      "small_bowel": 727,
+      "colon": 0,
+      "p_small_bowel": 0.0196,
+      "odds_ratio_small_bowel": 55.81
+    },
+    {
+      "class_id": "lymphangiectasia",
+      "stomach": 0,
+      "small_bowel": 592,
+      "colon": 0,
+      "p_small_bowel": 0.016,
+      "odds_ratio_small_bowel": 45.28
+    },
+    {
+      "class_id": "foreign_body",
+      "stomach": 301,
+      "small_bowel": 475,
+      "colon": 0,
+      "p_small_bowel": 0.0128,
+      "odds_ratio_small_bowel": 0.05
+    },
+    {
+      "class_id": "blood_fresh",
+      "stomach": 22,
+      "small_bowel": 424,
+      "colon": 0,
+      "p_small_bowel": 0.0114,
+      "odds_ratio_small_bowel": 0.71
+    },
+    {
+      "class_id": "erosion",
+      "stomach": 91,
+      "small_bowel": 371,
+      "colon": 44,
+      "p_small_bowel": 0.01,
+      "odds_ratio_small_bowel": 0.09
+    },
+    {
+      "class_id": "erythema",
+      "stomach": 0,
+      "small_bowel": 159,
+      "colon": 0,
+      "p_small_bowel": 0.0043,
+      "odds_ratio_small_bowel": 12.05
+    },
+    {
+      "class_id": "polyp",
+      "stomach": 0,
+      "small_bowel": 55,
+      "colon": 0,
+      "p_small_bowel": 0.0015,
+      "odds_ratio_small_bowel": 4.18
+    },
+    {
+      "class_id": "blood_hematin",
+      "stomach": 12,
+      "small_bowel": 0,
+      "colon": 0,
+      "p_small_bowel": 0.0,
+      "odds_ratio_small_bowel": 0.0
+    }
+  ]
+}

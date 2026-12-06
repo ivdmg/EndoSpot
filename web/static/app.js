@@ -19,6 +19,8 @@ const btnPlay = $("btn-play");
 const stage = document.querySelector(".stage");
 const timelineScroll = $("tl-scroll");
 const timelineContent = $("tl-content");
+const segmentsEl = $("tl-segments");
+const segmentChip = $("segment-chip");
 const pan = $("tl-pan");
 const zoomLevels = [1, 2, 4, 8];
 
@@ -26,6 +28,7 @@ let zoomIndex = 0;
 
 let current = null;
 let activeId = null;
+let lastTimeMs = 0;
 
 function setPlayIcon(playing) {
   btnPlay.innerHTML = playing ? '<i data-lucide="pause"></i>' : '<i data-lucide="play"></i>';
@@ -38,6 +41,7 @@ function setPlayIcon(playing) {
 function selectVideo(study) {
   current = study;
   activeId = null;
+  lastTimeMs = 0;
   pendingSeek = null;
   stage.classList.remove("failed");
   stage.classList.add("loading");
@@ -50,8 +54,70 @@ function selectVideo(study) {
   renderEpisodes();
   renderFindings();
   renderStrip();
+  renderSegments();
   updatePlayhead(0);
   closeModal();
+}
+
+function segmentAt(tMs) {
+  return (current?.segments || []).find(
+    (seg) => tMs >= seg.start_ms && tMs < seg.end_ms
+  ) || null;
+}
+
+function updateSegmentChip(tMs) {
+  if (!current) return;
+  const seg = segmentAt(tMs);
+  const show = Boolean(seg) && $("toggle-segments").checked;
+  segmentChip.hidden = !show;
+  const activeSegment = show ? seg.id : null;
+  document.querySelectorAll("#tl-segments .seg").forEach((el) => {
+    el.classList.toggle("active", el.dataset.id === activeSegment);
+  });
+  if (show) $("segment-chip-name").textContent = seg.short_ru || seg.name_ru;
+}
+
+function renderSegments() {
+  segmentsEl.innerHTML = "";
+  const segs = current?.segments || [];
+  if (!current || !segs.length) {
+    segmentsEl.hidden = true;
+    updateSegmentChip(0);
+    return;
+  }
+  segmentsEl.hidden = !$("toggle-segments").checked;
+  const dur = current.duration_ms;
+  const pxPerMs = trackEl.clientWidth / Math.max(1, dur);
+  segs.forEach((seg) => {
+    const el = document.createElement("button");
+    el.type = "button";
+    el.className = `seg seg-${seg.id}`;
+    el.dataset.id = seg.id;
+    el.style.left = (seg.start_ms / dur) * 100 + "%";
+    el.style.width = ((seg.end_ms - seg.start_ms) / dur) * 100 + "%";
+    if ((seg.end_ms - seg.start_ms) * pxPerMs < 54) el.classList.add("narrow");
+    const label = document.createElement("span");
+    label.textContent = seg.short_ru || seg.name_ru;
+    el.appendChild(label);
+    el.title = `${seg.name_ru} · ${fmt(seg.start_ms)}–${fmt(seg.end_ms)}`
+      + (seg.note ? ` · ${seg.note}` : "");
+    el.setAttribute("aria-label", `${seg.name_ru}, ${fmt(seg.start_ms)}–${fmt(seg.end_ms)}`);
+    el.addEventListener("click", () => {
+      video.pause();
+      seek(seg.start_ms + 10);
+      updatePlayhead((seg.start_ms + 10) / 1000);
+      revealPlayhead(seg.start_ms / 1000);
+    });
+    segmentsEl.appendChild(el);
+  });
+  (current.boundaries || []).forEach((b) => {
+    const tick = document.createElement("div");
+    tick.className = "seg-bound";
+    tick.style.left = (b.t_ms / dur) * 100 + "%";
+    tick.title = `${b.name_ru} · ${fmt(b.t_ms)} · уверенность модели ${Math.round(b.conf * 100)}%`;
+    segmentsEl.appendChild(tick);
+  });
+  updateSegmentChip(lastTimeMs);
 }
 
 function renderRuler() {
@@ -158,6 +224,7 @@ function setZoom(index, anchor) {
   $("zoom-in").disabled = next === zoomLevels.length - 1;
   $("zoom-reset").textContent = `${zoomLevels[next]}×`;
   renderRuler();
+  renderSegments();
   syncPan();
 }
 
@@ -176,7 +243,10 @@ $("zoom-reset").addEventListener("click", () => { if (current) setZoom(0); });
 pan.addEventListener("input", () => { timelineScroll.scrollLeft = Number(pan.value); });
 timelineScroll.addEventListener("scroll", syncPan);
 new ResizeObserver(() => {
-  if (current) renderRuler();
+  if (current) {
+    renderRuler();
+    renderSegments();
+  }
   syncPan();
 }).observe(timelineScroll);
 
@@ -194,8 +264,10 @@ function updatePlayhead(tSec) {
   const dur = current.duration_ms / 1000;
   const pct = Math.min(100, Math.max(0, (tSec / dur) * 100));
   playheadEl.style.left = pct + "%";
-  $("t-cur").textContent = fmt(tSec * 1000);
+  lastTimeMs = tSec * 1000;
+  $("t-cur").textContent = fmt(lastTimeMs);
   $("frame-number").textContent = `Кадр ${Math.floor(tSec * current.fps + 0.0001) + 1}`;
+  updateSegmentChip(lastTimeMs);
   highlightActive(tSec * 1000);
 }
 
@@ -291,6 +363,17 @@ function frameStep(dir) {
 $("btn-prev").addEventListener("click", () => frameStep(-1));
 $("btn-next").addEventListener("click", () => frameStep(1));
 
+// playback speed: 0.25x .. 2x. The source is a real-time recording, so anything
+// above 1x is for skimming and anything below is for looking at a single finding.
+const speedSelect = $("speed-select");
+function applySpeed() {
+  const rate = Number(speedSelect.value) || 1;
+  video.defaultPlaybackRate = rate;
+  video.playbackRate = rate;
+}
+speedSelect.addEventListener("change", applySpeed);
+video.addEventListener("loadedmetadata", applySpeed);
+
 document.addEventListener("keydown", (e) => {
   if (e.defaultPrevented || $("modal").open || e.target.closest(".video-picker, input")) return;
   if (e.target === timelineScroll && (e.code === "ArrowLeft" || e.code === "ArrowRight")) return;
@@ -331,6 +414,13 @@ trackEl.addEventListener("click", (event) => {
 // modal close
 $("modal-close").addEventListener("click", closeModal);
 $("modal").addEventListener("click", (e) => { if (e.target.id === "modal") closeModal(); });
+
+// segment (GI tract) toggle
+$("toggle-segments").addEventListener("change", (e) => {
+  segmentsEl.hidden = !e.target.checked || !(current?.segments || []).length;
+  if (e.target.checked) updateSegmentChip(lastTimeMs);
+  else segmentChip.hidden = true;
+});
 
 // findings toggle
 $("toggle-findings").addEventListener("change", (e) => {
